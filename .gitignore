@@ -23,3 +23,7 @@ desktop.ini
 # Secrets
 .env
 .env.*
+
+# Dart
+.dart_tool/
+pubspec.lock

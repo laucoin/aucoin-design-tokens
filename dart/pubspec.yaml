@@ -1,0 +1,10 @@
+name: aucoin_design_tokens
+description: Jetons de design personnels, générés par Style Dictionary.
+publish_to: none
+
+environment:
+  sdk: ^3.0.0
+
+dependencies:
+  flutter:
+    sdk: flutter

@@ -3,10 +3,14 @@
 	"private": true,
 	"packageManager": "pnpm@12.18.0",
 	"scripts": {
+		"build": "node build.mjs",
+		"test": "node --test test/*.test.mjs",
+		"check:generated": "pnpm build && git diff --exit-code -- css dart",
 		"format": "prettier --write .",
 		"format:check": "prettier --check ."
 	},
 	"devDependencies": {
-		"prettier": "3.9.10"
+		"prettier": "3.9.10",
+		"style-dictionary": "5.8.0"
 	}
 }
