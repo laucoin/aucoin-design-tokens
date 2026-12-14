@@ -69,20 +69,224 @@
 			.character svg {
 				width: calc(var(--space-12) * 3);
 				height: calc(var(--space-12) * 3);
+				overflow: visible;
 			}
-			button {
-				min-height: var(--size-touch-minimum);
-				padding: 0 var(--space-4);
-				border: 0;
-				border-radius: var(--radius-medium);
-				background: var(--color-role-teal-fill);
-				color: var(--color-role-on-fill);
-				font: var(--text-button);
-				cursor: pointer;
+			.track {
+				width: calc(var(--space-12) * 3);
+				padding: var(--space-1);
+				background: var(--color-background-panel);
+				border-radius: var(--radius-full);
 			}
-			button:focus-visible {
-				outline: 3px solid var(--color-accent);
-				outline-offset: 2px;
+			.dot {
+				width: var(--space-4);
+				height: var(--space-4);
+				background: var(--color-accent);
+				border-radius: var(--radius-full);
+			}
+			@keyframes slide {
+				to {
+					transform: translateX(calc(var(--space-12) * 3 - var(--space-6)));
+				}
+			}
+			.character svg * {
+				transform-box: fill-box;
+			}
+			@media (prefers-reduced-motion: no-preference) {
+				.dot {
+					animation: slide var(--motion-duration-slow) var(--motion-easing-standard) infinite alternate;
+				}
+				#hermes-body {
+					transform-origin: center bottom;
+					animation: bob calc(var(--motion-duration-character-hermes) / 2) var(--motion-easing-gesture) infinite;
+				}
+				#hermes-wing {
+					transform-origin: right center;
+					animation: flap calc(var(--motion-duration-character-hermes) / 8) var(--motion-easing-gesture) infinite
+						alternate;
+				}
+				#hermes-brow {
+					transform-origin: center;
+					animation: brow var(--motion-duration-character-hermes) var(--motion-easing-gesture) infinite;
+				}
+				#hermes-eye-right {
+					transform-origin: center;
+					animation: wink var(--motion-duration-character-hermes) var(--motion-easing-gesture) infinite;
+				}
+				#athena-body {
+					transform-origin: center bottom;
+					animation: hop var(--motion-duration-character-athena) var(--motion-easing-gesture) infinite;
+				}
+				#athena-sparkles path {
+					transform-origin: center;
+					animation: spark var(--motion-duration-character-athena) var(--motion-easing-gesture) infinite backwards;
+				}
+				#athena-sparkles path:nth-child(2) {
+					animation-delay: calc(var(--motion-duration-character-athena) / 3);
+				}
+				#athena-sparkles path:nth-child(3) {
+					animation-delay: calc(var(--motion-duration-character-athena) * 2 / 3);
+				}
+				#nemesis-body {
+					transform-origin: center;
+					animation: approach var(--motion-duration-character-nemesis) var(--motion-easing-gesture) infinite;
+				}
+				#nemesis-steam path {
+					animation: steam calc(var(--motion-duration-character-nemesis) / 3) var(--motion-easing-standard) infinite
+						backwards;
+				}
+				#nemesis-steam path:nth-child(2) {
+					animation-delay: calc(var(--motion-duration-character-nemesis) / 6);
+				}
+				#hephaestus-body {
+					transform-origin: center bottom;
+					animation: lecture var(--motion-duration-character-hephaestus) var(--motion-easing-gesture) infinite;
+				}
+				#hephaestus-glasses {
+					animation: glasses var(--motion-duration-character-hephaestus) var(--motion-easing-gesture) infinite;
+				}
+				#hephaestus-finger {
+					transform-origin: center bottom;
+					animation: wag var(--motion-duration-character-hephaestus) var(--motion-easing-gesture) infinite;
+				}
+				#hephaestus-bang {
+					transform-origin: center bottom;
+					animation: spark var(--motion-duration-character-hephaestus) var(--motion-easing-gesture) infinite;
+				}
+			}
+			@keyframes bob {
+				0%,
+				100% {
+					transform: translateY(0) rotate(0);
+				}
+				50% {
+					transform: translateY(-7px) rotate(-3deg);
+				}
+			}
+			@keyframes flap {
+				from {
+					transform: rotate(-12deg);
+				}
+				to {
+					transform: rotate(14deg);
+				}
+			}
+			@keyframes brow {
+				0%,
+				60%,
+				100% {
+					transform: translateY(0) rotate(0);
+				}
+				70%,
+				85% {
+					transform: translateY(-5px) rotate(-10deg);
+				}
+			}
+			@keyframes wink {
+				0%,
+				88%,
+				100% {
+					transform: scaleY(1);
+				}
+				93% {
+					transform: scaleY(0.1);
+				}
+			}
+			@keyframes hop {
+				0%,
+				100% {
+					transform: translateY(0) scale(1, 1);
+				}
+				25% {
+					transform: translateY(2px) scale(1.06, 0.94);
+				}
+				50% {
+					transform: translateY(-16px) scale(0.96, 1.05);
+				}
+				75% {
+					transform: translateY(0) scale(1.04, 0.96);
+				}
+			}
+			@keyframes spark {
+				0%,
+				100% {
+					opacity: 0;
+					transform: scale(0.3) rotate(0);
+				}
+				50% {
+					opacity: 1;
+					transform: scale(1) rotate(45deg);
+				}
+			}
+			@keyframes approach {
+				0%,
+				20%,
+				100% {
+					transform: scale(1) translateY(0) rotate(0);
+				}
+				40%,
+				62%,
+				78% {
+					transform: scale(1.22) translateY(6px) rotate(0);
+				}
+				66% {
+					transform: scale(1.22) translateY(6px) rotate(-4deg);
+				}
+				70% {
+					transform: scale(1.22) translateY(6px) rotate(4deg);
+				}
+				74% {
+					transform: scale(1.22) translateY(6px) rotate(-3deg);
+				}
+			}
+			@keyframes steam {
+				0% {
+					opacity: 0;
+					transform: translateY(4px);
+				}
+				40% {
+					opacity: 1;
+				}
+				100% {
+					opacity: 0;
+					transform: translateY(-14px);
+				}
+			}
+			@keyframes lecture {
+				0%,
+				100% {
+					transform: translateY(0);
+				}
+				50% {
+					transform: translateY(-3px);
+				}
+			}
+			@keyframes glasses {
+				0%,
+				30%,
+				46%,
+				100% {
+					transform: translateY(0);
+				}
+				38% {
+					transform: translateY(-4px);
+				}
+			}
+			@keyframes wag {
+				0%,
+				50%,
+				82%,
+				100% {
+					transform: rotate(0);
+				}
+				58% {
+					transform: rotate(-14deg);
+				}
+				66% {
+					transform: rotate(12deg);
+				}
+				74% {
+					transform: rotate(-10deg);
+				}
 			}
 		</style>
 	</head>
@@ -111,6 +315,8 @@
 		<div class="grid">{{radius}}</div>
 		<h2>Cibles tactiles</h2>
 		<div class="grid">{{touch}}</div>
+		<h2>Mouvement</h2>
+		<div class="grid">{{motion}}</div>
 		<h2>Personnages</h2>
 		<p>
 			Un seul à l'écran à la fois, jamais pour pousser à signer un devis. Taille minimale : 48 px. Animations coupées si
