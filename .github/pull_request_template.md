@@ -4,13 +4,6 @@ Closes #
 
 <!-- Le but du changement, en une ou deux phrases. -->
 
-## 🏷️ Version attendue
-
-- [ ] Majeure : jeton supprimé ou renommé
-- [ ] Mineure : jeton ajouté
-- [ ] Correctif : valeur modifiée
-- [ ] Aucune : outillage, doc, CI
-
 ## 🧪 Comment tester
 
 1.
