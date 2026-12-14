@@ -17,7 +17,7 @@ body:
     id: version
     attributes:
       label: "🏷️ Version des jetons"
-      placeholder: "ex. v0.3.0"
+      placeholder: "ex. 0.3.0"
     validations:
       required: true
 

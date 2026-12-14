@@ -31,8 +31,24 @@ dependencies:
     git:
       url: https://github.com/laucoin/aucoin-design-tokens.git
       path: dart
-      ref: v0.1.0
+      ref: 0.1.0
 ```
+
+Les couleurs existent en deux classes, `LightColors` et `DarkColors` ; le reste est dans `DesignTokens`.
+
+### Depuis une page web
+
+```html
+<link rel="stylesheet" href="css/tokens.css" /> <link rel="stylesheet" href="css/dark.css" />
+```
+
+Le thème sombre s'active avec `data-theme="dark"` sur un élément parent.
+
+### Règles d'usage
+
+- Taille de texte minimale : 14 px.
+- Arrondis concentriques : arrondi intérieur = arrondi extérieur moins la marge (carte 8, marge 4 → bouton 4).
+- La couleur d'accent reste une touche, jamais une surface.
 
 ### Prérequis pour contribuer
 
@@ -59,7 +75,11 @@ dependencies:
    ```shell
    nvm install && corepack enable pnpm && pnpm install
    ```
-4. Activer les hooks git : message de commit en Conventional Commits, confirmation avant un push sur `main`, un push
+4. Générer les sorties et lancer le test de contraste
+   ```shell
+   pnpm build && pnpm test
+   ```
+5. Activer les hooks git : message de commit en Conventional Commits, confirmation avant un push sur `main`, un push
    forcé ou une suppression de branche
    ```shell
    git config core.hooksPath .githooks
@@ -67,7 +87,7 @@ dependencies:
 
 ## Contribuer 💻
 
-La branche `main` contient la dernière version des jetons. Chaque version publiée porte un tag `vX.Y.Z`.
+La branche `main` contient la dernière version des jetons. Chaque version publiée porte un tag `X.Y.Z`, sans préfixe.
 
 > [!WARNING]
 > Tout développement doit être fait sur une branche séparée : chaque changement atteint `main` via une pull request.
@@ -77,7 +97,7 @@ La branche `main` contient la dernière version des jetons. Chaque version publi
 | Branche | `<pseudo>/<type>/<n° issue>`                                               | `laucoin/feat/4`                        |
 | Commit  | [Conventional Commits](https://www.conventionalcommits.org/) + n° d'issue  | `feat(#4): ajoute la couleur framboise` |
 | PR      | Vers `main`, avec le niveau de version attendu (majeur, mineur, correctif) |                                         |
-| Version | Tag [semver](https://semver.org/lang/fr/) `vX.Y.Z` posé après la fusion    | `v0.1.0`                                |
+| Version | Tag [semver](https://semver.org/lang/fr/) `X.Y.Z` posé après la fusion     | `0.1.0`                                 |
 
 | Changement                | Version   |
 | ------------------------- | --------- |

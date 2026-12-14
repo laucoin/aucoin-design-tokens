@@ -1,0 +1,20 @@
+{
+	"size": {
+		"$type": "dimension",
+		"touch": {
+			"minimum": {
+				"$value": {
+					"value": 48,
+					"unit": "px"
+				}
+			},
+			"primary": {
+				"$value": {
+					"value": 56,
+					"unit": "px"
+				},
+				"$description": "Bouton principal"
+			}
+		}
+	}
+}
