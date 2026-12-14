@@ -27,3 +27,6 @@ desktop.ini
 # Dart
 .dart_tool/
 pubspec.lock
+
+# Site
+site/

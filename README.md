@@ -38,6 +38,9 @@ Les couleurs existent en deux classes, `LightColors` et `DarkColors` ; le reste 
 
 ### Depuis une page web
 
+La [page de documentation](https://laucoin.github.io/aucoin-design-tokens/) montre chaque jeton et n'utilise que les
+variables CSS. Fichiers publiés : `/latest/css/`, `/latest/json/`, et `/X.Y.Z/css/`, `/X.Y.Z/json/` pour chaque version. Chaque PR ouverte a son aperçu sous `/pr-preview/pr-<n°>/`.
+
 ```html
 <link rel="stylesheet" href="css/tokens.css" /> <link rel="stylesheet" href="css/dark.css" />
 ```
