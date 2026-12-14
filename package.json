@@ -1,6 +1,23 @@
 {
-	"name": "aucoin-design-tokens",
-	"private": true,
+	"name": "@laucoin/aucoin-design-tokens",
+	"version": "0.0.0",
+	"repository": {
+		"type": "git",
+		"url": "https://github.com/laucoin/aucoin-design-tokens.git"
+	},
+	"files": [
+		"css",
+		"json",
+		"svg"
+	],
+	"exports": {
+		"./css/*": "./css/*",
+		"./json/*": "./json/*",
+		"./svg/*": "./svg/*"
+	},
+	"publishConfig": {
+		"registry": "https://npm.pkg.github.com"
+	},
 	"packageManager": "pnpm@12.18.0",
 	"scripts": {
 		"build": "node build.mjs && node characters.mjs",
