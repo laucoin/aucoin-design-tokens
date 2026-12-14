@@ -1,0 +1,28 @@
+/**
+ * Do not edit directly, this file was auto-generated.
+ */
+
+[data-theme="dark"] {
+  --color-background-default: #0d1620;
+  --color-background-panel: #14202b;
+  --color-text-primary: #e8eef4;
+  --color-text-secondary: #a9b6c3;
+  --color-border-default: #2a3a4a;
+  --color-border-step: #9aa7b4;
+  --color-disabled-fill: #2a3a4a;
+  --color-disabled-border: #2a3a4a;
+  --color-disabled-content: #4a5866;
+  --color-accent: #ff9cc0;
+  --color-feedback-success: #6fcf97;
+  --color-feedback-success-surface: #10291b;
+  --color-feedback-on-success-surface: #6fcf97;
+  --color-feedback-error: #f28b82;
+  --color-inverse-surface: #e8eef4;
+  --color-inverse-text: #14202b;
+  --color-inverse-action: #c2255c;
+  --color-role-teal-fill: #6fc2c0;
+  --color-role-blue-fill: #8db8ec;
+  --color-role-indigo-fill: #ada3e8;
+  --color-role-terracotta-fill: #e0a27e;
+  --color-role-on-fill: #0d1620;
+}

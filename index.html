@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="fr">
+	<head>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width,initial-scale=1" />
+		<title>Jetons de design</title>
+		<link rel="preconnect" href="https://fonts.googleapis.com" />
+		<link
+			rel="stylesheet"
+			href="https://fonts.googleapis.com/css2?family=Figtree:wght@700;800&family=Atkinson+Hyperlegible:wght@400;700&display=swap"
+		/>
+		<link rel="stylesheet" href="latest/css/tokens.css" />
+		<link rel="stylesheet" href="latest/css/dark.css" />
+		<style>
+			body {
+				margin: 0;
+				padding: var(--space-8) var(--space-screen);
+				background: var(--color-background-default);
+				color: var(--color-text-primary);
+				font: var(--text-body);
+			}
+			h1 {
+				font: var(--text-large-title);
+			}
+			h2 {
+				font: var(--text-section);
+				margin-top: var(--space-12);
+			}
+			.grid {
+				display: flex;
+				flex-wrap: wrap;
+				gap: var(--space-4);
+				align-items: end;
+			}
+			figure {
+				margin: 0;
+			}
+			figcaption {
+				font: var(--text-secondary);
+				color: var(--color-text-secondary);
+				margin-top: var(--space-2);
+			}
+			.swatch,
+			.corner {
+				width: var(--space-12);
+				height: var(--space-12);
+				border: 1px solid var(--color-border-default);
+				border-radius: var(--radius-medium);
+			}
+			.swatch {
+				width: calc(var(--space-12) * 3);
+			}
+			.corner {
+				background: var(--color-background-panel);
+				border-color: var(--color-text-primary);
+			}
+			a {
+				color: var(--color-accent);
+			}
+			.bar {
+				width: var(--space-12);
+				height: var(--space-4);
+				background: var(--color-role-teal-fill);
+				border-radius: var(--radius-small);
+			}
+			button {
+				min-height: var(--size-touch-minimum);
+				padding: 0 var(--space-4);
+				border: 0;
+				border-radius: var(--radius-medium);
+				background: var(--color-role-teal-fill);
+				color: var(--color-role-on-fill);
+				font: var(--text-button);
+				cursor: pointer;
+			}
+			button:focus-visible {
+				outline: 3px solid var(--color-accent);
+				outline-offset: 2px;
+			}
+		</style>
+	</head>
+	<body>
+		<h1>Jetons de design</h1>
+		<p>
+			Cette page n'utilise que les variables de <a href="latest/css/tokens.css">tokens.css</a> et
+			<a href="latest/css/dark.css">dark.css</a>. Fichiers par version : <code>/X.Y.Z/css/</code>,
+			<code>/X.Y.Z/json/</code>.
+		</p>
+		<button
+			type="button"
+			onclick="
+				document.documentElement.dataset.theme = document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark'
+			"
+		>
+			Clair / sombre
+		</button>
+		<h2>Couleurs</h2>
+		<div class="grid"><figure><div class="swatch" style="background:var(--color-background-default)"></div><figcaption>background.default</figcaption></figure><figure><div class="swatch" style="background:var(--color-background-panel)"></div><figcaption>background.panel</figcaption></figure><figure><div class="swatch" style="background:var(--color-text-primary)"></div><figcaption>text.primary</figcaption></figure><figure><div class="swatch" style="background:var(--color-text-secondary)"></div><figcaption>text.secondary</figcaption></figure><figure><div class="swatch" style="background:var(--color-border-default)"></div><figcaption>border.default</figcaption></figure><figure><div class="swatch" style="background:var(--color-border-step)"></div><figcaption>border.step</figcaption></figure><figure><div class="swatch" style="background:var(--color-disabled-fill)"></div><figcaption>disabled.fill</figcaption></figure><figure><div class="swatch" style="background:var(--color-disabled-border)"></div><figcaption>disabled.border</figcaption></figure><figure><div class="swatch" style="background:var(--color-disabled-content)"></div><figcaption>disabled.content</figcaption></figure><figure><div class="swatch" style="background:var(--color-accent)"></div><figcaption>accent</figcaption></figure><figure><div class="swatch" style="background:var(--color-feedback-success)"></div><figcaption>feedback.success</figcaption></figure><figure><div class="swatch" style="background:var(--color-feedback-success-surface)"></div><figcaption>feedback.success-surface</figcaption></figure><figure><div class="swatch" style="background:var(--color-feedback-on-success-surface)"></div><figcaption>feedback.on-success-surface</figcaption></figure><figure><div class="swatch" style="background:var(--color-feedback-error)"></div><figcaption>feedback.error</figcaption></figure><figure><div class="swatch" style="background:var(--color-inverse-surface)"></div><figcaption>inverse.surface</figcaption></figure><figure><div class="swatch" style="background:var(--color-inverse-text)"></div><figcaption>inverse.text</figcaption></figure><figure><div class="swatch" style="background:var(--color-inverse-action)"></div><figcaption>inverse.action</figcaption></figure><figure><div class="swatch" style="background:var(--color-role-teal-fill)"></div><figcaption>role.teal.fill</figcaption></figure><figure><div class="swatch" style="background:var(--color-role-blue-fill)"></div><figcaption>role.blue.fill</figcaption></figure><figure><div class="swatch" style="background:var(--color-role-indigo-fill)"></div><figcaption>role.indigo.fill</figcaption></figure><figure><div class="swatch" style="background:var(--color-role-terracotta-fill)"></div><figcaption>role.terracotta.fill</figcaption></figure><figure><div class="swatch" style="background:var(--color-role-on-fill)"></div><figcaption>role.on-fill</figcaption></figure></div>
+		<h2>Texte</h2>
+		<div><p style="font:var(--text-large-title)">large-title · Devis signé le 29/12</p><p style="font:var(--text-title)">title · Devis signé le 29/12</p><p style="font:var(--text-section)">section · Devis signé le 29/12</p><p style="font:var(--text-button)">button · Devis signé le 29/12</p><p style="font:var(--text-body)">body · Devis signé le 29/12</p><p style="font:var(--text-body-strong)">body-strong · Devis signé le 29/12</p><p style="font:var(--text-secondary)">secondary · Devis signé le 29/12</p></div>
+		<h2>Espacements</h2>
+		<div class="grid"><figure><div class="bar" style="width:var(--space-1)"></div><figcaption>1 · 4</figcaption></figure><figure><div class="bar" style="width:var(--space-2)"></div><figcaption>2 · 8</figcaption></figure><figure><div class="bar" style="width:var(--space-3)"></div><figcaption>3 · 12</figcaption></figure><figure><div class="bar" style="width:var(--space-4)"></div><figcaption>4 · 16</figcaption></figure><figure><div class="bar" style="width:var(--space-6)"></div><figcaption>6 · 24</figcaption></figure><figure><div class="bar" style="width:var(--space-8)"></div><figcaption>8 · 32</figcaption></figure><figure><div class="bar" style="width:var(--space-12)"></div><figcaption>12 · 48</figcaption></figure><figure><div class="bar" style="width:var(--space-screen)"></div><figcaption>screen · 16</figcaption></figure></div>
+		<h2>Arrondis</h2>
+		<div class="grid"><figure><div class="corner" style="border-radius:var(--radius-small)"></div><figcaption>small · 4</figcaption></figure><figure><div class="corner" style="border-radius:var(--radius-medium)"></div><figcaption>medium · 6</figcaption></figure><figure><div class="corner" style="border-radius:var(--radius-large)"></div><figcaption>large · 8</figcaption></figure><figure><div class="corner" style="border-radius:var(--radius-full)"></div><figcaption>full · 9999</figcaption></figure></div>
+		<h2>Cibles tactiles</h2>
+		<div class="grid"><figure><div class="bar" style="height:var(--size-touch-minimum)"></div><figcaption>touch.minimum · 48</figcaption></figure><figure><div class="bar" style="height:var(--size-touch-primary)"></div><figcaption>touch.primary · 56</figcaption></figure></div>
+	</body>
+</html>

@@ -1,0 +1,90 @@
+/**
+ * Do not edit directly, this file was auto-generated.
+ */
+
+:root {
+  --color-white: #ffffff;
+  --color-slate-50: #f2f5f8;
+  --color-slate-100: #e8eef4;
+  --color-slate-200: #e4e8ec;
+  --color-slate-300: #d5dde5;
+  --color-slate-400: #a9b6c3;
+  --color-slate-500: #9aa7b4;
+  --color-slate-600: #7b8794;
+  --color-slate-700: #4a5866;
+  --color-slate-800: #2a3a4a;
+  --color-slate-900: #14202b;
+  --color-slate-950: #0d1620;
+  --color-raspberry-200: #ff9cc0;
+  --color-raspberry-600: #c2255c;
+  --color-green-50: #e6f2eb;
+  --color-green-300: #6fcf97;
+  --color-green-700: #1a7f4b;
+  --color-green-900: #14532d;
+  --color-green-950: #10291b;
+  --color-red-300: #f28b82;
+  --color-red-800: #9b1c1c;
+  --color-teal-300: #6fc2c0;
+  --color-teal-700: #0f6466;
+  --color-blue-300: #8db8ec;
+  --color-blue-700: #1d4e89;
+  --color-indigo-300: #ada3e8;
+  --color-indigo-700: #4b3f8f;
+  --color-terracotta-300: #e0a27e;
+  --color-terracotta-700: #8a4b2a;
+  --color-background-default: #ffffff;
+  --color-background-panel: #f2f5f8;
+  --color-text-primary: #14202b;
+  --color-text-secondary: #4a5866;
+  --color-border-default: #d5dde5;
+  --color-border-step: #7b8794;
+  --color-disabled-fill: #e4e8ec;
+  --color-disabled-border: #d5dde5;
+  --color-disabled-content: #9aa7b4;
+  --color-accent: #c2255c;
+  --color-feedback-success: #1a7f4b;
+  --color-feedback-success-surface: #e6f2eb;
+  --color-feedback-on-success-surface: #14532d;
+  --color-feedback-error: #9b1c1c;
+  --color-inverse-surface: #14202b;
+  --color-inverse-text: #ffffff;
+  --color-inverse-action: #ff9cc0;
+  --color-role-teal-fill: #0f6466;
+  --color-role-blue-fill: #1d4e89;
+  --color-role-indigo-fill: #4b3f8f;
+  --color-role-terracotta-fill: #8a4b2a;
+  --color-role-on-fill: #ffffff;
+  --radius-small: 4px; /** Puces, champs */
+  --radius-medium: 6px; /** Boutons, cartes */
+  --radius-large: 8px; /** Grandes surfaces, feuilles */
+  --radius-full: 9999px; /** Avatars, bouton flottant */
+  --size-touch-minimum: 48px;
+  --size-touch-primary: 56px; /** Bouton principal */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-12: 48px;
+  --space-screen: 16px; /** Marge latérale d'écran */
+  --text-large-title: 800 34px/1.1 Figtree;
+  --text-title: 700 28px/1.1 Figtree;
+  --text-section: 700 20px/1.1 Figtree;
+  --text-button: 700 17px/1.1 Figtree;
+  --text-body: 400 17px/1.5 'Atkinson Hyperlegible';
+  --text-body-strong: 700 17px/1.5 'Atkinson Hyperlegible';
+  --text-secondary: 400 15px/1.5 'Atkinson Hyperlegible';
+  --font-family-display: Figtree; /** Titres, chiffres, boutons */
+  --font-family-text: 'Atkinson Hyperlegible'; /** Texte courant */
+  --font-weight-regular: 400;
+  --font-weight-bold: 700;
+  --font-weight-extrabold: 800;
+  --font-size-small: 15px;
+  --font-size-medium: 17px;
+  --font-size-large: 20px;
+  --font-size-x-large: 28px;
+  --font-size-xx-large: 34px;
+  --font-line-height-tight: 1.1;
+  --font-line-height-normal: 1.5;
+}
