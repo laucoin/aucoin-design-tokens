@@ -1,0 +1,98 @@
+
+//
+// design_tokens.dart
+//
+
+// Do not edit directly, this file was auto-generated.
+
+
+
+import 'dart:ui';
+
+class DesignTokens {
+    DesignTokens._();
+
+    static const colorBlue300 = Color(0xFF8DB8EC);
+    static const colorBlue700 = Color(0xFF1D4E89);
+    static const colorGreen300 = Color(0xFF6FCF97);
+    static const colorGreen50 = Color(0xFFE6F2EB);
+    static const colorGreen700 = Color(0xFF1A7F4B);
+    static const colorGreen900 = Color(0xFF14532D);
+    static const colorGreen950 = Color(0xFF10291B);
+    static const colorIndigo300 = Color(0xFFADA3E8);
+    static const colorIndigo700 = Color(0xFF4B3F8F);
+    static const colorRaspberry200 = Color(0xFFFF9CC0);
+    static const colorRaspberry600 = Color(0xFFC2255C);
+    static const colorRed300 = Color(0xFFF28B82);
+    static const colorRed800 = Color(0xFF9B1C1C);
+    static const colorSlate100 = Color(0xFFE8EEF4);
+    static const colorSlate200 = Color(0xFFE4E8EC);
+    static const colorSlate300 = Color(0xFFD5DDE5);
+    static const colorSlate400 = Color(0xFFA9B6C3);
+    static const colorSlate50 = Color(0xFFF2F5F8);
+    static const colorSlate500 = Color(0xFF9AA7B4);
+    static const colorSlate600 = Color(0xFF7B8794);
+    static const colorSlate700 = Color(0xFF4A5866);
+    static const colorSlate800 = Color(0xFF2A3A4A);
+    static const colorSlate900 = Color(0xFF14202B);
+    static const colorSlate950 = Color(0xFF0D1620);
+    static const colorTeal300 = Color(0xFF6FC2C0);
+    static const colorTeal700 = Color(0xFF0F6466);
+    static const colorTerracotta300 = Color(0xFFE0A27E);
+    static const colorTerracotta700 = Color(0xFF8A4B2A);
+    static const colorWhite = Color(0xFFFFFFFF);
+    static const fontFamilyDisplay = 'Figtree'; /** Titres, chiffres, boutons */
+    static const fontFamilyText = 'Atkinson Hyperlegible'; /** Texte courant */
+    static const fontLineHeightNormal = 1.5;
+    static const fontLineHeightTight = 1.1;
+    static const fontSizeLarge = 20.0;
+    static const fontSizeMedium = 17.0;
+    static const fontSizeSmall = 15.0;
+    static const fontSizeXLarge = 28.0;
+    static const fontSizeXxLarge = 34.0;
+    static const fontWeightBold = 700;
+    static const fontWeightExtrabold = 800;
+    static const fontWeightRegular = 400;
+    static const radiusFull = 9999.0; /** Avatars, bouton flottant */
+    static const radiusLarge = 8.0; /** Grandes surfaces, feuilles */
+    static const radiusMedium = 6.0; /** Boutons, cartes */
+    static const radiusSmall = 4.0; /** Puces, champs */
+    static const sizeTouchMinimum = 48.0;
+    static const sizeTouchPrimary = 56.0; /** Bouton principal */
+    static const space1 = 4.0;
+    static const space12 = 48.0;
+    static const space2 = 8.0;
+    static const space3 = 12.0;
+    static const space4 = 16.0;
+    static const space6 = 24.0;
+    static const space8 = 32.0;
+    static const spaceScreen = 16.0; /** Marge latérale d'écran */
+    static const textBodyFontFamily = 'Atkinson Hyperlegible';
+    static const textBodyFontSize = 17.0;
+    static const textBodyFontWeight = 400;
+    static const textBodyLineHeight = 1.5;
+    static const textBodyStrongFontFamily = 'Atkinson Hyperlegible';
+    static const textBodyStrongFontSize = 17.0;
+    static const textBodyStrongFontWeight = 700;
+    static const textBodyStrongLineHeight = 1.5;
+    static const textButtonFontFamily = 'Figtree';
+    static const textButtonFontSize = 17.0;
+    static const textButtonFontWeight = 700;
+    static const textButtonLineHeight = 1.1;
+    static const textLargeTitleFontFamily = 'Figtree';
+    static const textLargeTitleFontSize = 34.0;
+    static const textLargeTitleFontWeight = 800;
+    static const textLargeTitleLineHeight = 1.1;
+    static const textSecondaryFontFamily = 'Atkinson Hyperlegible';
+    static const textSecondaryFontSize = 15.0;
+    static const textSecondaryFontWeight = 400;
+    static const textSecondaryLineHeight = 1.5;
+    static const textSectionFontFamily = 'Figtree';
+    static const textSectionFontSize = 20.0;
+    static const textSectionFontWeight = 700;
+    static const textSectionLineHeight = 1.1;
+    static const textTitleFontFamily = 'Figtree';
+    static const textTitleFontSize = 28.0;
+    static const textTitleFontWeight = 700;
+    static const textTitleLineHeight = 1.1;
+}
