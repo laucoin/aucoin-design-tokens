@@ -25,8 +25,8 @@ logo uses these tokens, it is not part of them.
 | `site-src/` | Template of the documentation page, styled only with the CSS tokens        |
 | `test/`     | Contrast of every text/background pair; spacing and sizes on the 4 px grid |
 
-Only `tokens/`, `build.mjs`, `site.mjs`, `publish-site.sh`, `site-src/`, `test/` and the Dart package shell (`pubspec.yaml`, `lib/aucoin_design_tokens.dart`) are
-written by hand. Everything else is generated, never edited.
+Only `tokens/`, `build.mjs`, `site.mjs`, `publish-site.sh`, `site-src/`, `test/` and the Dart package shell
+(`pubspec.yaml`, `lib/aucoin_design_tokens.dart`) are written by hand. Everything else is generated, never edited.
 
 ## Tokens
 
@@ -52,7 +52,7 @@ written by hand. Everything else is generated, never edited.
 ## Way of working
 
 - One change = one issue = one branch `laucoin/<type>/<issue number>` (`feat`, `fix`, `refactor`, `docs`, `chore`…), no
-  slug, based on `main`, and one PR into `main`.
+  slug, based on `main`, and one PR into `main` whose summary starts with `Closes #<issue>`.
 - Conventional Commits with the issue number: `feat(#4): …`. At most 5 commits per PR, each one builds. Review feedback
   fixes the faulty commit (`git commit --fixup`, then `rebase --autosquash`).
 - Token sources and generated output in separate commits.
