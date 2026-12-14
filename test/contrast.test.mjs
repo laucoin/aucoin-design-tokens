@@ -25,6 +25,8 @@ const PAIRS = [
 	["role-on-fill", "role-terracotta-fill", TEXT],
 	["border-step", "background-default", UI_PART],
 	["border-step", "background-panel", UI_PART],
+	["character-accent", "background-default", UI_PART],
+	["character-steam", "background-default", UI_PART],
 ];
 
 const readColors = (path) =>

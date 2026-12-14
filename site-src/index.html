@@ -63,6 +63,13 @@
 				background: var(--color-role-teal-fill);
 				border-radius: var(--radius-small);
 			}
+			.character {
+				max-width: calc(var(--space-12) * 5);
+			}
+			.character svg {
+				width: calc(var(--space-12) * 3);
+				height: calc(var(--space-12) * 3);
+			}
 			button {
 				min-height: var(--size-touch-minimum);
 				padding: 0 var(--space-4);
@@ -104,5 +111,11 @@
 		<div class="grid">{{radius}}</div>
 		<h2>Cibles tactiles</h2>
 		<div class="grid">{{touch}}</div>
+		<h2>Personnages</h2>
+		<p>
+			Un seul à l'écran à la fois, jamais pour pousser à signer un devis. Taille minimale : 48 px. Animations coupées si
+			le téléphone demande de réduire les animations ; le ton sobre les remplace par des cartes neutres.
+		</p>
+		<div class="grid">{{characters}}</div>
 	</body>
 </html>

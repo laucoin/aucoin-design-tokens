@@ -34,12 +34,15 @@ dependencies:
       ref: 0.1.0
 ```
 
-Les couleurs existent en deux classes, `LightColors` et `DarkColors` ; le reste est dans `DesignTokens`.
+Les couleurs existent en deux classes, `LightColors` et `DarkColors` ; le reste est dans `DesignTokens`. Les
+personnages sont des chaînes SVG dans `LightCharacters` et `DarkCharacters`, à afficher avec `flutter_svg` :
+`SvgPicture.string(LightCharacters.athena, semanticsLabel: 'Athéna')`.
 
 ### Depuis une page web
 
 La [page de documentation](https://laucoin.github.io/aucoin-design-tokens/) montre chaque jeton et n'utilise que les
-variables CSS. Fichiers publiés : `/latest/css/`, `/latest/json/`, et `/X.Y.Z/css/`, `/X.Y.Z/json/` pour chaque version. Chaque PR ouverte a son aperçu sous `/pr-preview/pr-<n°>/`.
+variables CSS. Fichiers publiés : `css/`, `json/` et `svg/` sous `/latest/` et sous `/X.Y.Z/` pour chaque version.
+Chaque PR ouverte a son aperçu sous `/pr-preview/pr-<n°>/`.
 
 ```html
 <link rel="stylesheet" href="css/tokens.css" /> <link rel="stylesheet" href="css/dark.css" />
