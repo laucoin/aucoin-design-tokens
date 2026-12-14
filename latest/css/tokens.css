@@ -54,6 +54,8 @@
   --color-role-indigo-fill: #4b3f8f;
   --color-role-terracotta-fill: #8a4b2a;
   --color-role-on-fill: #ffffff;
+  --color-character-accent: #c2255c; /** Ailes, joues, étincelles des personnages ; identique en clair et en sombre */
+  --color-character-steam: #7b8794; /** Vapeur de Némésis */
   --radius-small: 4px; /** Puces, champs */
   --radius-medium: 6px; /** Boutons, cartes */
   --radius-large: 8px; /** Grandes surfaces, feuilles */
