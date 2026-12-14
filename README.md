@@ -98,12 +98,12 @@ La branche `main` contient la dernière version des jetons. Chaque version publi
 > [!WARNING]
 > Tout développement doit être fait sur une branche séparée : chaque changement atteint `main` via une pull request.
 
-| Élément | Nommage                                                                    | Exemple                                 |
-| ------- | -------------------------------------------------------------------------- | --------------------------------------- |
-| Branche | `<pseudo>/<type>/<n° issue>`                                               | `laucoin/feat/4`                        |
-| Commit  | [Conventional Commits](https://www.conventionalcommits.org/) + n° d'issue  | `feat(#4): ajoute la couleur framboise` |
-| PR      | Vers `main`, avec le niveau de version attendu (majeur, mineur, correctif) |                                         |
-| Version | Tag [semver](https://semver.org/lang/fr/) `X.Y.Z` posé après la fusion     | `0.1.0`                                 |
+| Élément | Nommage                                                                   | Exemple                                 |
+| ------- | ------------------------------------------------------------------------- | --------------------------------------- |
+| Branche | `<pseudo>/<type>/<n° issue>`, `claude/…` pour l'IA                        | `laucoin/feat/4`                        |
+| Commit  | [Conventional Commits](https://www.conventionalcommits.org/) + n° d'issue | `feat(#4): ajoute la couleur framboise` |
+| PR      | Vers `main`, titrée comme un commit, avec le niveau de version attendu    | `feat(#4): ajoute la couleur framboise` |
+| Version | Tag [semver](https://semver.org/lang/fr/) `X.Y.Z` posé après la fusion    | `0.1.0`                                 |
 
 | Changement                | Version   |
 | ------------------------- | --------- |

@@ -60,8 +60,10 @@ generated, never edited.
 
 ## Way of working
 
-- One change = one issue = one branch `laucoin/<type>/<issue number>` (`feat`, `fix`, `refactor`, `docs`, `chore`…), no
-  slug, based on `main`, and one PR into `main` whose summary starts with `Closes #<issue>`.
+- One change = one issue = one branch `<owner>/<type>/<issue number>` (`feat`, `fix`, `refactor`, `docs`, `chore`…),
+  no slug, based on `main`: owner `claude` for the AI (`claude/feat/4`), the user's git login for the user
+  (`laucoin/feat/4`). One PR into `main` titled like a commit, `<type>(#<issue>): <summary in French>`, whose summary
+  starts with `Closes #<issue>`.
 - Conventional Commits with the issue number: `feat(#4): …`. At most 5 commits per PR, each one builds. Review feedback
   fixes the faulty commit (`git commit --fixup`, then `rebase --autosquash`).
 - Token sources and generated output in separate commits.
@@ -91,13 +93,13 @@ The build script stays dumb: the simplest thing that works, readable by someone 
 - Markdown, YAML and JSON formatted by Prettier: `pnpm format`; the `pre-commit` hook runs `prettier --check` on staged
   files.
 - `git config core.hooksPath .githooks`: enables the hooks. `commit-msg` enforces Conventional Commits and fills
-  `<type>(#<issue>)` from the branch name; `pre-push` asks for confirmation before pushing to `main`, force pushing or
-  deleting a remote branch, and aborts without a terminal.
+  `<type>(#<issue>)` from the branch name; `pre-push` asks for confirmation before pushing to `main`, force pushing (except
+  on `claude/` branches) or deleting a remote branch or tag, and aborts without a terminal.
 
 ## AI permissions
 
-Allowed without asking: create, edit, move and close issues; create branches, write tokens and code, commit and push on
-issue branches (never `main`); open and update pull requests; answer and resolve review threads; read
+Allowed without asking: create, edit, move and close issues; create `claude/` branches, write tokens and code, commit and
+push on them, force push with `--force-with-lease` on them only (never `main`, a user's branch or a tag); open and update pull requests; answer and resolve review threads; read
 `laucoin/aucoin-habitat` for reference.
 
 Forbidden, unless the user asks explicitly in the conversation:
