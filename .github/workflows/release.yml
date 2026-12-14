@@ -3,6 +3,7 @@ name: Release
 on:
   push:
     branches: [main]
+  workflow_dispatch:
 
 concurrency:
   group: release
@@ -10,6 +11,7 @@ concurrency:
 
 jobs:
   checks:
+    if: github.ref_name == 'main'
     uses: ./.github/workflows/checks.yml
 
   release:
