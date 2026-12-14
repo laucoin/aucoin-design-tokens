@@ -1,0 +1,42 @@
+{
+	"permissions": {
+		"deny": [
+			"Bash(gh pr merge:*)",
+			"Bash(gh repo edit:*)",
+			"Bash(gh repo delete:*)",
+			"Bash(gh repo create:*)",
+			"Bash(gh secret:*)",
+			"Bash(gh variable:*)",
+			"Bash(gh auth:*)",
+			"Bash(gh ssh-key:*)",
+			"Bash(gh gpg-key:*)",
+			"Bash(gh api -X PUT repos/laucoin/aucoin-design-tokens/pulls:*)",
+			"Bash(gh api -X PATCH repos/laucoin/aucoin-design-tokens -:*)",
+			"Bash(gh api -X PUT repos/laucoin/aucoin-design-tokens/branches:*)",
+			"Bash(gh api -X POST repos/laucoin/aucoin-design-tokens/rulesets:*)",
+			"Bash(gh api user:*)",
+			"Bash(git push origin main:*)",
+			"Bash(gh release edit:*)",
+			"Bash(gh release delete:*)",
+			"Bash(gh release delete-asset:*)",
+			"Bash(gh release upload:*)",
+			"Bash(gh api -X PATCH repos/laucoin/aucoin-design-tokens/releases:*)",
+			"Bash(gh api -X DELETE repos/laucoin/aucoin-design-tokens/releases:*)",
+			"Bash(gh api -X PATCH repos/laucoin/aucoin-design-tokens/git/refs/tags:*)",
+			"Bash(gh api -X DELETE repos/laucoin/aucoin-design-tokens/git/refs/tags:*)",
+			"Bash(git tag:*)",
+			"Bash(git push --tags:*)",
+			"Bash(git push origin --tags:*)",
+			"Bash(git push origin refs/tags:*)",
+			"Bash(gh release create:*)",
+			"Bash(git push origin --delete refs/tags:*)",
+			"Bash(git push origin :refs/tags:*)",
+			"Bash(git push --tags --force:*)",
+			"Bash(git push origin HEAD:main:*)",
+			"Bash(git config --global:*)",
+			"Read(~/.ssh/**)",
+			"Read(~/.config/**)",
+			"Read(~/.gitconfig)"
+		]
+	}
+}

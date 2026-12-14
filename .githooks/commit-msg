@@ -1,0 +1,43 @@
+#!/bin/sh
+FILE="$1"
+MSG=$(head -n 1 "$FILE")
+KEYWORDS='build|chore|ci|docs|feat|fix|perf|refactor|revert|style|test|BREAKING_CHANGE'
+REGEX="^($KEYWORDS)(\([#A-Za-z0-9_ -]+\))?!?[[:space:]]?:[[:space:]].+"
+
+is_valid() { printf '%s' "$1" | grep -Eiq "$REGEX"; }
+
+case "$MSG" in
+	"Merge "*|'Revert "'*|"fixup! "*|"squash! "*|"[skip ci]"*) exit 0 ;;
+esac
+is_valid "$MSG" && exit 0
+
+if printf '%s' "$MSG" | grep -Eiq '^wip'; then
+	printf '[skip ci] %s\n' "$MSG" > "$FILE"
+	echo "WIP commit: \"[skip ci]\" prefix added"
+	exit 0
+fi
+
+BRANCH=$(git branch --show-current)
+KEYWORD=$(printf '%s' "$BRANCH" | cut -d/ -f2 | grep -Eio "^($KEYWORDS)$")
+STORY=$(printf '%s' "${BRANCH##*/}" | grep -Eo '^[0-9]+')
+if [ -n "$KEYWORD" ]; then
+	for CANDIDATE in "$KEYWORD(#$STORY): $MSG" "$KEYWORD: $MSG"; do
+		[ -z "$STORY" ] && [ "$CANDIDATE" != "$KEYWORD: $MSG" ] && continue
+		if is_valid "$CANDIDATE"; then
+			printf '%s\n' "$CANDIDATE" > "$FILE"
+			echo "Commit message rewritten from branch \"$BRANCH\": $CANDIDATE"
+			exit 0
+		fi
+	done
+fi
+
+cat >&2 <<MSG_END
+
+✖ Commit message "$MSG" does not follow Conventional Commits.
+
+  Expected: <type>(#<issue>): <summary>   e.g. feat(#15): ajoute la couleur framboise
+  Types:    $(printf '%s' "$KEYWORDS" | sed 's/|/, /g')
+  Or start with "wip" to skip CI.
+
+MSG_END
+exit 1

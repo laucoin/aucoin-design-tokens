@@ -1,0 +1,100 @@
+# Aucoin Design Tokens
+
+[![W3C Design Tokens](https://img.shields.io/badge/W3C-Design_Tokens-005A9C?logo=w3c&logoColor=white)](https://www.designtokens.org)
+[![Style Dictionary](https://img.shields.io/badge/Style_Dictionary-1E1E1E)](https://styledictionary.com)
+[![Flutter](https://img.shields.io/badge/Flutter-02569B?logo=flutter&logoColor=white)](https://flutter.dev)
+
+## Ce dépôt 📖
+
+Jetons de design personnels : couleurs, typographie, espacements, rayons, ombres, animations, style des composants et
+personnages. Une seule source, plusieurs sorties : un package Dart (thème Flutter) et des variables CSS.
+
+Aucune marque ici : un logo utilise ces jetons, il n'en fait pas partie.
+
+| Dossier   | Contenu                                                           |
+| --------- | ----------------------------------------------------------------- |
+| `tokens/` | Source : JSON au format W3C Design Tokens, un fichier par famille |
+| `dart/`   | Package Flutter généré                                            |
+| `css/`    | Variables CSS générées                                            |
+
+Instructions pour les agents IA, en anglais : [CLAUDE.md](CLAUDE.md).
+
+## Comment l'utiliser ? ⚙️
+
+### Depuis une app Flutter
+
+Dépendance git épinglée sur un tag, dans `pubspec.yaml` :
+
+```yaml
+dependencies:
+  aucoin_design_tokens:
+    git:
+      url: https://github.com/laucoin/aucoin-design-tokens.git
+      path: dart
+      ref: v0.1.0
+```
+
+### Prérequis pour contribuer
+
+- [NVM](https://github.com/nvm-sh/nvm) pour Node (version dans [`.nvmrc`](.nvmrc)) et [pnpm](https://pnpm.io/installation)
+
+#### Versions supportées
+
+| Outil   | Minimum                     | Politique                               |
+| ------- | --------------------------- | --------------------------------------- |
+| Node    | Celle de [`.nvmrc`](.nvmrc) | LTS seulement, montée par une PR dédiée |
+| Flutter | 3.50                        | Dernière stable                         |
+
+### Installer
+
+1. Cloner ce dépôt avec :
+   ```shell
+   git clone git@github.com:laucoin/aucoin-design-tokens.git
+   ```
+2. Se placer dans le répertoire du projet
+   ```shell
+   cd aucoin-design-tokens/
+   ```
+3. Installer Node et les dépendances
+   ```shell
+   nvm install && corepack enable pnpm && pnpm install
+   ```
+4. Activer les hooks git : message de commit en Conventional Commits, confirmation avant un push sur `main`, un push
+   forcé ou une suppression de branche
+   ```shell
+   git config core.hooksPath .githooks
+   ```
+
+## Contribuer 💻
+
+La branche `main` contient la dernière version des jetons. Chaque version publiée porte un tag `vX.Y.Z`.
+
+> [!WARNING]
+> Tout développement doit être fait sur une branche séparée : chaque changement atteint `main` via une pull request.
+
+| Élément | Nommage                                                                    | Exemple                                 |
+| ------- | -------------------------------------------------------------------------- | --------------------------------------- |
+| Branche | `<pseudo>/<type>/<n° issue>`                                               | `laucoin/feat/4`                        |
+| Commit  | [Conventional Commits](https://www.conventionalcommits.org/) + n° d'issue  | `feat(#4): ajoute la couleur framboise` |
+| PR      | Vers `main`, avec le niveau de version attendu (majeur, mineur, correctif) |                                         |
+| Version | Tag [semver](https://semver.org/lang/fr/) `vX.Y.Z` posé après la fusion    | `v0.1.0`                                |
+
+| Changement                | Version   |
+| ------------------------- | --------- |
+| Jeton supprimé ou renommé | Majeure   |
+| Jeton ajouté              | Mineure   |
+| Valeur modifiée           | Correctif |
+
+- Seuls les fichiers de `tokens/` s'écrivent à la main : `dart/` et `css/` sont générés.
+- Issues et pull requests suivent les gabarits de [`.github/`](.github).
+
+## Contributeurs 🧑‍💻
+
+<table>
+  <tbody>
+    <tr>
+      <td align="center" valign="top" width="14.28%"><a href="https://doc.laucoin.fr/resume"><img src="https://avatars.githubusercontent.com/u/31480129?v=4?s=100" width="100px;" alt="Luc AUCOIN"/><br /><sub><b>Luc AUCOIN</b></sub></a></td>
+      <td align="center" valign="top" width="14.28%"><a href="https://claude.ai"><img src="https://github.com/anthropics.png" width="100px;" alt="Claude"/><br /><sub><b>Claude</b></sub></a><br />un ami fidèle</td>
+    </tr>
+  </tbody>
+</table>

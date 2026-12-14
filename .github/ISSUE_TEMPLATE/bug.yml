@@ -1,0 +1,41 @@
+name: "🐛 Bug"
+description: Une sortie générée fausse ou un jeton qui ne respecte pas les règles
+title: "🐛 bug: "
+labels: ["bug"]
+body:
+  - type: textarea
+    id: behavior
+    attributes:
+      label: "🔄 Comportement observé vs attendu"
+      value: |
+        - **Observé** :
+        - **Attendu** :
+    validations:
+      required: true
+
+  - type: input
+    id: version
+    attributes:
+      label: "🏷️ Version des jetons"
+      placeholder: "ex. v0.3.0"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: output
+    attributes:
+      label: "📦 Sortie concernée"
+      options:
+        - Package Dart
+        - Variables CSS
+        - Source JSON
+    validations:
+      required: true
+
+  - type: textarea
+    id: screenshots
+    attributes:
+      label: "📸 Captures d'écran"
+      placeholder: "Glissez ou collez vos captures ici..."
+    validations:
+      required: false
