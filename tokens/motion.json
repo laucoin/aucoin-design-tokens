@@ -1,0 +1,48 @@
+{
+	"motion": {
+		"duration": {
+			"$type": "duration",
+			"quick": {
+				"$value": { "value": 300, "unit": "ms" },
+				"$description": "Survol, focus, petits changements d'état"
+			},
+			"moderate": {
+				"$value": { "value": 450, "unit": "ms" },
+				"$description": "Déplacement, apparition d'un élément"
+			},
+			"slow": {
+				"$value": { "value": 600, "unit": "ms" },
+				"$description": "Grandes surfaces, feuilles, transitions d'écran"
+			},
+			"character": {
+				"hermes": {
+					"$value": { "value": 3200, "unit": "ms" },
+					"$description": "Cycle d'Hermès ; chaque geste dure une fraction entière du cycle"
+				},
+				"athena": {
+					"$value": { "value": 1400, "unit": "ms" },
+					"$description": "Cycle d'Athéna ; chaque geste dure une fraction entière du cycle"
+				},
+				"nemesis": {
+					"$value": { "value": 3000, "unit": "ms" },
+					"$description": "Cycle de Némésis ; chaque geste dure une fraction entière du cycle"
+				},
+				"hephaestus": {
+					"$value": { "value": 2600, "unit": "ms" },
+					"$description": "Cycle d'Héphaïstos ; chaque geste dure une fraction entière du cycle"
+				}
+			}
+		},
+		"easing": {
+			"$type": "cubicBezier",
+			"standard": {
+				"$value": [0.4, 0, 0.2, 1],
+				"$description": "Transitions d'interface, entrées, vapeur"
+			},
+			"gesture": {
+				"$value": [0.42, 0, 0.58, 1],
+				"$description": "Gestes en boucle des personnages"
+			}
+		}
+	}
+}

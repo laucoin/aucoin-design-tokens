@@ -9,6 +9,8 @@
 
 import 'dart:ui';
 
+import 'package:flutter/animation.dart';
+
 class DesignTokens {
     DesignTokens._();
 
@@ -53,6 +55,15 @@ class DesignTokens {
     static const fontWeightBold = 700;
     static const fontWeightExtrabold = 800;
     static const fontWeightRegular = 400;
+    static const motionDurationCharacterAthena = Duration(milliseconds: 1400); /** Cycle d'Athéna ; chaque geste dure une fraction entière du cycle */
+    static const motionDurationCharacterHephaestus = Duration(milliseconds: 2600); /** Cycle d'Héphaïstos ; chaque geste dure une fraction entière du cycle */
+    static const motionDurationCharacterHermes = Duration(milliseconds: 3200); /** Cycle d'Hermès ; chaque geste dure une fraction entière du cycle */
+    static const motionDurationCharacterNemesis = Duration(milliseconds: 3000); /** Cycle de Némésis ; chaque geste dure une fraction entière du cycle */
+    static const motionDurationModerate = Duration(milliseconds: 450); /** Déplacement, apparition d'un élément */
+    static const motionDurationQuick = Duration(milliseconds: 300); /** Survol, focus, petits changements d'état */
+    static const motionDurationSlow = Duration(milliseconds: 600); /** Grandes surfaces, feuilles, transitions d'écran */
+    static const motionEasingGesture = Cubic(0.42, 0, 0.58, 1); /** Gestes en boucle des personnages */
+    static const motionEasingStandard = Cubic(0.4, 0, 0.2, 1); /** Transitions d'interface, entrées, vapeur */
     static const radiusFull = 9999.0; /** Avatars, bouton flottant */
     static const radiusLarge = 8.0; /** Grandes surfaces, feuilles */
     static const radiusMedium = 6.0; /** Boutons, cartes */

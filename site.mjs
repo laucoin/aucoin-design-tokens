@@ -11,7 +11,7 @@ const CHARACTERS = JSON.parse(readFileSync("site-src/characters.json", "utf8"));
 const variable = (path) => `var(--${path.join("-")})`;
 
 const leaves = (node, path = []) =>
-	typeof node !== "object" || "value" in node || "fontFamily" in node
+	typeof node !== "object" || Array.isArray(node) || "value" in node || "fontFamily" in node
 		? [[path, node]]
 		: Object.entries(node).flatMap(([key, child]) => leaves(child, [...path, key]));
 
@@ -27,6 +27,12 @@ const bar =
 
 const radius = ([path, value]) =>
 	`<figure><div class="corner" style="border-radius:${variable(path)}"></div><figcaption>${path.slice(1).join(".")} · ${value.value}</figcaption></figure>`;
+
+const motion = ([path, value]) => {
+	const property = path[1] === "easing" ? "animation-timing-function" : "animation-duration";
+	const label = path[1] === "easing" ? `cubic-bezier(${value.join(", ")})` : `${value.value} ms`;
+	return `<figure><div class="track"><div class="dot" style="${property}:${variable(path)}"></div></div><figcaption>${path.slice(1).join(".")} · ${label}</figcaption></figure>`;
+};
 
 const character = (file) => {
 	const svg = replaceAliases(readFileSync(`${CHARACTERS_PATH}${file}`, "utf8"), variable).replace(
@@ -44,6 +50,7 @@ const sections = {
 	"{{text}}": leaves(TOKENS.text, ["text"]).map(textStyle).join(""),
 	"{{space}}": leaves(TOKENS.space, ["space"]).map(bar("width")).join(""),
 	"{{radius}}": leaves(TOKENS.radius, ["radius"]).map(radius).join(""),
+	"{{motion}}": leaves(TOKENS.motion, ["motion"]).map(motion).join(""),
 	"{{touch}}": leaves(TOKENS.size, ["size"]).map(bar("height")).join(""),
 };
 

@@ -56,6 +56,15 @@
   --color-role-on-fill: #ffffff;
   --color-character-accent: #c2255c; /** Ailes, joues, étincelles des personnages ; identique en clair et en sombre */
   --color-character-steam: #7b8794; /** Vapeur de Némésis */
+  --motion-duration-quick: 0.3s; /** Survol, focus, petits changements d'état */
+  --motion-duration-moderate: 0.45s; /** Déplacement, apparition d'un élément */
+  --motion-duration-slow: 0.6s; /** Grandes surfaces, feuilles, transitions d'écran */
+  --motion-duration-character-hermes: 3.2s; /** Cycle d'Hermès ; chaque geste dure une fraction entière du cycle */
+  --motion-duration-character-athena: 1.4s; /** Cycle d'Athéna ; chaque geste dure une fraction entière du cycle */
+  --motion-duration-character-nemesis: 3s; /** Cycle de Némésis ; chaque geste dure une fraction entière du cycle */
+  --motion-duration-character-hephaestus: 2.6s; /** Cycle d'Héphaïstos ; chaque geste dure une fraction entière du cycle */
+  --motion-easing-standard: cubic-bezier(0.4, 0, 0.2, 1); /** Transitions d'interface, entrées, vapeur */
+  --motion-easing-gesture: cubic-bezier(0.42, 0, 0.58, 1); /** Gestes en boucle des personnages */
   --radius-small: 4px; /** Puces, champs */
   --radius-medium: 6px; /** Boutons, cartes */
   --radius-large: 8px; /** Grandes surfaces, feuilles */

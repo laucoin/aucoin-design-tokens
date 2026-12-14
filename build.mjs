@@ -19,19 +19,44 @@ StyleDictionary.registerTransform({
 	transform: (token) => `'${token.$value}'`,
 });
 
+StyleDictionary.registerTransform({
+	name: "duration/flutter/literal",
+	type: "value",
+	filter: (token) => token.$type === "duration",
+	transform: (token) => `Duration(milliseconds: ${token.$value.value})`,
+});
+
+StyleDictionary.registerTransform({
+	name: "cubicBezier/flutter/literal",
+	type: "value",
+	filter: (token) => token.$type === "cubicBezier",
+	transform: (token) => `Cubic(${token.$value.join(", ")})`,
+});
+
+StyleDictionary.registerFormat({
+	name: "flutter/class.dart/animation",
+	format: async (options) =>
+		(await StyleDictionary.hooks.formats["flutter/class.dart"](options)).replace(
+			"import 'dart:ui';",
+			"import 'dart:ui';\n\nimport 'package:flutter/animation.dart';",
+		),
+});
+
 const isSemanticColor = (token) => token.filePath.endsWith("light.json") || token.filePath.endsWith("dark.json");
 
-const dartPlatform = (className, destination, filter) => ({
+const dartPlatform = (className, destination, filter, format = "flutter/class.dart") => ({
 	transforms: [
 		"attribute/cti",
 		"name/camel",
 		"color/hex8flutter",
 		"dimension/flutter/double",
 		"fontFamily/flutter/literal",
+		"duration/flutter/literal",
+		"cubicBezier/flutter/literal",
 	],
 	expand: { include: ["typography"] },
 	buildPath: DART_PATH,
-	files: [{ destination, format: "flutter/class.dart", filter, options: { className } }],
+	files: [{ destination, format, filter, options: { className } }],
 });
 
 const cssPlatform = (selector, destination, filter) => ({
@@ -54,7 +79,12 @@ const build = (mode, platforms) =>
 	}).buildAllPlatforms();
 
 await build("light", {
-	dartBase: dartPlatform("DesignTokens", "design_tokens.dart", (token) => !isSemanticColor(token)),
+	dartBase: dartPlatform(
+		"DesignTokens",
+		"design_tokens.dart",
+		(token) => !isSemanticColor(token),
+		"flutter/class.dart/animation",
+	),
 	dartLight: dartPlatform("LightColors", "light_colors.dart", isSemanticColor),
 	css: cssPlatform(":root", "tokens.css"),
 	json: jsonPlatform("tokens.json"),
