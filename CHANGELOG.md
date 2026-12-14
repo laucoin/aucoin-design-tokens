@@ -1,0 +1,13 @@
+## 1.0.0 (2026-12-14)
+
+### Features
+
+* **#11:** animer les personnages ([#12](https://github.com/laucoin/aucoin-design-tokens/issues/12)) ([ce3a2fd](https://github.com/laucoin/aucoin-design-tokens/commit/ce3a2fd249faa3a5c8b8655a2d91c8e8fbca567b)), closes [#11](https://github.com/laucoin/aucoin-design-tokens/issues/11), references [#11](https://github.com/laucoin/aucoin-design-tokens/issues/11)
+* **#15:** publie les jetons sur GitHub Packages ([#16](https://github.com/laucoin/aucoin-design-tokens/issues/16)) ([4b67840](https://github.com/laucoin/aucoin-design-tokens/commit/4b678409538aec6ad2e46a654d541554805dedb3)), closes [#15](https://github.com/laucoin/aucoin-design-tokens/issues/15), references [#15](https://github.com/laucoin/aucoin-design-tokens/issues/15)
+* **#3:** premier jeu de jetons et sorties Dart et CSS ([#4](https://github.com/laucoin/aucoin-design-tokens/issues/4)) ([585d257](https://github.com/laucoin/aucoin-design-tokens/commit/585d257f635dcc1977d73f31df2ab0b99feba96d)), references [#3](https://github.com/laucoin/aucoin-design-tokens/issues/3) [#3](https://github.com/laucoin/aucoin-design-tokens/issues/3) [#7B8794](https://github.com/laucoin/aucoin-design-tokens/issues/7B8794) [#9AA7B4](https://github.com/laucoin/aucoin-design-tokens/issues/9AA7B4)
+* **#5:** page de doc générée et publication GitHub Pages ([#6](https://github.com/laucoin/aucoin-design-tokens/issues/6)) ([2f9194f](https://github.com/laucoin/aucoin-design-tokens/commit/2f9194f98a5f39aefc386d132435a6df24348870)), references [#5](https://github.com/laucoin/aucoin-design-tokens/issues/5) [#5](https://github.com/laucoin/aucoin-design-tokens/issues/5)
+* **#7:** les quatre personnages ([#10](https://github.com/laucoin/aucoin-design-tokens/issues/10)) ([d6bbe31](https://github.com/laucoin/aucoin-design-tokens/commit/d6bbe31eff23097128b7745aec19472c7ca356bf)), closes [#7](https://github.com/laucoin/aucoin-design-tokens/issues/7), references [#7](https://github.com/laucoin/aucoin-design-tokens/issues/7) [#C2255C](https://github.com/laucoin/aucoin-design-tokens/issues/C2255C) [#7B8794](https://github.com/laucoin/aucoin-design-tokens/issues/7B8794)
+
+### Bug Fixes
+
+* **#20:** lancer la release à la main ([#21](https://github.com/laucoin/aucoin-design-tokens/issues/21)) ([ff1be5f](https://github.com/laucoin/aucoin-design-tokens/commit/ff1be5f1b90f0710624cd2827810363879ba546a)), closes [#20](https://github.com/laucoin/aucoin-design-tokens/issues/20), references [#20](https://github.com/laucoin/aucoin-design-tokens/issues/20) [#19](https://github.com/laucoin/aucoin-design-tokens/issues/19)
