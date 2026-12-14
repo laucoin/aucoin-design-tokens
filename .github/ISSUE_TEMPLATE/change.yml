@@ -21,14 +21,3 @@ body:
         - `color.feedback.warning` : clair `#…`, sombre `#…`
     validations:
       required: true
-
-  - type: dropdown
-    id: bump
-    attributes:
-      label: "🏷️ Version attendue"
-      options:
-        - Majeure (jeton supprimé ou renommé)
-        - Mineure (jeton ajouté)
-        - Correctif (valeur modifiée)
-    validations:
-      required: true

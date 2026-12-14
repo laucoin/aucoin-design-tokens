@@ -28,7 +28,7 @@ logo uses these tokens, it is not part of them.
 
 `tokens/characters/` holds the four characters as SVG; their colours are token aliases (`fill="{color.text.primary}"`).
 
-Only `tokens/`, `build.mjs`, `characters.mjs`, `aliases.mjs`, `site.mjs`, `publish-site.sh`, `site-src/`, `test/` and
+Only `tokens/`, `.releaserc.json`, `build.mjs`, `characters.mjs`, `aliases.mjs`, `site.mjs`, `publish-site.sh`, `site-src/`, `test/` and
 the Dart package shell (`pubspec.yaml`, `lib/aucoin_design_tokens.dart`) are written by hand. Everything else is
 generated, never edited.
 
@@ -52,14 +52,15 @@ generated, never edited.
 
 ## Versions
 
-- Semver tags `X.Y.Z`, without a `v` prefix, set by the user only. Consumers pin a tag: a git ref, or the exact npm
-  version.
-- Each tag publishes `@laucoin/aucoin-design-tokens@X.Y.Z` (`css/`, `json/`, `svg/`) on GitHub Packages; the version
-  comes from the tag, `package.json` stays at `0.0.0`.
+- Semver tags `X.Y.Z`, without a `v` prefix, set by semantic-release on every push to `main`, never by hand. Consumers
+  pin a tag: a git ref, or the exact npm version.
+- The PR title's type sets the bump, as it becomes the squashed commit: `!` major (a token removed or renamed), `feat`
+  minor (a token added), `fix` patch (a value changed without breaking a contrast pair); other types release nothing.
+- Each release publishes `@laucoin/aucoin-design-tokens@X.Y.Z` (`css/`, `json/`, `svg/`) on GitHub Packages, which keeps
+  the last 5 versions; the version comes from the tag, `package.json` stays at `0.0.0`. Its notes go to the GitHub
+  Release and `CHANGELOG.md`.
 - GitHub Pages (branch `gh-pages`) publishes the documentation page at the root, `css/` and `json/` of `main` under
   `/latest/`, and of each tag under `/X.Y.Z/`. Each open PR gets a preview under `/pr-preview/pr-<number>/`.
-- Major: a token removed or renamed. Minor: a token added. Patch: a value changed without breaking a contrast pair.
-- Every PR says which bump it calls for.
 
 ## Way of working
 

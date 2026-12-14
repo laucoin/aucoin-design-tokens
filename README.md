@@ -52,7 +52,9 @@ Le thème sombre s'active avec `data-theme="dark"` sur un élément parent.
 
 ### Depuis un projet npm
 
-Chaque tag `X.Y.Z` publie `@laucoin/aucoin-design-tokens@X.Y.Z` sur GitHub Packages, avec `css/`, `json/` et `svg/`.
+Chaque version `X.Y.Z`, posée automatiquement à la fusion sur `main`, publie `@laucoin/aucoin-design-tokens@X.Y.Z` sur
+GitHub Packages, avec `css/`, `json/` et `svg/`. Seules les 5 dernières versions y restent ; leurs notes sont dans
+[CHANGELOG.md](CHANGELOG.md).
 Le registre demande un jeton GitHub avec le droit `read:packages`, passé par `NODE_AUTH_TOKEN`, dans le `.npmrc` du
 projet :
 
