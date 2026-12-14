@@ -88,6 +88,16 @@
 			"on-fill": {
 				"$value": "{color.slate.950}"
 			}
+		},
+		"character": {
+			"accent": {
+				"$value": "{color.raspberry.600}",
+				"$description": "Ailes, joues, étincelles des personnages ; identique en clair et en sombre"
+			},
+			"steam": {
+				"$value": "{color.slate.600}",
+				"$description": "Vapeur de Némésis"
+			}
 		}
 	}
 }

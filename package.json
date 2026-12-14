@@ -3,9 +3,9 @@
 	"private": true,
 	"packageManager": "pnpm@12.18.0",
 	"scripts": {
-		"build": "node build.mjs",
+		"build": "node build.mjs && node characters.mjs",
 		"test": "node --test test/*.test.mjs",
-		"check:generated": "pnpm build && git diff --exit-code -- css dart json",
+		"check:generated": "pnpm build && git diff --exit-code -- css dart json svg",
 		"format": "prettier --write .",
 		"format:check": "prettier --check .",
 		"site": "./publish-site.sh"

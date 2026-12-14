@@ -1,9 +1,12 @@
-import { readFileSync, writeFileSync, mkdirSync } from "node:fs";
+import { readFileSync, readdirSync, writeFileSync, mkdirSync } from "node:fs";
+import { replaceAliases } from "./aliases.mjs";
 
 const SITE_PATH = "site/";
 const TOKENS = JSON.parse(readFileSync("json/tokens.json", "utf8"));
 const DARK = JSON.parse(readFileSync("json/dark.json", "utf8"));
 const TEMPLATE = readFileSync("site-src/index.html", "utf8");
+const CHARACTERS_PATH = "tokens/characters/";
+const CHARACTERS = JSON.parse(readFileSync("site-src/characters.json", "utf8"));
 
 const variable = (path) => `var(--${path.join("-")})`;
 
@@ -25,7 +28,18 @@ const bar =
 const radius = ([path, value]) =>
 	`<figure><div class="corner" style="border-radius:${variable(path)}"></div><figcaption>${path.slice(1).join(".")} · ${value.value}</figcaption></figure>`;
 
+const character = (file) => {
+	const svg = replaceAliases(readFileSync(`${CHARACTERS_PATH}${file}`, "utf8"), variable).replace(
+		'role="img"',
+		'aria-hidden="true"',
+	);
+	const [, name] = svg.match(/aria-label="([^"]+)"/);
+	const { role, movement, example } = CHARACTERS[file.replace(".svg", "")];
+	return `<figure class="character">${svg}<figcaption><b>${name}</b> · ${role} ${movement} Exemple : « ${example} »</figcaption></figure>`;
+};
+
 const sections = {
+	"{{characters}}": readdirSync(CHARACTERS_PATH).map(character).join(""),
 	"{{colors}}": leaves(DARK.color, ["color"]).map(swatch).join(""),
 	"{{text}}": leaves(TOKENS.text, ["text"]).map(textStyle).join(""),
 	"{{space}}": leaves(TOKENS.space, ["space"]).map(bar("width")).join(""),

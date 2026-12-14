@@ -1,0 +1,22 @@
+{
+	"athena": {
+		"role": "Celle qui félicite : entretien à l'heure, chantier terminé, carnet complet.",
+		"movement": "Saute de joie, étincelles.",
+		"example": "Carnet complet. Le futur acheteur de ta maison ne le sait pas encore, mais il t'adore."
+	},
+	"hephaestus": {
+		"role": "Monsieur Je-sais-tout : conseils, mises en garde, comparatifs.",
+		"movement": "Remonte ses lunettes, lève le doigt.",
+		"example": "PAC sans isoler les combles ? Tu vas chauffer les pigeons. Isole d'abord, remercie-moi après."
+	},
+	"hermes": {
+		"role": "Le pote qui charrie : retards d'entretien, relances oubliées.",
+		"movement": "Rebondit, lève un sourcil, cligne de l'œil.",
+		"example": "Purger les radiateurs, c'est 10 minutes. T'as mis plus longtemps à choisir ta série hier soir."
+	},
+	"nemesis": {
+		"role": "Le sale quart d'heure : l'argent dû, la facture pas réclamée.",
+		"movement": "S'avance, fixe, fulmine.",
+		"example": "1 200 € versés, zéro facture. C'est mignon, la confiance."
+	}
+}

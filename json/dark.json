@@ -43,6 +43,10 @@
         "fill": "#E0A27E"
       },
       "on-fill": "#0D1620"
+    },
+    "character": {
+      "accent": "#C2255C",
+      "steam": "#7B8794"
     }
   }
 }
