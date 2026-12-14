@@ -1,17 +1,29 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="Némésis">
-	<desc>Le sale quart d'heure : l'argent dû, la facture pas réclamée. S'avance, fixe, fulmine. Exemple : « 1 200 € versés, zéro facture. C'est mignon, la confiance. »</desc>
-	<g id="steam" fill="none" stroke="#7B8794" stroke-width="3" stroke-linecap="round">
+	<g id="nemesis-steam" fill="none" stroke="#7B8794" stroke-width="3" stroke-linecap="round">
 		<path d="M24 46 q-6 -4 -4 -12" />
 		<path d="M96 46 q6 -4 4 -12" />
 	</g>
-	<g id="body">
-		<polygon points="60,28 96,64 60,100 24,64" fill="#E8EEF4" stroke="#E8EEF4" stroke-width="10" stroke-linejoin="round" />
+	<g id="nemesis-body">
+		<polygon
+			points="60,28 96,64 60,100 24,64"
+			fill="#E8EEF4"
+			stroke="#E8EEF4"
+			stroke-width="10"
+			stroke-linejoin="round"
+		/>
 		<path d="M42 50 L56 58" stroke="#0D1620" stroke-width="4" stroke-linecap="round" />
 		<path d="M78 50 L64 58" stroke="#0D1620" stroke-width="4" stroke-linecap="round" />
 		<ellipse cx="50" cy="64" rx="6" ry="3.4" fill="#0D1620" />
 		<ellipse cx="70" cy="64" rx="6" ry="3.4" fill="#0D1620" />
 		<circle cx="51" cy="64" r="2.6" fill="#C2255C" />
 		<circle cx="69" cy="64" r="2.6" fill="#C2255C" />
-		<path d="M50 80 L53 78 H67 L70 80" fill="none" stroke="#0D1620" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
+		<path
+			d="M50 80 L53 78 H67 L70 80"
+			fill="none"
+			stroke="#0D1620"
+			stroke-width="3.5"
+			stroke-linecap="round"
+			stroke-linejoin="round"
+		/>
 	</g>
 </svg>
