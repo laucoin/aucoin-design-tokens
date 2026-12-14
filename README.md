@@ -50,6 +50,26 @@ Chaque PR ouverte a son aperçu sous `/pr-preview/pr-<n°>/`.
 
 Le thème sombre s'active avec `data-theme="dark"` sur un élément parent.
 
+### Depuis un projet npm
+
+Chaque tag `X.Y.Z` publie `@laucoin/aucoin-design-tokens@X.Y.Z` sur GitHub Packages, avec `css/`, `json/` et `svg/`.
+Le registre demande un jeton GitHub avec le droit `read:packages`, passé par `NODE_AUTH_TOKEN`, dans le `.npmrc` du
+projet :
+
+```ini
+@laucoin:registry=https://npm.pkg.github.com
+//npm.pkg.github.com/:_authToken=${NODE_AUTH_TOKEN}
+```
+
+Installer en version exacte :
+
+```shell
+pnpm add -E @laucoin/aucoin-design-tokens
+```
+
+Chaque fichier s'importe par son chemin : `@laucoin/aucoin-design-tokens/css/tokens.css`,
+`@laucoin/aucoin-design-tokens/json/dark.json`, `@laucoin/aucoin-design-tokens/svg/light/athena.svg`.
+
 ### Règles d'usage
 
 - Taille de texte minimale : 14 px.
