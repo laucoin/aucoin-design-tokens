@@ -1,0 +1,34 @@
+name: "🎨 Évolution"
+description: Ajouter, modifier ou retirer des jetons
+title: "🎨 "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: need
+    attributes:
+      label: "🎯 Besoin"
+      description: Pour quoi faire.
+      placeholder: "Une couleur d'avertissement pour ..."
+    validations:
+      required: true
+
+  - type: textarea
+    id: tokens
+    attributes:
+      label: "🧱 Jetons concernés"
+      description: Nom, valeur en clair et en sombre, ou lien vers la charte.
+      value: |
+        - `color.feedback.warning` : clair `#…`, sombre `#…`
+    validations:
+      required: true
+
+  - type: dropdown
+    id: bump
+    attributes:
+      label: "🏷️ Version attendue"
+      options:
+        - Majeure (jeton supprimé ou renommé)
+        - Mineure (jeton ajouté)
+        - Correctif (valeur modifiée)
+    validations:
+      required: true
