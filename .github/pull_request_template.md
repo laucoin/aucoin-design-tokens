@@ -1,6 +1,6 @@
 ## 📝 Résumé
 
-Issue #
+Closes #
 
 <!-- Le but du changement, en une ou deux phrases. -->
 
