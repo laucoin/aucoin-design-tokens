@@ -1,0 +1,12 @@
+{
+	"name": "aucoin-design-tokens",
+	"private": true,
+	"packageManager": "pnpm@12.18.0",
+	"scripts": {
+		"format": "prettier --write .",
+		"format:check": "prettier --check ."
+	},
+	"devDependencies": {
+		"prettier": "3.9.10"
+	}
+}
