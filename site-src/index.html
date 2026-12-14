@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="fr">
+	<head>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width,initial-scale=1" />
+		<title>Jetons de design</title>
+		<link rel="preconnect" href="https://fonts.googleapis.com" />
+		<link
+			rel="stylesheet"
+			href="https://fonts.googleapis.com/css2?family=Figtree:wght@700;800&family=Atkinson+Hyperlegible:wght@400;700&display=swap"
+		/>
+		<link rel="stylesheet" href="latest/css/tokens.css" />
+		<link rel="stylesheet" href="latest/css/dark.css" />
+		<style>
+			body {
+				margin: 0;
+				padding: var(--space-8) var(--space-screen);
+				background: var(--color-background-default);
+				color: var(--color-text-primary);
+				font: var(--text-body);
+			}
+			h1 {
+				font: var(--text-large-title);
+			}
+			h2 {
+				font: var(--text-section);
+				margin-top: var(--space-12);
+			}
+			.grid {
+				display: flex;
+				flex-wrap: wrap;
+				gap: var(--space-4);
+				align-items: end;
+			}
+			figure {
+				margin: 0;
+			}
+			figcaption {
+				font: var(--text-secondary);
+				color: var(--color-text-secondary);
+				margin-top: var(--space-2);
+			}
+			.swatch,
+			.corner {
+				width: var(--space-12);
+				height: var(--space-12);
+				border: 1px solid var(--color-border-default);
+				border-radius: var(--radius-medium);
+			}
+			.swatch {
+				width: calc(var(--space-12) * 3);
+			}
+			.corner {
+				background: var(--color-background-panel);
+				border-color: var(--color-text-primary);
+			}
+			a {
+				color: var(--color-accent);
+			}
+			.bar {
+				width: var(--space-12);
+				height: var(--space-4);
+				background: var(--color-role-teal-fill);
+				border-radius: var(--radius-small);
+			}
+			button {
+				min-height: var(--size-touch-minimum);
+				padding: 0 var(--space-4);
+				border: 0;
+				border-radius: var(--radius-medium);
+				background: var(--color-role-teal-fill);
+				color: var(--color-role-on-fill);
+				font: var(--text-button);
+				cursor: pointer;
+			}
+			button:focus-visible {
+				outline: 3px solid var(--color-accent);
+				outline-offset: 2px;
+			}
+		</style>
+	</head>
+	<body>
+		<h1>Jetons de design</h1>
+		<p>
+			Cette page n'utilise que les variables de <a href="latest/css/tokens.css">tokens.css</a> et
+			<a href="latest/css/dark.css">dark.css</a>. Fichiers par version : <code>/X.Y.Z/css/</code>,
+			<code>/X.Y.Z/json/</code>.
+		</p>
+		<button
+			type="button"
+			onclick="
+				document.documentElement.dataset.theme = document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark'
+			"
+		>
+			Clair / sombre
+		</button>
+		<h2>Couleurs</h2>
+		<div class="grid">{{colors}}</div>
+		<h2>Texte</h2>
+		<div>{{text}}</div>
+		<h2>Espacements</h2>
+		<div class="grid">{{space}}</div>
+		<h2>Arrondis</h2>
+		<div class="grid">{{radius}}</div>
+		<h2>Cibles tactiles</h2>
+		<div class="grid">{{touch}}</div>
+	</body>
+</html>
