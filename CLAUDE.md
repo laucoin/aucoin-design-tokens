@@ -52,7 +52,10 @@ generated, never edited.
 
 ## Versions
 
-- Semver tags `X.Y.Z`, without a `v` prefix, set by the user only. Consumers pin a tag.
+- Semver tags `X.Y.Z`, without a `v` prefix, set by the user only. Consumers pin a tag: a git ref, or the exact npm
+  version.
+- Each tag publishes `@laucoin/aucoin-design-tokens@X.Y.Z` (`css/`, `json/`, `svg/`) on GitHub Packages; the version
+  comes from the tag, `package.json` stays at `0.0.0`.
 - GitHub Pages (branch `gh-pages`) publishes the documentation page at the root, `css/` and `json/` of `main` under
   `/latest/`, and of each tag under `/X.Y.Z/`. Each open PR gets a preview under `/pr-preview/pr-<number>/`.
 - Major: a token removed or renamed. Minor: a token added. Patch: a value changed without breaking a contrast pair.
