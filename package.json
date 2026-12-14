@@ -5,9 +5,10 @@
 	"scripts": {
 		"build": "node build.mjs",
 		"test": "node --test test/*.test.mjs",
-		"check:generated": "pnpm build && git diff --exit-code -- css dart",
+		"check:generated": "pnpm build && git diff --exit-code -- css dart json",
 		"format": "prettier --write .",
-		"format:check": "prettier --check ."
+		"format:check": "prettier --check .",
+		"site": "./publish-site.sh"
 	},
 	"devDependencies": {
 		"prettier": "3.9.10",

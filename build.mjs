@@ -3,6 +3,7 @@ import StyleDictionary from "style-dictionary";
 const BASE_SOURCES = ["tokens/**/!(light|dark).json"];
 const DART_PATH = "dart/lib/src/";
 const CSS_PATH = "css/";
+const JSON_PATH = "json/";
 
 StyleDictionary.registerTransform({
 	name: "dimension/flutter/double",
@@ -39,6 +40,12 @@ const cssPlatform = (selector, destination, filter) => ({
 	files: [{ destination, format: "css/variables", filter, options: { selector } }],
 });
 
+const jsonPlatform = (destination, filter) => ({
+	transforms: ["attribute/cti", "name/kebab"],
+	buildPath: JSON_PATH,
+	files: [{ destination, format: "json/nested", filter }],
+});
+
 const build = (mode, platforms) =>
 	new StyleDictionary({
 		source: [...BASE_SOURCES, `tokens/color/${mode}.json`],
@@ -50,8 +57,10 @@ await build("light", {
 	dartBase: dartPlatform("DesignTokens", "design_tokens.dart", (token) => !isSemanticColor(token)),
 	dartLight: dartPlatform("LightColors", "light_colors.dart", isSemanticColor),
 	css: cssPlatform(":root", "tokens.css"),
+	json: jsonPlatform("tokens.json"),
 });
 await build("dark", {
 	dartDark: dartPlatform("DarkColors", "dark_colors.dart", isSemanticColor),
 	css: cssPlatform('[data-theme="dark"]', "dark.css", isSemanticColor),
+	json: jsonPlatform("dark.json", isSemanticColor),
 });
