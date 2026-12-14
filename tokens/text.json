@@ -1,0 +1,61 @@
+{
+	"text": {
+		"$type": "typography",
+		"large-title": {
+			"$value": {
+				"fontFamily": "{font.family.display}",
+				"fontWeight": "{font.weight.extrabold}",
+				"fontSize": "{font.size.xx-large}",
+				"lineHeight": "{font.line-height.tight}"
+			}
+		},
+		"title": {
+			"$value": {
+				"fontFamily": "{font.family.display}",
+				"fontWeight": "{font.weight.bold}",
+				"fontSize": "{font.size.x-large}",
+				"lineHeight": "{font.line-height.tight}"
+			}
+		},
+		"section": {
+			"$value": {
+				"fontFamily": "{font.family.display}",
+				"fontWeight": "{font.weight.bold}",
+				"fontSize": "{font.size.large}",
+				"lineHeight": "{font.line-height.tight}"
+			}
+		},
+		"button": {
+			"$value": {
+				"fontFamily": "{font.family.display}",
+				"fontWeight": "{font.weight.bold}",
+				"fontSize": "{font.size.medium}",
+				"lineHeight": "{font.line-height.tight}"
+			}
+		},
+		"body": {
+			"$value": {
+				"fontFamily": "{font.family.text}",
+				"fontWeight": "{font.weight.regular}",
+				"fontSize": "{font.size.medium}",
+				"lineHeight": "{font.line-height.normal}"
+			}
+		},
+		"body-strong": {
+			"$value": {
+				"fontFamily": "{font.family.text}",
+				"fontWeight": "{font.weight.bold}",
+				"fontSize": "{font.size.medium}",
+				"lineHeight": "{font.line-height.normal}"
+			}
+		},
+		"secondary": {
+			"$value": {
+				"fontFamily": "{font.family.text}",
+				"fontWeight": "{font.weight.regular}",
+				"fontSize": "{font.size.small}",
+				"lineHeight": "{font.line-height.normal}"
+			}
+		}
+	}
+}

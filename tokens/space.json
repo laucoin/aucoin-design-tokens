@@ -1,0 +1,51 @@
+{
+	"space": {
+		"$type": "dimension",
+		"1": {
+			"$value": {
+				"value": 4,
+				"unit": "px"
+			}
+		},
+		"2": {
+			"$value": {
+				"value": 8,
+				"unit": "px"
+			}
+		},
+		"3": {
+			"$value": {
+				"value": 12,
+				"unit": "px"
+			}
+		},
+		"4": {
+			"$value": {
+				"value": 16,
+				"unit": "px"
+			}
+		},
+		"6": {
+			"$value": {
+				"value": 24,
+				"unit": "px"
+			}
+		},
+		"8": {
+			"$value": {
+				"value": 32,
+				"unit": "px"
+			}
+		},
+		"12": {
+			"$value": {
+				"value": 48,
+				"unit": "px"
+			}
+		},
+		"screen": {
+			"$value": "{space.4}",
+			"$description": "Marge lat\u00e9rale d'\u00e9cran"
+		}
+	}
+}

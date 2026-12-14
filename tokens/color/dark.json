@@ -1,0 +1,93 @@
+{
+	"color": {
+		"$type": "color",
+		"background": {
+			"default": {
+				"$value": "{color.slate.950}"
+			},
+			"panel": {
+				"$value": "{color.slate.900}"
+			}
+		},
+		"text": {
+			"primary": {
+				"$value": "{color.slate.100}"
+			},
+			"secondary": {
+				"$value": "{color.slate.400}"
+			}
+		},
+		"border": {
+			"default": {
+				"$value": "{color.slate.800}"
+			},
+			"step": {
+				"$value": "{color.slate.500}"
+			}
+		},
+		"disabled": {
+			"fill": {
+				"$value": "{color.slate.800}"
+			},
+			"border": {
+				"$value": "{color.slate.800}"
+			},
+			"content": {
+				"$value": "{color.slate.700}"
+			}
+		},
+		"accent": {
+			"$value": "{color.raspberry.200}"
+		},
+		"feedback": {
+			"success": {
+				"$value": "{color.green.300}"
+			},
+			"success-surface": {
+				"$value": "{color.green.950}"
+			},
+			"on-success-surface": {
+				"$value": "{color.green.300}"
+			},
+			"error": {
+				"$value": "{color.red.300}"
+			}
+		},
+		"inverse": {
+			"surface": {
+				"$value": "{color.slate.100}"
+			},
+			"text": {
+				"$value": "{color.slate.900}"
+			},
+			"action": {
+				"$value": "{color.raspberry.600}"
+			}
+		},
+		"role": {
+			"teal": {
+				"fill": {
+					"$value": "{color.teal.300}"
+				}
+			},
+			"blue": {
+				"fill": {
+					"$value": "{color.blue.300}"
+				}
+			},
+			"indigo": {
+				"fill": {
+					"$value": "{color.indigo.300}"
+				}
+			},
+			"terracotta": {
+				"fill": {
+					"$value": "{color.terracotta.300}"
+				}
+			},
+			"on-fill": {
+				"$value": "{color.slate.950}"
+			}
+		}
+	}
+}
