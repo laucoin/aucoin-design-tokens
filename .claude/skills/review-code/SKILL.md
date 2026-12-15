@@ -1,32 +1,32 @@
 ---
 name: review-code
-description: Single AI review of a diff on the four axes of CLAUDE.md for this token repository, each finding citing its rule. Runs only after the automated checks are green. Use before opening any pull request, or when the user asks for a review.
+description: Single AI review of a diff on the axes of CLAUDE.md, scored out of 100, each finding citing its rule. Runs only after the automated checks are green. Use before opening any pull request, or when the user asks for a review.
 ---
 
 # Review the code
 
 ## Scope
 
-- `git diff main...HEAD`. Generated files (`dart/`, `css/`) are only checked for being up to date, never read line by
+- Default: `git diff main...HEAD`.
+- Generated files (`css/`, `dart/lib/src/`, `json/`, `svg/`) are only checked for being up to date, never read line by
   line.
+- Only touched lines are scored; gaps in untouched code are listed as debt, without deduction.
+- Diff too large for one pass: stop and say so.
 - Run the automated checks first. Red checks: stop, no review.
 
-## Checks
+## How
 
-Each check: `pass`, `fail` or `n/a`, with the file and line that proves it. No evidence = `fail`.
+Run the `reviewer` agent on the diff, with `CLAUDE.md` and [checklist.md](checklist.md). It answers every check of the
+checklist, axis by axis: N naming, X accessibility, C characters, V versions, G security, K simplicity.
 
-| Id  | Axis          | Check                                                                                     |
-| --- | ------------- | ----------------------------------------------------------------------------------------- |
-| N1  | Naming        | Lowercase English dot path; semantic tokens say what they are for, not how they look      |
-| N2  | Naming        | Semantic tokens alias primitives; no raw value at the semantic level                      |
-| X1  | Accessibility | Every new or changed text/background pair meets WCAG AA in light and in dark; ratio given |
-| X2  | Accessibility | Every semantic colour has a light and a dark value                                        |
-| V1  | Versions      | The bump announced in the PR matches the change (major: removed or renamed token)         |
-| K1  | Simplicity    | Every new token or build option answers the need of the issue (YAGNI)                     |
-| K2  | Simplicity    | Standard Style Dictionary transforms and formats unless none fits                         |
-| K3  | Simplicity    | No hard-coded colour, size or duration outside `tokens/`; no comment, no dead code        |
+- Each check: `pass`, `fail` or `n/a`, with the file and line that proves it. No evidence = `fail`.
+- A `fail` is a finding. Severity: blocker if it breaks a rule of `CLAUDE.md`, should-fix if it makes the tokens or the
+  build harder to read, change or consume, nit otherwise.
+- Checks marked "Tool" are not re-done by hand: the reviewer confirms the tool ran green on this diff.
 
-## Output
+## Scoring
 
-One line per axis (`ok` or number of findings), then one row per `fail`: id, file:line, the rule it breaks, the fix.
-Severity: blocker if it breaks a rule of `CLAUDE.md`, nit otherwise.
+- Each axis starts at 100: blocker −40, should-fix −10, nit −2.5, floor 0.
+- An axis below 100: fix with the user, then re-run that axis before the next one.
+- Output: one line per axis with its score, then the table of `fail` checks (id, file:line, fix), then the list of `n/a`
+  ids.

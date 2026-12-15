@@ -1,7 +1,26 @@
 #!/bin/sh
-FILES=$(git diff --cached --name-only --diff-filter=ACMR)
+FILES=$(git -c core.quotePath=false diff --cached --name-only --diff-filter=ACMR)
 [ -z "$FILES" ] && exit 0
-printf '%s\n' "$FILES" | xargs pnpm exec prettier --check --ignore-unknown || {
-	echo "✖ Formatting issues: run \"pnpm format\" then stage again." >&2
+
+STAGED=$(mktemp)
+trap 'rm -f "$STAGED"' EXIT
+FAILED=0
+while IFS= read -r FILE; do
+	if ! git show ":$FILE" > "$STAGED" 2>/dev/null || ! INFO=$(pnpm exec prettier --file-info "$FILE"); then
+		echo "✖ Cannot check: $FILE" >&2
+		FAILED=1
+		continue
+	fi
+	printf '%s' "$INFO" | grep -Eq '"ignored": true|"inferredParser": null' && continue
+	pnpm exec prettier --stdin-filepath "$FILE" < "$STAGED" | cmp -s - "$STAGED" || {
+		echo "✖ Not formatted: $FILE" >&2
+		FAILED=1
+	}
+done <<FILES_END
+$FILES
+FILES_END
+
+[ "$FAILED" -eq 0 ] || {
+	echo "Run \"pnpm format\" then stage again." >&2
 	exit 1
 }
