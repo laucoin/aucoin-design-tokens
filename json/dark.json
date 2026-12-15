@@ -18,11 +18,23 @@
       "content": "#4A5866"
     },
     "accent": "#FF9CC0",
+    "on-accent": "#0D1620",
     "feedback": {
       "success": "#6FCF97",
+      "on-success": "#0D1620",
       "success-surface": "#10291B",
+      "success-border": "#3F9465",
       "on-success-surface": "#6FCF97",
-      "error": "#F28B82"
+      "warning": "#F2C14E",
+      "on-warning": "#0D1620",
+      "warning-surface": "#2A2110",
+      "warning-border": "#A07C28",
+      "on-warning-surface": "#F2C14E",
+      "error": "#F28B82",
+      "on-error": "#0D1620",
+      "error-surface": "#2B1414",
+      "error-border": "#B8524C",
+      "on-error-surface": "#F28B82"
     },
     "inverse": {
       "surface": "#E8EEF4",
@@ -31,22 +43,84 @@
     },
     "role": {
       "teal": {
-        "fill": "#6FC2C0"
+        "fill": "#6FC2C0",
+        "surface": "#1F353D",
+        "border": "#437578",
+        "on-surface": "#6FC2C0"
       },
       "blue": {
-        "fill": "#8DB8EC"
+        "fill": "#8DB8EC",
+        "surface": "#243345",
+        "border": "#536F90",
+        "on-surface": "#8DB8EC"
       },
       "indigo": {
-        "fill": "#ADA3E8"
+        "fill": "#ADA3E8",
+        "surface": "#2A2F44",
+        "border": "#65648E",
+        "on-surface": "#ADA3E8"
       },
       "terracotta": {
-        "fill": "#E0A27E"
+        "fill": "#E0A27E",
+        "surface": "#332F31",
+        "border": "#816354",
+        "on-surface": "#E0A27E"
       },
       "on-fill": "#0D1620"
     },
     "character": {
       "accent": "#C2255C",
       "steam": "#7B8794"
+    }
+  },
+  "focus-ring": {
+    "color": "#FF9CC0"
+  },
+  "shadow": {
+    "small": {
+      "color": "#00000066",
+      "offsetX": {
+        "value": 0,
+        "unit": "px"
+      },
+      "offsetY": {
+        "value": 1,
+        "unit": "px"
+      },
+      "blur": {
+        "value": 3,
+        "unit": "px"
+      }
+    },
+    "medium": {
+      "color": "#00000080",
+      "offsetX": {
+        "value": 0,
+        "unit": "px"
+      },
+      "offsetY": {
+        "value": 6,
+        "unit": "px"
+      },
+      "blur": {
+        "value": 18,
+        "unit": "px"
+      }
+    },
+    "large": {
+      "color": "#00000099",
+      "offsetX": {
+        "value": 0,
+        "unit": "px"
+      },
+      "offsetY": {
+        "value": 12,
+        "unit": "px"
+      },
+      "blur": {
+        "value": 32,
+        "unit": "px"
+      }
     }
   }
 }
