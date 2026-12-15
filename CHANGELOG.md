@@ -1,3 +1,9 @@
+## [1.1.0](https://github.com/laucoin/aucoin-design-tokens/compare/1.0.0...1.1.0) (2026-12-15)
+
+### Features
+
+* **#22:** ajoute les jetons du thème Web Awesome et les polices ([#23](https://github.com/laucoin/aucoin-design-tokens/issues/23)) ([2dcbac3](https://github.com/laucoin/aucoin-design-tokens/commit/2dcbac3c2e50c309797637db6e669f1e90613f9f)), closes [#22](https://github.com/laucoin/aucoin-design-tokens/issues/22), references [#22](https://github.com/laucoin/aucoin-design-tokens/issues/22)
+
 ## 1.0.0 (2026-12-14)
 
 ### Features
