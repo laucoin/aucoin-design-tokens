@@ -6,13 +6,17 @@ REGEX="^($KEYWORDS)(\([#A-Za-z0-9_ -]+\))?!?[[:space:]]?:[[:space:]].+"
 
 is_valid() { printf '%s' "$1" | grep -Eiq "$REGEX"; }
 
+set_subject() {
+	{ printf '%s\n' "$1"; tail -n +2 "$FILE"; } > "$FILE.tmp" && mv "$FILE.tmp" "$FILE"
+}
+
 case "$MSG" in
-	"Merge "*|'Revert "'*|"fixup! "*|"squash! "*|"[skip ci]"*) exit 0 ;;
+	"Merge "*|'Revert "'*|"fixup! "*|"squash! "*|"amend! "*|"[skip ci]"*) exit 0 ;;
 esac
 is_valid "$MSG" && exit 0
 
 if printf '%s' "$MSG" | grep -Eiq '^wip'; then
-	printf '[skip ci] %s\n' "$MSG" > "$FILE"
+	set_subject "[skip ci] $MSG" || exit 1
 	echo "WIP commit: \"[skip ci]\" prefix added"
 	exit 0
 fi
@@ -24,7 +28,7 @@ if [ -n "$KEYWORD" ]; then
 	for CANDIDATE in "$KEYWORD(#$STORY): $MSG" "$KEYWORD: $MSG"; do
 		[ -z "$STORY" ] && [ "$CANDIDATE" != "$KEYWORD: $MSG" ] && continue
 		if is_valid "$CANDIDATE"; then
-			printf '%s\n' "$CANDIDATE" > "$FILE"
+			set_subject "$CANDIDATE" || exit 1
 			echo "Commit message rewritten from branch \"$BRANCH\": $CANDIDATE"
 			exit 0
 		fi
