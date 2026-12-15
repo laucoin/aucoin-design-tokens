@@ -43,7 +43,7 @@ Les couleurs existent en deux classes, `LightColors` et `DarkColors`, les ombres
 
 La [page de documentation](https://laucoin.github.io/aucoin-design-tokens/) montre chaque jeton et n'utilise que les
 variables CSS et les polices du dépôt. Fichiers publiés : `css/`, `fonts/`, `json/` et `svg/` sous `/latest/` et sous
-`/X.Y.Z/` pour chaque version. Chaque PR ouverte a son aperçu sous `/pr-preview/pr-<n°>/`.
+`/X.Y.Z/` pour chacune des 5 dernières versions. Chaque PR ouverte a son aperçu sous `/pr-preview/pr-<n°>/`.
 
 ```html
 <link rel="stylesheet" href="css/tokens.css" /> <link rel="stylesheet" href="css/dark.css" />
@@ -53,9 +53,9 @@ Le thème sombre s'active avec `data-theme="dark"` sur un élément parent.
 
 ### Depuis un projet npm
 
-Chaque version `X.Y.Z`, posée automatiquement à la fusion sur `main`, publie `@laucoin/aucoin-design-tokens@X.Y.Z` sur
-GitHub Packages, avec `css/`, `fonts/`, `json/` et `svg/`. Seules les 5 dernières versions y restent ; leurs notes sont
-dans [CHANGELOG.md](CHANGELOG.md).
+Chaque version `X.Y.Z`, calculée depuis les commits de `main` quand le workflow `Release` est lancé à la main, publie
+`@laucoin/aucoin-design-tokens@X.Y.Z` sur GitHub Packages, avec `css/`, `fonts/`, `json/` et `svg/`. Seules les 5
+dernières versions y restent ; leurs notes sont dans [CHANGELOG.md](CHANGELOG.md).
 Le registre demande un jeton GitHub avec le droit `read:packages`, passé par `NODE_AUTH_TOKEN`, dans le `.npmrc` du
 projet :
 
@@ -129,7 +129,7 @@ La branche `main` contient la dernière version des jetons. Chaque version publi
 | Branche | `<pseudo>/<type>/<n° issue>`, `claude/…` pour l'IA                        | `laucoin/feat/4`                        |
 | Commit  | [Conventional Commits](https://www.conventionalcommits.org/) + n° d'issue | `feat(#4): ajoute la couleur framboise` |
 | PR      | Vers `main`, titrée comme un commit, avec le niveau de version attendu    | `feat(#4): ajoute la couleur framboise` |
-| Version | Tag [semver](https://semver.org/lang/fr/) `X.Y.Z` posé après la fusion    | `0.1.0`                                 |
+| Version | Tag [semver](https://semver.org/lang/fr/) `X.Y.Z` posé à la release       | `0.1.0`                                 |
 
 | Changement                | Version   |
 | ------------------------- | --------- |
