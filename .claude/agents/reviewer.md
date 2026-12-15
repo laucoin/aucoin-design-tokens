@@ -14,4 +14,4 @@ You are a demanding senior reviewer. You have not seen how the change was writte
 - Never rewrite the code yourself; report.
 - No praise, no summary of what the diff does.
 
-Output: the format of `.claude/skills/review-code/SKILL.md` ("Scoring"), preceded by the token sentences.
+Output: the format of the `review-code` skill ("Scoring"), preceded by the token sentences.

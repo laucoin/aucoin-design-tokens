@@ -90,18 +90,19 @@ The build script stays dumb: the simplest thing that works, readable by someone 
 ## Review before PR
 
 1. Automated checks, blocking: `pnpm format:check`, `pnpm check:generated`, `pnpm test`.
-2. Then one AI review of the diff (`review-code` skill). Each blocker cites its rule.
+2. Then one AI review of the diff: the `review-code` skill of the user's global configuration (`dotfiles/ai/` of
+   `laucoin/Ponos`), with the checklist `.claude/skills/review-code/checklist.md`. Each blocker cites its rule.
 
 ## Setup
 
 - Node through NVM (`.nvmrc`), pnpm through corepack.
 - Line length: 120 everywhere, set once in `.editorconfig` and mirrored by Prettier. Tabs, except YAML whose
   specification forbids them.
-- Markdown, YAML and JSON formatted by Prettier: `pnpm format`; the `pre-commit` hook runs `prettier --check` on staged
-  files.
-- `git config core.hooksPath .githooks`: enables the hooks. `commit-msg` enforces Conventional Commits and fills
-  `<type>(#<issue>)` from the branch name; `pre-push` asks for confirmation before pushing to `main`, force pushing (except
-  on `claude/` branches) or deleting a remote branch or tag, and aborts without a terminal.
+- Markdown, YAML and JSON formatted by Prettier: `pnpm format`; the `pre-commit` hook checks the staged content of each
+  file.
+- `git config core.hooksPath .githooks`: enables the hooks. `commit-msg` enforces Conventional Commits, fills
+  `<type>(#<issue>)` from the branch name and keeps the body; `pre-push` asks for confirmation before pushing to `main`,
+  force pushing (except on `claude/` branches) or deleting a remote branch or tag, and aborts without a terminal.
 
 ## AI permissions
 
@@ -116,7 +117,7 @@ Forbidden, unless the user asks explicitly in the conversation:
 - Changing repository settings (branches, rules, merge options, secrets, webhooks): say what to change, the user does it.
 - Writing to any other repository.
 - Touching the user's account settings (GitHub, IdP, any service).
-- Creating, editing, moving or deleting a release or a tag.
+- Creating, editing, moving or deleting a release, a tag or a published package version.
 
 `.claude/settings.json` enforces what a tool can block; this section is the rule for the rest.
 

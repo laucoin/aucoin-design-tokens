@@ -17,7 +17,9 @@ Aucune marque ici : un logo utilise ces jetons, il n'en fait pas partie.
 | `dart/`   | Package Flutter généré                                            |
 | `css/`    | Variables CSS générées                                            |
 
-Instructions pour les agents IA, en anglais : [CLAUDE.md](CLAUDE.md).
+Instructions pour les agents IA, en anglais : [CLAUDE.md](CLAUDE.md). Elles s'appuient en partie sur la configuration
+globale de [Ponos](https://github.com/laucoin/Ponos), dépôt privé : format de réponse, rédaction des issues, livraison,
+relecture. Ce dépôt ne garde que ce qui lui est propre.
 
 ## Comment l'utiliser ? ⚙️
 
