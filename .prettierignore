@@ -1,5 +1,6 @@
 pnpm-lock.yaml
-css/
+css/*
+!css/characters.css
 dart/lib/src/
 json/
 svg/
