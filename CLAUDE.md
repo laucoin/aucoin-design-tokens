@@ -54,15 +54,16 @@ by hand. Everything else is generated, never edited.
 
 ## Versions
 
-- Semver tags `X.Y.Z`, without a `v` prefix, set by semantic-release on every push to `main`, never by hand. Consumers
-  pin a tag: a git ref, or the exact npm version.
+- Semver tags `X.Y.Z`, without a `v` prefix, set by semantic-release when the user runs the `Release` workflow on `main`
+  (`workflow_dispatch` only), never by hand. Consumers pin a tag: a git ref, or the exact npm version.
 - The PR title's type sets the bump, as it becomes the squashed commit: `!` major (a token removed or renamed), `feat`
   minor (a token added), `fix` patch (a value changed without breaking a contrast pair); other types release nothing.
 - Each release publishes `@laucoin/aucoin-design-tokens@X.Y.Z` (`css/`, `json/`, `svg/`) on GitHub Packages, which keeps
   the last 5 versions; the version comes from the tag, `package.json` stays at `0.0.0`. Its notes go to the GitHub
   Release and `CHANGELOG.md`.
-- GitHub Pages (branch `gh-pages`) publishes the documentation page at the root, `css/` and `json/` of `main` under
-  `/latest/`, and of each tag under `/X.Y.Z/`. Each open PR gets a preview under `/pr-preview/pr-<number>/`.
+- GitHub Pages (branch `gh-pages`), rebuilt on every push to `main` and after every release, publishes the
+  documentation page at the root, `css/` and `json/` of `main` under `/latest/`, and of the last 5 tags under `/X.Y.Z/`.
+  Each open PR gets a preview under `/pr-preview/pr-<number>/`.
 
 ## Way of working
 
