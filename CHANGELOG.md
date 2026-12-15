@@ -1,3 +1,9 @@
+## [1.2.0](https://github.com/laucoin/aucoin-design-tokens/compare/1.1.0...1.2.0) (2026-12-15)
+
+### Features
+
+* **#29:** publie les gestes des personnages dans le package ([#31](https://github.com/laucoin/aucoin-design-tokens/issues/31)) ([b4a8a01](https://github.com/laucoin/aucoin-design-tokens/commit/b4a8a011b24f2138adc254c8e40e294b86cc9e0d)), closes [#29](https://github.com/laucoin/aucoin-design-tokens/issues/29), references [#29](https://github.com/laucoin/aucoin-design-tokens/issues/29)
+
 ## [1.1.0](https://github.com/laucoin/aucoin-design-tokens/compare/1.0.0...1.1.0) (2026-12-15)
 
 ### Features
