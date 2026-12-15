@@ -58,9 +58,14 @@ by hand. Everything else is generated, never edited.
   (`workflow_dispatch` only), never by hand. Consumers pin a tag: a git ref, or the exact npm version.
 - The PR title's type sets the bump, as it becomes the squashed commit: `!` major (a token removed or renamed), `feat`
   minor (a token added), `fix` patch (a value changed without breaking a contrast pair); other types release nothing.
-- Each release publishes `@laucoin/aucoin-design-tokens@X.Y.Z` (`css/`, `json/`, `svg/`) on GitHub Packages, which keeps
-  the last 5 versions; the version comes from the tag, `package.json` stays at `0.0.0`. Its notes go to the GitHub
-  Release and `CHANGELOG.md`.
+- `Release` sets the tag, `CHANGELOG.md` and the GitHub Release, then calls `Publish` with the tag, only when
+  semantic-release advanced `HEAD`.
+- `Publish` builds the tag and publishes `@laucoin/aucoin-design-tokens@X.Y.Z` (`css/`, `fonts/`, `json/`, `svg/`) on
+  GitHub Packages, which keeps the last 5 versions, then updates Pages; the version comes from the tag, `package.json`
+  stays at `0.0.0`.
+- A failed publication is rerun by the user without deleting anything, before any newer version is published: tag set,
+  package not online, run `Publish` from the tag (`workflow_dispatch`); `publish` job green but cleanup or Pages failed,
+  "Re-run failed jobs" on the failed run. A rerun uses the workflows of the tag, not those of `main`.
 - GitHub Pages (branch `gh-pages`), rebuilt on every push to `main` and after every release, publishes the
   documentation page at the root, `css/` and `json/` of `main` under `/latest/`, and of the last 5 tags under `/X.Y.Z/`.
   Each open PR gets a preview under `/pr-preview/pr-<number>/`.

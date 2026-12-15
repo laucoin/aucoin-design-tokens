@@ -55,9 +55,9 @@ Le thème sombre s'active avec `data-theme="dark"` sur un élément parent.
 
 ### Depuis un projet npm
 
-Chaque version `X.Y.Z`, calculée depuis les commits de `main` quand le workflow `Release` est lancé à la main, publie
-`@laucoin/aucoin-design-tokens@X.Y.Z` sur GitHub Packages, avec `css/`, `fonts/`, `json/` et `svg/`. Seules les 5
-dernières versions y restent ; leurs notes sont dans [CHANGELOG.md](CHANGELOG.md).
+Chaque version `X.Y.Z` est publiée sur GitHub Packages sous `@laucoin/aucoin-design-tokens@X.Y.Z`, avec `css/`,
+`fonts/`, `json/` et `svg/`. Seules les 5 dernières versions y restent ; leurs notes sont dans
+[CHANGELOG.md](CHANGELOG.md).
 Le registre demande un jeton GitHub avec le droit `read:packages`, passé par `NODE_AUTH_TOKEN`, dans le `.npmrc` du
 projet :
 
@@ -138,6 +138,27 @@ La branche `main` contient la dernière version des jetons. Chaque version publi
 | Jeton supprimé ou renommé | Majeure   |
 | Jeton ajouté              | Mineure   |
 | Valeur modifiée           | Correctif |
+
+#### Publier une version
+
+1. Lancer le workflow `Release` à la main sur `main` : il calcule la version depuis les commits, pose le tag `X.Y.Z`,
+   met à jour `CHANGELOG.md` et crée la release GitHub. Sans nouveau commit à publier, il s'arrête là.
+2. `Release` appelle `Publish` avec ce tag : package sur GitHub Packages, retrait des anciennes versions, puis page de
+   documentation.
+
+En cas d'échec, rien n'est à supprimer :
+
+- **Le tag existe, mais le package n'est pas en ligne** : lancer `Publish` à la main (« Run workflow ») en choisissant
+  le tag `X.Y.Z` à la place de `main`. À faire avant de publier une version plus récente : npm refuse ensuite la plus
+  ancienne. Relancer `Release` ne publierait rien.
+- **Le job `publish` a réussi, mais la suite a échoué** : dans le run en échec, « Re-run failed jobs ». Relancer
+  `Publish` depuis le tag échouerait, car une version déjà publiée est refusée.
+
+Une relance utilise les workflows du tag, pas ceux de `main` : si l'erreur vient du workflow lui-même, la corriger puis
+publier une nouvelle version. Les tags jusqu'à `1.1.0`, antérieurs à `Publish`, ne se relancent pas. Si `Release` a
+échoué avant de créer la release GitHub, la créer à la main depuis le tag.
+
+#### Règles
 
 - Seuls les fichiers de `tokens/` s'écrivent à la main : `dart/` et `css/` sont générés.
 - Issues et pull requests suivent les gabarits de [`.github/`](.github).
