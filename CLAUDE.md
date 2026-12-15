@@ -35,7 +35,8 @@ generated, never edited.
 ## Tokens
 
 - Format: W3C Design Tokens (`$value`, `$type`, `$description`); one family per file.
-- Light mode lives in `tokens/color/light.json`, dark in `tokens/color/dark.json`; every other family is shared.
+- Light mode lives in `light.json` files, dark in `dark.json` files (`tokens/color/`, `tokens/shadow/`); every other
+  family is shared.
 - A new text/background pair is added to `test/contrast.test.mjs`.
 - A character never holds a hex value: only aliases of semantic tokens, and stable `id`s on the parts that move,
   prefixed with its name (`hermes-wing`). Its role, movement and example line live in `site-src/characters.json`.

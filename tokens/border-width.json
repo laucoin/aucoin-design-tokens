@@ -1,0 +1,19 @@
+{
+	"border-width": {
+		"$type": "dimension",
+		"default": {
+			"$value": {
+				"value": 1.5,
+				"unit": "px"
+			},
+			"$description": "Cartes, champs"
+		},
+		"strong": {
+			"$value": {
+				"value": 2,
+				"unit": "px"
+			},
+			"$description": "Boutons à contour"
+		}
+	}
+}

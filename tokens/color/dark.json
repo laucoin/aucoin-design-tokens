@@ -39,17 +39,53 @@
 		"accent": {
 			"$value": "{color.raspberry.200}"
 		},
+		"on-accent": {
+			"$value": "{color.slate.950}"
+		},
 		"feedback": {
 			"success": {
 				"$value": "{color.green.300}"
 			},
+			"on-success": {
+				"$value": "{color.slate.950}"
+			},
 			"success-surface": {
 				"$value": "{color.green.950}"
+			},
+			"success-border": {
+				"$value": "{color.green.600}"
 			},
 			"on-success-surface": {
 				"$value": "{color.green.300}"
 			},
+			"warning": {
+				"$value": "{color.amber.300}"
+			},
+			"on-warning": {
+				"$value": "{color.slate.950}"
+			},
+			"warning-surface": {
+				"$value": "{color.amber.950}"
+			},
+			"warning-border": {
+				"$value": "{color.amber.500}"
+			},
+			"on-warning-surface": {
+				"$value": "{color.amber.300}"
+			},
 			"error": {
+				"$value": "{color.red.300}"
+			},
+			"on-error": {
+				"$value": "{color.slate.950}"
+			},
+			"error-surface": {
+				"$value": "{color.red.950}"
+			},
+			"error-border": {
+				"$value": "{color.red.600}"
+			},
+			"on-error-surface": {
 				"$value": "{color.red.300}"
 			}
 		},
@@ -68,20 +104,56 @@
 			"teal": {
 				"fill": {
 					"$value": "{color.teal.300}"
+				},
+				"surface": {
+					"$value": "{color.teal.950}"
+				},
+				"border": {
+					"$value": "{color.teal.600}"
+				},
+				"on-surface": {
+					"$value": "{color.teal.300}"
 				}
 			},
 			"blue": {
 				"fill": {
+					"$value": "{color.blue.300}"
+				},
+				"surface": {
+					"$value": "{color.blue.950}"
+				},
+				"border": {
+					"$value": "{color.blue.600}"
+				},
+				"on-surface": {
 					"$value": "{color.blue.300}"
 				}
 			},
 			"indigo": {
 				"fill": {
 					"$value": "{color.indigo.300}"
+				},
+				"surface": {
+					"$value": "{color.indigo.950}"
+				},
+				"border": {
+					"$value": "{color.indigo.600}"
+				},
+				"on-surface": {
+					"$value": "{color.indigo.300}"
 				}
 			},
 			"terracotta": {
 				"fill": {
+					"$value": "{color.terracotta.300}"
+				},
+				"surface": {
+					"$value": "{color.terracotta.950}"
+				},
+				"border": {
+					"$value": "{color.terracotta.600}"
+				},
+				"on-surface": {
 					"$value": "{color.terracotta.300}"
 				}
 			},
@@ -98,6 +170,12 @@
 				"$value": "{color.slate.600}",
 				"$description": "Vapeur de Némésis"
 			}
+		}
+	},
+	"focus-ring": {
+		"color": {
+			"$type": "color",
+			"$value": "{color.accent}"
 		}
 	}
 }

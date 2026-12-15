@@ -25,6 +25,13 @@
 		},
 		"size": {
 			"$type": "dimension",
+			"x-small": {
+				"$value": {
+					"value": 14,
+					"unit": "px"
+				},
+				"$description": "Minimum absolu : badges, aides sous un champ, compteurs"
+			},
 			"small": {
 				"$value": {
 					"value": 15,

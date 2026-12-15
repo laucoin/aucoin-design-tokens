@@ -1,0 +1,17 @@
+{
+	"focus-ring": {
+		"$type": "dimension",
+		"width": {
+			"$value": {
+				"value": 3,
+				"unit": "px"
+			}
+		},
+		"offset": {
+			"$value": {
+				"value": 2,
+				"unit": "px"
+			}
+		}
+	}
+}

@@ -34,8 +34,9 @@ dependencies:
       ref: 0.1.0
 ```
 
-Les couleurs existent en deux classes, `LightColors` et `DarkColors` ; le reste est dans `DesignTokens`. Les
-personnages sont des chaînes SVG dans `LightCharacters` et `DarkCharacters`, à afficher avec `flutter_svg` :
+Les couleurs existent en deux classes, `LightColors` et `DarkColors`, les ombres aussi, `LightShadows` et
+`DarkShadows` ; le reste est dans `DesignTokens`. Les personnages sont des chaînes SVG dans `LightCharacters` et
+`DarkCharacters`, à afficher avec `flutter_svg` :
 `SvgPicture.string(LightCharacters.athena, semanticsLabel: 'Athéna')`.
 
 ### Depuis une page web
@@ -53,8 +54,8 @@ Le thème sombre s'active avec `data-theme="dark"` sur un élément parent.
 ### Depuis un projet npm
 
 Chaque version `X.Y.Z`, posée automatiquement à la fusion sur `main`, publie `@laucoin/aucoin-design-tokens@X.Y.Z` sur
-GitHub Packages, avec `css/`, `json/` et `svg/`. Seules les 5 dernières versions y restent ; leurs notes sont dans
-[CHANGELOG.md](CHANGELOG.md).
+GitHub Packages, avec `css/`, `fonts/`, `json/` et `svg/`. Seules les 5 dernières versions y restent ; leurs notes sont
+dans [CHANGELOG.md](CHANGELOG.md).
 Le registre demande un jeton GitHub avec le droit `read:packages`, passé par `NODE_AUTH_TOKEN`, dans le `.npmrc` du
 projet :
 
@@ -71,6 +72,9 @@ pnpm add -E @laucoin/aucoin-design-tokens
 
 Chaque fichier s'importe par son chemin : `@laucoin/aucoin-design-tokens/css/tokens.css`,
 `@laucoin/aucoin-design-tokens/json/dark.json`, `@laucoin/aucoin-design-tokens/svg/light/athena.svg`.
+
+Les polices Figtree et Atkinson Hyperlegible sont livrées en `woff2`, sans CDN, avec leur licence SIL Open Font
+License : `@laucoin/aucoin-design-tokens/fonts/fonts.css` déclare les `@font-face` en chemins relatifs.
 
 ### Règles d'usage
 
