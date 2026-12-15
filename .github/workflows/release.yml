@@ -3,6 +3,8 @@ name: Release
 on:
   workflow_dispatch:
 
+permissions: {}
+
 concurrency:
   group: release
   cancel-in-progress: false
@@ -10,6 +12,8 @@ concurrency:
 jobs:
   checks:
     if: github.ref_name == 'main'
+    permissions:
+      contents: read
     uses: ./.github/workflows/checks.yml
 
   release:
@@ -19,7 +23,8 @@ jobs:
       contents: write
       issues: write
       pull-requests: write
-      packages: write
+    outputs:
+      tag: ${{ steps.released.outputs.tag }}
     steps:
       - uses: actions/checkout@v5
         with:
@@ -33,15 +38,20 @@ jobs:
       - run: pnpm exec semantic-release
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-          NPM_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-      - uses: actions/delete-package-versions@v5
-        with:
-          package-name: aucoin-design-tokens
-          package-type: npm
-          min-versions-to-keep: 5
+      - id: released
+        run: |
+          if [ "$(git rev-parse HEAD)" != "$GITHUB_SHA" ]; then
+            TAG=$(git describe --tags --exact-match HEAD)
+            echo "tag=$TAG" >> "$GITHUB_OUTPUT"
+          fi
 
-  pages:
+  # Un tag poussé avec GITHUB_TOKEN ne déclenche aucun workflow : Publish est appelé ici
+  publish:
     needs: release
+    if: needs.release.outputs.tag != ''
     permissions:
       contents: write
-    uses: ./.github/workflows/pages.yml
+      packages: write
+    uses: ./.github/workflows/publish.yml
+    with:
+      tag: ${{ needs.release.outputs.tag }}
