@@ -15,7 +15,7 @@ Aucune marque ici : un logo utilise ces jetons, il n'en fait pas partie.
 | --------- | ----------------------------------------------------------------- |
 | `tokens/` | Source : JSON au format W3C Design Tokens, un fichier par famille |
 | `dart/`   | Package Flutter généré                                            |
-| `css/`    | Variables CSS générées                                            |
+| `css/`    | Variables CSS générées, gestes des personnages (`characters.css`) |
 
 Instructions pour les agents IA, en anglais : [CLAUDE.md](CLAUDE.md). Elles s'appuient en partie sur la configuration
 globale de [Ponos](https://github.com/laucoin/Ponos), dépôt privé : format de réponse, rédaction des issues, livraison,
@@ -44,14 +44,33 @@ Les couleurs existent en deux classes, `LightColors` et `DarkColors`, les ombres
 ### Depuis une page web
 
 La [page de documentation](https://laucoin.github.io/aucoin-design-tokens/) montre chaque jeton et n'utilise que les
-variables CSS et les polices du dépôt. Fichiers publiés : `css/`, `fonts/`, `json/` et `svg/` sous `/latest/` et sous
-`/X.Y.Z/` pour chacune des 5 dernières versions. Chaque PR ouverte a son aperçu sous `/pr-preview/pr-<n°>/`.
+variables CSS, les gestes des personnages et les polices du dépôt. Fichiers publiés : `css/`, `fonts/`, `json/` et
+`svg/` sous `/latest/` et sous `/X.Y.Z/` pour chacune des 5 dernières versions. Chaque PR ouverte a son aperçu sous
+`/pr-preview/pr-<n°>/`.
 
 ```html
 <link rel="stylesheet" href="css/tokens.css" /> <link rel="stylesheet" href="css/dark.css" />
 ```
 
 Le thème sombre s'active avec `data-theme="dark"` sur un élément parent.
+
+#### Afficher un personnage animé
+
+`css/characters.css` anime les dessins de `svg/`, avec les durées de `css/tokens.css` :
+
+```html
+<link rel="stylesheet" href="css/tokens.css" />
+<link rel="stylesheet" href="css/characters.css" />
+
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="Athéna">
+	<!-- suite de svg/light/athena.svg -->
+</svg>
+```
+
+- Le contenu du fichier SVG s'insère dans la page : dans une balise `<img>`, le personnage reste immobile.
+- Les couleurs sont dans le dessin : prendre `svg/light/` en thème clair, `svg/dark/` en thème sombre.
+- Dans un web component, `characters.css` se charge dans le shadow DOM, à côté du SVG ; `tokens.css` reste dans la page.
+- Le personnage reste immobile si l'utilisateur a demandé de réduire les animations (`prefers-reduced-motion`).
 
 ### Depuis un projet npm
 
@@ -73,7 +92,8 @@ pnpm add -E @laucoin/aucoin-design-tokens
 ```
 
 Chaque fichier s'importe par son chemin : `@laucoin/aucoin-design-tokens/css/tokens.css`,
-`@laucoin/aucoin-design-tokens/json/dark.json`, `@laucoin/aucoin-design-tokens/svg/light/athena.svg`.
+`@laucoin/aucoin-design-tokens/css/characters.css`, `@laucoin/aucoin-design-tokens/json/dark.json`,
+`@laucoin/aucoin-design-tokens/svg/light/athena.svg`.
 
 Les polices Figtree et Atkinson Hyperlegible sont livrées en `woff2`, sans CDN, avec leur licence SIL Open Font
 License : `@laucoin/aucoin-design-tokens/fonts/fonts.css` déclare les `@font-face` en chemins relatifs.
@@ -160,7 +180,8 @@ publier une nouvelle version. Les tags jusqu'à `1.1.0`, antérieurs à `Publish
 
 #### Règles
 
-- Seuls les fichiers de `tokens/` s'écrivent à la main : `dart/` et `css/` sont générés.
+- Les jetons s'écrivent dans `tokens/`, les gestes des personnages dans `css/characters.css` ; le reste de `css/` et les
+  sources Dart de `dart/lib/src/` sont générés.
 - Issues et pull requests suivent les gabarits de [`.github/`](.github).
 
 ## Contributeurs 🧑‍💻

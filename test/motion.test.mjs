@@ -3,11 +3,14 @@ import { test } from "node:test";
 import assert from "node:assert/strict";
 
 const LITERAL_DURATION = /:[^;{}]*\b\d+(\.\d+)?m?s\b/g;
+const ANIMATED_FILES = ["site-src/index.html", "css/characters.css"];
 
-test("the documentation page holds no literal duration", () => {
-	// given
-	const template = readFileSync("site-src/index.html", "utf8");
+for (const path of ANIMATED_FILES) {
+	test(`${path} holds no literal duration`, () => {
+		// given
+		const content = readFileSync(path, "utf8");
 
-	// then
-	assert.deepEqual(template.match(LITERAL_DURATION) ?? [], []);
-});
+		// then
+		assert.deepEqual(content.match(LITERAL_DURATION) ?? [], []);
+	});
+}
