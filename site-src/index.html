@@ -4,11 +4,7 @@
 		<meta charset="utf-8" />
 		<meta name="viewport" content="width=device-width,initial-scale=1" />
 		<title>Jetons de design</title>
-		<link rel="preconnect" href="https://fonts.googleapis.com" />
-		<link
-			rel="stylesheet"
-			href="https://fonts.googleapis.com/css2?family=Figtree:wght@700;800&family=Atkinson+Hyperlegible:wght@400;700&display=swap"
-		/>
+		<link rel="stylesheet" href="latest/fonts/fonts.css" />
 		<link rel="stylesheet" href="latest/css/tokens.css" />
 		<link rel="stylesheet" href="latest/css/dark.css" />
 		<style>
@@ -62,6 +58,25 @@
 				height: var(--space-4);
 				background: var(--color-role-teal-fill);
 				border-radius: var(--radius-small);
+			}
+			.line {
+				width: calc(var(--space-12) * 3);
+				border-top: solid var(--color-text-primary);
+			}
+			.focus-ring {
+				display: inline-block;
+				padding: var(--space-3) var(--space-4);
+				font: var(--text-button);
+				border: var(--border-width-strong) solid var(--color-text-primary);
+				border-radius: var(--radius-medium);
+				outline: var(--focus-ring-width) solid var(--focus-ring-color);
+				outline-offset: var(--focus-ring-offset);
+			}
+			.lifted {
+				width: calc(var(--space-12) * 2);
+				height: var(--space-12);
+				background: var(--color-background-default);
+				border-radius: var(--radius-medium);
 			}
 			.character {
 				max-width: calc(var(--space-12) * 5);
@@ -309,6 +324,14 @@
 		<div class="grid">{{colors}}</div>
 		<h2>Texte</h2>
 		<div>{{text}}</div>
+		<h2>Tailles de texte</h2>
+		<div>{{font-size}}</div>
+		<h2>Épaisseurs de bordure</h2>
+		<div class="grid">{{border-width}}</div>
+		<h2>Anneau de focus</h2>
+		<div class="grid">{{focus-ring}}</div>
+		<h2>Ombres</h2>
+		<div class="grid">{{shadow}}</div>
 		<h2>Espacements</h2>
 		<div class="grid">{{space}}</div>
 		<h2>Arrondis</h2>

@@ -1,0 +1,59 @@
+{
+	"shadow": {
+		"$type": "shadow",
+		"small": {
+			"$value": {
+				"color": "{color.translucent.black.40}",
+				"offsetX": {
+					"value": 0,
+					"unit": "px"
+				},
+				"offsetY": {
+					"value": 1,
+					"unit": "px"
+				},
+				"blur": {
+					"value": 3,
+					"unit": "px"
+				}
+			},
+			"$description": "Menus, cartes levées"
+		},
+		"medium": {
+			"$value": {
+				"color": "{color.translucent.black.50}",
+				"offsetX": {
+					"value": 0,
+					"unit": "px"
+				},
+				"offsetY": {
+					"value": 6,
+					"unit": "px"
+				},
+				"blur": {
+					"value": 18,
+					"unit": "px"
+				}
+			},
+			"$description": "Barre flottante"
+		},
+		"large": {
+			"$value": {
+				"color": "{color.translucent.black.60}",
+				"offsetX": {
+					"value": 0,
+					"unit": "px"
+				},
+				"offsetY": {
+					"value": 12,
+					"unit": "px"
+				},
+				"blur": {
+					"value": 32,
+					"unit": "px"
+				}
+			},
+			"$description": "Dialogues"
+		}
+	}
+}

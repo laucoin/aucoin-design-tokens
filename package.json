@@ -7,11 +7,13 @@
 	},
 	"files": [
 		"css",
+		"fonts",
 		"json",
 		"svg"
 	],
 	"exports": {
 		"./css/*": "./css/*",
+		"./fonts/*": "./fonts/*",
 		"./json/*": "./json/*",
 		"./svg/*": "./svg/*"
 	},
