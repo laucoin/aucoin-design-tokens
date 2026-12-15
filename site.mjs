@@ -34,6 +34,21 @@ const motion = ([path, value]) => {
 	return `<figure><div class="track"><div class="dot" style="${property}:${variable(path)}"></div></div><figcaption>${path.slice(1).join(".")} · ${label}</figcaption></figure>`;
 };
 
+const borderWidth = ([path, value]) =>
+	`<figure><div class="line" style="border-top-width:${variable(path)}"></div><figcaption>${path.slice(1).join(".")} · ${value.value}</figcaption></figure>`;
+
+const focusRing = () =>
+	`<figure><span class="focus-ring">Bouton au focus</span><figcaption>${leaves(TOKENS["focus-ring"])
+		.filter(([, value]) => value.value)
+		.map(([path, value]) => `${path.join(".")} ${value.value}`)
+		.join(" · ")}</figcaption></figure>`;
+
+const shadow = (name) =>
+	`<figure><div class="lifted" style="box-shadow:${variable(["shadow", name])}"></div><figcaption>${name}</figcaption></figure>`;
+
+const fontSize = ([path, value]) =>
+	`<p style="font-family:${variable(["font", "family", "text"])};font-size:${variable(path)}">${path.slice(2).join(".")} · ${value.value} px · Devis signé le 29/12</p>`;
+
 const character = (file) => {
 	const svg = replaceAliases(readFileSync(`${CHARACTERS_PATH}${file}`, "utf8"), variable).replace(
 		'role="img"',
@@ -48,6 +63,10 @@ const sections = {
 	"{{characters}}": readdirSync(CHARACTERS_PATH).map(character).join(""),
 	"{{colors}}": leaves(DARK.color, ["color"]).map(swatch).join(""),
 	"{{text}}": leaves(TOKENS.text, ["text"]).map(textStyle).join(""),
+	"{{font-size}}": leaves(TOKENS.font.size, ["font", "size"]).map(fontSize).join(""),
+	"{{border-width}}": leaves(TOKENS["border-width"], ["border-width"]).map(borderWidth).join(""),
+	"{{focus-ring}}": focusRing(),
+	"{{shadow}}": Object.keys(TOKENS.shadow).map(shadow).join(""),
 	"{{space}}": leaves(TOKENS.space, ["space"]).map(bar("width")).join(""),
 	"{{radius}}": leaves(TOKENS.radius, ["radius"]).map(radius).join(""),
 	"{{motion}}": leaves(TOKENS.motion, ["motion"]).map(motion).join(""),
