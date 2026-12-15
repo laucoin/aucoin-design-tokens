@@ -1,0 +1,471 @@
+<!doctype html>
+<html lang="fr">
+	<head>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width,initial-scale=1" />
+		<title>Jetons de design</title>
+		<link rel="preconnect" href="https://fonts.googleapis.com" />
+		<link
+			rel="stylesheet"
+			href="https://fonts.googleapis.com/css2?family=Figtree:wght@700;800&family=Atkinson+Hyperlegible:wght@400;700&display=swap"
+		/>
+		<link rel="stylesheet" href="latest/css/tokens.css" />
+		<link rel="stylesheet" href="latest/css/dark.css" />
+		<style>
+			body {
+				margin: 0;
+				padding: var(--space-8) var(--space-screen);
+				background: var(--color-background-default);
+				color: var(--color-text-primary);
+				font: var(--text-body);
+			}
+			h1 {
+				font: var(--text-large-title);
+			}
+			h2 {
+				font: var(--text-section);
+				margin-top: var(--space-12);
+			}
+			.grid {
+				display: flex;
+				flex-wrap: wrap;
+				gap: var(--space-4);
+				align-items: end;
+			}
+			figure {
+				margin: 0;
+			}
+			figcaption {
+				font: var(--text-secondary);
+				color: var(--color-text-secondary);
+				margin-top: var(--space-2);
+			}
+			.swatch,
+			.corner {
+				width: var(--space-12);
+				height: var(--space-12);
+				border: 1px solid var(--color-border-default);
+				border-radius: var(--radius-medium);
+			}
+			.swatch {
+				width: calc(var(--space-12) * 3);
+			}
+			.corner {
+				background: var(--color-background-panel);
+				border-color: var(--color-text-primary);
+			}
+			a {
+				color: var(--color-accent);
+			}
+			.bar {
+				width: var(--space-12);
+				height: var(--space-4);
+				background: var(--color-role-teal-fill);
+				border-radius: var(--radius-small);
+			}
+			.character {
+				max-width: calc(var(--space-12) * 5);
+			}
+			.character svg {
+				width: calc(var(--space-12) * 3);
+				height: calc(var(--space-12) * 3);
+				overflow: visible;
+			}
+			.track {
+				width: calc(var(--space-12) * 3);
+				padding: var(--space-1);
+				background: var(--color-background-panel);
+				border-radius: var(--radius-full);
+			}
+			.dot {
+				width: var(--space-4);
+				height: var(--space-4);
+				background: var(--color-accent);
+				border-radius: var(--radius-full);
+			}
+			@keyframes slide {
+				to {
+					transform: translateX(calc(var(--space-12) * 3 - var(--space-6)));
+				}
+			}
+			.character svg * {
+				transform-box: fill-box;
+			}
+			@media (prefers-reduced-motion: no-preference) {
+				.dot {
+					animation: slide var(--motion-duration-slow) var(--motion-easing-standard) infinite alternate;
+				}
+				#hermes-body {
+					transform-origin: center bottom;
+					animation: bob calc(var(--motion-duration-character-hermes) / 2) var(--motion-easing-gesture) infinite;
+				}
+				#hermes-wing {
+					transform-origin: right center;
+					animation: flap calc(var(--motion-duration-character-hermes) / 8) var(--motion-easing-gesture) infinite
+						alternate;
+				}
+				#hermes-brow {
+					transform-origin: center;
+					animation: brow var(--motion-duration-character-hermes) var(--motion-easing-gesture) infinite;
+				}
+				#hermes-eye-right {
+					transform-origin: center;
+					animation: wink var(--motion-duration-character-hermes) var(--motion-easing-gesture) infinite;
+				}
+				#athena-body {
+					transform-origin: center bottom;
+					animation: hop var(--motion-duration-character-athena) var(--motion-easing-gesture) infinite;
+				}
+				#athena-sparkles path {
+					transform-origin: center;
+					animation: spark var(--motion-duration-character-athena) var(--motion-easing-gesture) infinite backwards;
+				}
+				#athena-sparkles path:nth-child(2) {
+					animation-delay: calc(var(--motion-duration-character-athena) / 3);
+				}
+				#athena-sparkles path:nth-child(3) {
+					animation-delay: calc(var(--motion-duration-character-athena) * 2 / 3);
+				}
+				#nemesis-body {
+					transform-origin: center;
+					animation: approach var(--motion-duration-character-nemesis) var(--motion-easing-gesture) infinite;
+				}
+				#nemesis-steam path {
+					animation: steam calc(var(--motion-duration-character-nemesis) / 3) var(--motion-easing-standard) infinite
+						backwards;
+				}
+				#nemesis-steam path:nth-child(2) {
+					animation-delay: calc(var(--motion-duration-character-nemesis) / 6);
+				}
+				#hephaestus-body {
+					transform-origin: center bottom;
+					animation: lecture var(--motion-duration-character-hephaestus) var(--motion-easing-gesture) infinite;
+				}
+				#hephaestus-glasses {
+					animation: glasses var(--motion-duration-character-hephaestus) var(--motion-easing-gesture) infinite;
+				}
+				#hephaestus-finger {
+					transform-origin: center bottom;
+					animation: wag var(--motion-duration-character-hephaestus) var(--motion-easing-gesture) infinite;
+				}
+				#hephaestus-bang {
+					transform-origin: center bottom;
+					animation: spark var(--motion-duration-character-hephaestus) var(--motion-easing-gesture) infinite;
+				}
+			}
+			@keyframes bob {
+				0%,
+				100% {
+					transform: translateY(0) rotate(0);
+				}
+				50% {
+					transform: translateY(-7px) rotate(-3deg);
+				}
+			}
+			@keyframes flap {
+				from {
+					transform: rotate(-12deg);
+				}
+				to {
+					transform: rotate(14deg);
+				}
+			}
+			@keyframes brow {
+				0%,
+				60%,
+				100% {
+					transform: translateY(0) rotate(0);
+				}
+				70%,
+				85% {
+					transform: translateY(-5px) rotate(-10deg);
+				}
+			}
+			@keyframes wink {
+				0%,
+				88%,
+				100% {
+					transform: scaleY(1);
+				}
+				93% {
+					transform: scaleY(0.1);
+				}
+			}
+			@keyframes hop {
+				0%,
+				100% {
+					transform: translateY(0) scale(1, 1);
+				}
+				25% {
+					transform: translateY(2px) scale(1.06, 0.94);
+				}
+				50% {
+					transform: translateY(-16px) scale(0.96, 1.05);
+				}
+				75% {
+					transform: translateY(0) scale(1.04, 0.96);
+				}
+			}
+			@keyframes spark {
+				0%,
+				100% {
+					opacity: 0;
+					transform: scale(0.3) rotate(0);
+				}
+				50% {
+					opacity: 1;
+					transform: scale(1) rotate(45deg);
+				}
+			}
+			@keyframes approach {
+				0%,
+				20%,
+				100% {
+					transform: scale(1) translateY(0) rotate(0);
+				}
+				40%,
+				62%,
+				78% {
+					transform: scale(1.22) translateY(6px) rotate(0);
+				}
+				66% {
+					transform: scale(1.22) translateY(6px) rotate(-4deg);
+				}
+				70% {
+					transform: scale(1.22) translateY(6px) rotate(4deg);
+				}
+				74% {
+					transform: scale(1.22) translateY(6px) rotate(-3deg);
+				}
+			}
+			@keyframes steam {
+				0% {
+					opacity: 0;
+					transform: translateY(4px);
+				}
+				40% {
+					opacity: 1;
+				}
+				100% {
+					opacity: 0;
+					transform: translateY(-14px);
+				}
+			}
+			@keyframes lecture {
+				0%,
+				100% {
+					transform: translateY(0);
+				}
+				50% {
+					transform: translateY(-3px);
+				}
+			}
+			@keyframes glasses {
+				0%,
+				30%,
+				46%,
+				100% {
+					transform: translateY(0);
+				}
+				38% {
+					transform: translateY(-4px);
+				}
+			}
+			@keyframes wag {
+				0%,
+				50%,
+				82%,
+				100% {
+					transform: rotate(0);
+				}
+				58% {
+					transform: rotate(-14deg);
+				}
+				66% {
+					transform: rotate(12deg);
+				}
+				74% {
+					transform: rotate(-10deg);
+				}
+			}
+		</style>
+	</head>
+	<body>
+		<h1>Jetons de design</h1>
+		<p>
+			Cette page n'utilise que les variables de <a href="latest/css/tokens.css">tokens.css</a> et
+			<a href="latest/css/dark.css">dark.css</a>. Fichiers par version : <code>/X.Y.Z/css/</code>,
+			<code>/X.Y.Z/json/</code>.
+		</p>
+		<button
+			type="button"
+			onclick="
+				document.documentElement.dataset.theme = document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark'
+			"
+		>
+			Clair / sombre
+		</button>
+		<h2>Couleurs</h2>
+		<div class="grid"><figure><div class="swatch" style="background:var(--color-background-default)"></div><figcaption>background.default</figcaption></figure><figure><div class="swatch" style="background:var(--color-background-panel)"></div><figcaption>background.panel</figcaption></figure><figure><div class="swatch" style="background:var(--color-text-primary)"></div><figcaption>text.primary</figcaption></figure><figure><div class="swatch" style="background:var(--color-text-secondary)"></div><figcaption>text.secondary</figcaption></figure><figure><div class="swatch" style="background:var(--color-border-default)"></div><figcaption>border.default</figcaption></figure><figure><div class="swatch" style="background:var(--color-border-step)"></div><figcaption>border.step</figcaption></figure><figure><div class="swatch" style="background:var(--color-disabled-fill)"></div><figcaption>disabled.fill</figcaption></figure><figure><div class="swatch" style="background:var(--color-disabled-border)"></div><figcaption>disabled.border</figcaption></figure><figure><div class="swatch" style="background:var(--color-disabled-content)"></div><figcaption>disabled.content</figcaption></figure><figure><div class="swatch" style="background:var(--color-accent)"></div><figcaption>accent</figcaption></figure><figure><div class="swatch" style="background:var(--color-on-accent)"></div><figcaption>on-accent</figcaption></figure><figure><div class="swatch" style="background:var(--color-feedback-success)"></div><figcaption>feedback.success</figcaption></figure><figure><div class="swatch" style="background:var(--color-feedback-on-success)"></div><figcaption>feedback.on-success</figcaption></figure><figure><div class="swatch" style="background:var(--color-feedback-success-surface)"></div><figcaption>feedback.success-surface</figcaption></figure><figure><div class="swatch" style="background:var(--color-feedback-success-border)"></div><figcaption>feedback.success-border</figcaption></figure><figure><div class="swatch" style="background:var(--color-feedback-on-success-surface)"></div><figcaption>feedback.on-success-surface</figcaption></figure><figure><div class="swatch" style="background:var(--color-feedback-warning)"></div><figcaption>feedback.warning</figcaption></figure><figure><div class="swatch" style="background:var(--color-feedback-on-warning)"></div><figcaption>feedback.on-warning</figcaption></figure><figure><div class="swatch" style="background:var(--color-feedback-warning-surface)"></div><figcaption>feedback.warning-surface</figcaption></figure><figure><div class="swatch" style="background:var(--color-feedback-warning-border)"></div><figcaption>feedback.warning-border</figcaption></figure><figure><div class="swatch" style="background:var(--color-feedback-on-warning-surface)"></div><figcaption>feedback.on-warning-surface</figcaption></figure><figure><div class="swatch" style="background:var(--color-feedback-error)"></div><figcaption>feedback.error</figcaption></figure><figure><div class="swatch" style="background:var(--color-feedback-on-error)"></div><figcaption>feedback.on-error</figcaption></figure><figure><div class="swatch" style="background:var(--color-feedback-error-surface)"></div><figcaption>feedback.error-surface</figcaption></figure><figure><div class="swatch" style="background:var(--color-feedback-error-border)"></div><figcaption>feedback.error-border</figcaption></figure><figure><div class="swatch" style="background:var(--color-feedback-on-error-surface)"></div><figcaption>feedback.on-error-surface</figcaption></figure><figure><div class="swatch" style="background:var(--color-inverse-surface)"></div><figcaption>inverse.surface</figcaption></figure><figure><div class="swatch" style="background:var(--color-inverse-text)"></div><figcaption>inverse.text</figcaption></figure><figure><div class="swatch" style="background:var(--color-inverse-action)"></div><figcaption>inverse.action</figcaption></figure><figure><div class="swatch" style="background:var(--color-role-teal-fill)"></div><figcaption>role.teal.fill</figcaption></figure><figure><div class="swatch" style="background:var(--color-role-teal-surface)"></div><figcaption>role.teal.surface</figcaption></figure><figure><div class="swatch" style="background:var(--color-role-teal-border)"></div><figcaption>role.teal.border</figcaption></figure><figure><div class="swatch" style="background:var(--color-role-teal-on-surface)"></div><figcaption>role.teal.on-surface</figcaption></figure><figure><div class="swatch" style="background:var(--color-role-blue-fill)"></div><figcaption>role.blue.fill</figcaption></figure><figure><div class="swatch" style="background:var(--color-role-blue-surface)"></div><figcaption>role.blue.surface</figcaption></figure><figure><div class="swatch" style="background:var(--color-role-blue-border)"></div><figcaption>role.blue.border</figcaption></figure><figure><div class="swatch" style="background:var(--color-role-blue-on-surface)"></div><figcaption>role.blue.on-surface</figcaption></figure><figure><div class="swatch" style="background:var(--color-role-indigo-fill)"></div><figcaption>role.indigo.fill</figcaption></figure><figure><div class="swatch" style="background:var(--color-role-indigo-surface)"></div><figcaption>role.indigo.surface</figcaption></figure><figure><div class="swatch" style="background:var(--color-role-indigo-border)"></div><figcaption>role.indigo.border</figcaption></figure><figure><div class="swatch" style="background:var(--color-role-indigo-on-surface)"></div><figcaption>role.indigo.on-surface</figcaption></figure><figure><div class="swatch" style="background:var(--color-role-terracotta-fill)"></div><figcaption>role.terracotta.fill</figcaption></figure><figure><div class="swatch" style="background:var(--color-role-terracotta-surface)"></div><figcaption>role.terracotta.surface</figcaption></figure><figure><div class="swatch" style="background:var(--color-role-terracotta-border)"></div><figcaption>role.terracotta.border</figcaption></figure><figure><div class="swatch" style="background:var(--color-role-terracotta-on-surface)"></div><figcaption>role.terracotta.on-surface</figcaption></figure><figure><div class="swatch" style="background:var(--color-role-on-fill)"></div><figcaption>role.on-fill</figcaption></figure><figure><div class="swatch" style="background:var(--color-character-accent)"></div><figcaption>character.accent</figcaption></figure><figure><div class="swatch" style="background:var(--color-character-steam)"></div><figcaption>character.steam</figcaption></figure></div>
+		<h2>Texte</h2>
+		<div><p style="font:var(--text-large-title)">large-title · Devis signé le 29/12</p><p style="font:var(--text-title)">title · Devis signé le 29/12</p><p style="font:var(--text-section)">section · Devis signé le 29/12</p><p style="font:var(--text-button)">button · Devis signé le 29/12</p><p style="font:var(--text-body)">body · Devis signé le 29/12</p><p style="font:var(--text-body-strong)">body-strong · Devis signé le 29/12</p><p style="font:var(--text-secondary)">secondary · Devis signé le 29/12</p></div>
+		<h2>Espacements</h2>
+		<div class="grid"><figure><div class="bar" style="width:var(--space-1)"></div><figcaption>1 · 4</figcaption></figure><figure><div class="bar" style="width:var(--space-2)"></div><figcaption>2 · 8</figcaption></figure><figure><div class="bar" style="width:var(--space-3)"></div><figcaption>3 · 12</figcaption></figure><figure><div class="bar" style="width:var(--space-4)"></div><figcaption>4 · 16</figcaption></figure><figure><div class="bar" style="width:var(--space-6)"></div><figcaption>6 · 24</figcaption></figure><figure><div class="bar" style="width:var(--space-8)"></div><figcaption>8 · 32</figcaption></figure><figure><div class="bar" style="width:var(--space-12)"></div><figcaption>12 · 48</figcaption></figure><figure><div class="bar" style="width:var(--space-screen)"></div><figcaption>screen · 16</figcaption></figure></div>
+		<h2>Arrondis</h2>
+		<div class="grid"><figure><div class="corner" style="border-radius:var(--radius-small)"></div><figcaption>small · 4</figcaption></figure><figure><div class="corner" style="border-radius:var(--radius-medium)"></div><figcaption>medium · 6</figcaption></figure><figure><div class="corner" style="border-radius:var(--radius-large)"></div><figcaption>large · 8</figcaption></figure><figure><div class="corner" style="border-radius:var(--radius-full)"></div><figcaption>full · 9999</figcaption></figure></div>
+		<h2>Cibles tactiles</h2>
+		<div class="grid"><figure><div class="bar" style="height:var(--size-touch-minimum)"></div><figcaption>touch.minimum · 48</figcaption></figure><figure><div class="bar" style="height:var(--size-touch-primary)"></div><figcaption>touch.primary · 56</figcaption></figure></div>
+		<h2>Mouvement</h2>
+		<div class="grid"><figure><div class="track"><div class="dot" style="animation-duration:var(--motion-duration-quick)"></div></div><figcaption>duration.quick · 300 ms</figcaption></figure><figure><div class="track"><div class="dot" style="animation-duration:var(--motion-duration-moderate)"></div></div><figcaption>duration.moderate · 450 ms</figcaption></figure><figure><div class="track"><div class="dot" style="animation-duration:var(--motion-duration-slow)"></div></div><figcaption>duration.slow · 600 ms</figcaption></figure><figure><div class="track"><div class="dot" style="animation-duration:var(--motion-duration-character-hermes)"></div></div><figcaption>duration.character.hermes · 3200 ms</figcaption></figure><figure><div class="track"><div class="dot" style="animation-duration:var(--motion-duration-character-athena)"></div></div><figcaption>duration.character.athena · 1400 ms</figcaption></figure><figure><div class="track"><div class="dot" style="animation-duration:var(--motion-duration-character-nemesis)"></div></div><figcaption>duration.character.nemesis · 3000 ms</figcaption></figure><figure><div class="track"><div class="dot" style="animation-duration:var(--motion-duration-character-hephaestus)"></div></div><figcaption>duration.character.hephaestus · 2600 ms</figcaption></figure><figure><div class="track"><div class="dot" style="animation-timing-function:var(--motion-easing-standard)"></div></div><figcaption>easing.standard · cubic-bezier(0.4, 0, 0.2, 1)</figcaption></figure><figure><div class="track"><div class="dot" style="animation-timing-function:var(--motion-easing-gesture)"></div></div><figcaption>easing.gesture · cubic-bezier(0.42, 0, 0.58, 1)</figcaption></figure></div>
+		<h2>Personnages</h2>
+		<p>
+			Un seul à l'écran à la fois, jamais pour pousser à signer un devis. Taille minimale : 48 px. Animations coupées si
+			le téléphone demande de réduire les animations ; le ton sobre les remplace par des cartes neutres.
+		</p>
+		<div class="grid"><figure class="character"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" aria-hidden="true" aria-label="Athéna">
+	<g id="athena-sparkles" fill="var(--color-character-accent)">
+		<path d="M18 30 l3 7 7 3 -7 3 -3 7 -3 -7 -7 -3 7 -3z" />
+		<path d="M98 18 l2.5 6 6 2.5 -6 2.5 -2.5 6 -2.5 -6 -6 -2.5 6 -2.5z" />
+		<path d="M102 70 l2 5 5 2 -5 2 -2 5 -2 -5 -5 -2 5 -2z" />
+	</g>
+	<g id="athena-body">
+		<rect x="28" y="30" width="64" height="64" rx="10" fill="var(--color-text-primary)" />
+		<path
+			d="M40 56 Q46 48 52 56"
+			fill="none"
+			stroke="var(--color-background-default)"
+			stroke-width="3.5"
+			stroke-linecap="round"
+		/>
+		<path
+			d="M68 56 Q74 48 80 56"
+			fill="none"
+			stroke="var(--color-background-default)"
+			stroke-width="3.5"
+			stroke-linecap="round"
+		/>
+		<path d="M46 70 Q60 84 74 70" fill="var(--color-background-default)" />
+		<circle cx="38" cy="66" r="4" fill="var(--color-character-accent)" />
+		<circle cx="82" cy="66" r="4" fill="var(--color-character-accent)" />
+	</g>
+</svg>
+<figcaption><b>Athéna</b> · Celle qui félicite : entretien à l'heure, chantier terminé, carnet complet. Saute de joie, étincelles. Exemple : « Carnet complet. Le futur acheteur de ta maison ne le sait pas encore, mais il t'adore. »</figcaption></figure><figure class="character"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" aria-hidden="true" aria-label="Héphaïstos">
+	<path
+		id="hephaestus-bang"
+		d="M100 18v14M100 38v3"
+		stroke="var(--color-character-accent)"
+		stroke-width="5"
+		stroke-linecap="round"
+	/>
+	<g id="hephaestus-body">
+		<rect x="34" y="22" width="52" height="78" rx="10" fill="var(--color-text-primary)" />
+		<g id="hephaestus-glasses">
+			<circle
+				cx="48"
+				cy="48"
+				r="9"
+				fill="var(--color-text-primary)"
+				stroke="var(--color-background-default)"
+				stroke-width="3"
+			/>
+			<circle
+				cx="72"
+				cy="48"
+				r="9"
+				fill="var(--color-text-primary)"
+				stroke="var(--color-background-default)"
+				stroke-width="3"
+			/>
+			<path d="M57 48h6" stroke="var(--color-background-default)" stroke-width="3" />
+			<circle cx="49" cy="49" r="3" fill="var(--color-background-default)" />
+			<circle cx="73" cy="49" r="3" fill="var(--color-background-default)" />
+		</g>
+		<path
+			d="M42 36 L54 34 M66 34 L78 36"
+			stroke="var(--color-background-default)"
+			stroke-width="3"
+			stroke-linecap="round"
+		/>
+		<path
+			d="M50 72 Q60 76 70 68"
+			fill="none"
+			stroke="var(--color-background-default)"
+			stroke-width="3.5"
+			stroke-linecap="round"
+		/>
+		<g id="hephaestus-finger">
+			<rect x="88" y="50" width="8" height="26" rx="4" fill="var(--color-text-primary)" />
+			<circle cx="92" cy="46" r="5" fill="var(--color-character-accent)" />
+		</g>
+	</g>
+</svg>
+<figcaption><b>Héphaïstos</b> · Monsieur Je-sais-tout : conseils, mises en garde, comparatifs. Remonte ses lunettes, lève le doigt. Exemple : « PAC sans isoler les combles ? Tu vas chauffer les pigeons. Isole d'abord, remercie-moi après. »</figcaption></figure><figure class="character"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" aria-hidden="true" aria-label="Hermès">
+	<g id="hermes-body">
+		<path
+			id="hermes-wing"
+			d="M30 34 L10 24 L14 32 L6 34 L14 38 L8 44 L30 42 Z"
+			fill="var(--color-character-accent)"
+		/>
+		<path
+			d="M30 16 H62 V66 H104 V98 H30 Z"
+			fill="var(--color-text-primary)"
+			stroke="var(--color-text-primary)"
+			stroke-width="4"
+			stroke-linejoin="round"
+		/>
+		<circle cx="40" cy="38" r="6" fill="var(--color-background-default)" />
+		<circle cx="41" cy="39" r="2.6" fill="var(--color-text-primary)" />
+		<g id="hermes-eye-right">
+			<circle cx="54" cy="38" r="6" fill="var(--color-background-default)" />
+			<circle cx="55" cy="39" r="2.6" fill="var(--color-text-primary)" />
+		</g>
+		<path
+			id="hermes-brow"
+			d="M49 27 L60 25"
+			stroke="var(--color-background-default)"
+			stroke-width="3"
+			stroke-linecap="round"
+		/>
+		<path d="M36 28 L45 29" stroke="var(--color-background-default)" stroke-width="3" stroke-linecap="round" />
+		<path
+			d="M38 52 Q48 56 58 49"
+			fill="none"
+			stroke="var(--color-background-default)"
+			stroke-width="3"
+			stroke-linecap="round"
+		/>
+		<circle cx="72" cy="56" r="6" fill="var(--color-character-accent)" />
+	</g>
+</svg>
+<figcaption><b>Hermès</b> · Le pote qui charrie : retards d'entretien, relances oubliées. Rebondit, lève un sourcil, cligne de l'œil. Exemple : « Purger les radiateurs, c'est 10 minutes. T'as mis plus longtemps à choisir ta série hier soir. »</figcaption></figure><figure class="character"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" aria-hidden="true" aria-label="Némésis">
+	<g id="nemesis-steam" fill="none" stroke="var(--color-character-steam)" stroke-width="3" stroke-linecap="round">
+		<path d="M24 46 q-6 -4 -4 -12" />
+		<path d="M96 46 q6 -4 4 -12" />
+	</g>
+	<g id="nemesis-body">
+		<polygon
+			points="60,28 96,64 60,100 24,64"
+			fill="var(--color-text-primary)"
+			stroke="var(--color-text-primary)"
+			stroke-width="10"
+			stroke-linejoin="round"
+		/>
+		<path d="M42 50 L56 58" stroke="var(--color-background-default)" stroke-width="4" stroke-linecap="round" />
+		<path d="M78 50 L64 58" stroke="var(--color-background-default)" stroke-width="4" stroke-linecap="round" />
+		<ellipse cx="50" cy="64" rx="6" ry="3.4" fill="var(--color-background-default)" />
+		<ellipse cx="70" cy="64" rx="6" ry="3.4" fill="var(--color-background-default)" />
+		<circle cx="51" cy="64" r="2.6" fill="var(--color-character-accent)" />
+		<circle cx="69" cy="64" r="2.6" fill="var(--color-character-accent)" />
+		<path
+			d="M50 80 L53 78 H67 L70 80"
+			fill="none"
+			stroke="var(--color-background-default)"
+			stroke-width="3.5"
+			stroke-linecap="round"
+			stroke-linejoin="round"
+		/>
+	</g>
+</svg>
+<figcaption><b>Némésis</b> · Le sale quart d'heure : l'argent dû, la facture pas réclamée. S'avance, fixe, fulmine. Exemple : « 1 200 € versés, zéro facture. C'est mignon, la confiance. »</figcaption></figure></div>
+	</body>
+</html>
