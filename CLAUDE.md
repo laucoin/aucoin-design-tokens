@@ -51,6 +51,7 @@ Only `tokens/`, `.releaserc.json`, `build.mjs`, `characters.mjs`, `logo.mjs`, `r
   UI parts).
 - Names: lowercase English, dot path, what it is for, never how it looks at the semantic level (`color.feedback.error`,
   not `color.red`).
+- No colour, size or duration written outside `tokens/`.
 - Standard Style Dictionary transforms and formats first; a custom one only when no standard one fits.
 - Sources and generated output in separate commits. The `ui-designer` agent challenges a change before it is written.
 
