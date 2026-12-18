@@ -2,7 +2,8 @@
 
 Personal design tokens of Luc Aucoin: colours, typography, spacing, radii, shadows, motion, component styles, the four
 characters and the Aucoin logo. One source, several outputs: a Dart package (Flutter theme) and CSS custom properties.
-The logo of a product uses these tokens and stays in the repository of that product.
+The logo of a product uses these tokens and stays in the repository of that product (`laucoin/aucoin-habitat`, readable
+for reference).
 
 The general rules (languages, posture, code, tests, workflow, git, bans) are written once, in the user's global
 configuration: `dotfiles/ai/AGENTS.md` of `laucoin/Ponos`. This file only adds what is specific to this repository.
@@ -50,42 +51,20 @@ Only `tokens/`, `.releaserc.json`, `build.mjs`, `characters.mjs`, `logo.mjs`, `r
   UI parts).
 - Names: lowercase English, dot path, what it is for, never how it looks at the semantic level (`color.feedback.error`,
   not `color.red`).
-- A token is added for a real need, never "just in case".
+- Standard Style Dictionary transforms and formats first; a custom one only when no standard one fits.
+- Sources and generated output in separate commits. The `ui-designer` agent challenges a change before it is written.
 
 ## Versions
 
-- Semver tags `X.Y.Z`, without a `v` prefix, set by semantic-release when the user runs the `Release` workflow on `main`
-  (`workflow_dispatch` only), never by hand. Consumers pin a tag: a git ref, or the exact npm version.
-- The PR title's type sets the bump, as it becomes the squashed commit: `!` major (a token removed or renamed), `feat`
-  minor (a token added), `fix` patch (a value changed without breaking a contrast pair); other types release nothing.
-- `Release` sets the tag, `CHANGELOG.md` and the GitHub Release, then calls `Publish` with the tag, only when
-  semantic-release advanced `HEAD`.
-- `Publish` builds the tag and publishes `@laucoin/aucoin-design-tokens@X.Y.Z` (`css/`, `fonts/`, `json/`, `png/`,
-  `svg/`) on GitHub Packages, which keeps the last 5 versions, then updates Pages; the version comes from the tag,
-  `package.json` stays at `0.0.0`.
-- A failed publication is rerun by the user without deleting anything, before any newer version is published: tag set,
-  package not online, run `Publish` from the tag (`workflow_dispatch`); `publish` job green but cleanup or Pages failed,
-  "Re-run failed jobs" on the failed run. A rerun uses the workflows of the tag, not those of `main`.
-- GitHub Pages (branch `gh-pages`), rebuilt on every push to `main` and after every release, publishes the
-  documentation page at the root, `css/` and `json/` of `main` under `/latest/`, and of the last 5 tags under `/X.Y.Z/`.
-  Each open PR gets a preview under `/pr-preview/pr-<number>/`.
+- Breaking: a token removed or renamed. `feat`: a token added. `fix`: a value changed without breaking a contrast pair.
+- Consumers pin a tag: a git ref, or the exact npm version.
+- `Release` calls `Publish` with the tag, only when semantic-release advanced `HEAD`. `Publish` sends
+  `@laucoin/aucoin-design-tokens@X.Y.Z` (`css/`, `fonts/`, `json/`, `png/`, `svg/`) to GitHub Packages, which keeps the
+  last 5 versions, then updates Pages; the version comes from the tag, `package.json` stays at `0.0.0`.
+- A failed publication is rerun by the user without deleting anything: `README.md`, section « Publier une version ».
+- GitHub Pages (branch `gh-pages`) publishes the documentation page at the root, `css/` and `json/` of `main` under
+  `/latest/`, of the last 5 tags under `/X.Y.Z/`, and each open PR under `/pr-preview/pr-<number>/`.
 
-## Way of working
+## Checks
 
-- No epic here: one change = one issue, from `change.yml`.
-- The `ui-designer` agent challenges every token change before it is written, then restates it for the user to validate.
-
-## Expected code
-
-- Standard Style Dictionary transforms and formats first; a custom one only when no standard one fits.
-- No hard-coded colour, size or duration outside `tokens/`.
-- Token names and generated code are in English, `$description` in French.
-
-## Review before PR
-
-Automated checks, blocking: `pnpm format:check`, `pnpm check:generated`, `pnpm test`. Then `review-code`, with the
-checklist `.claude/skills/review-code/checklist.md`.
-
-## AI permissions
-
-Also allowed: read `laucoin/aucoin-habitat` for reference.
+`pnpm format:check`, `pnpm check:generated`, `pnpm test`.
