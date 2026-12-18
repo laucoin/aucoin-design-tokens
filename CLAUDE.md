@@ -2,17 +2,11 @@
 
 Personal design tokens of Luc Aucoin: colours, typography, spacing, radii, shadows, motion, component styles, the four
 characters and the Aucoin logo. One source, several outputs: a Dart package (Flutter theme) and CSS custom properties.
-The logo of a product uses these tokens and stays in the repository of that product.
+The logo of a product uses these tokens and stays in the repository of that product (`laucoin/aucoin-habitat`, readable
+for reference).
 
-## Languages
-
-| What                                                    | Language |
-| ------------------------------------------------------- | -------- |
-| Token names, files, generated code                      | English  |
-| Anything read by an AI: CLAUDE.md, skills, prompts      | English  |
-| Talking with the user                                   | French   |
-| README, token `$description`, the few comments          | French   |
-| Technical terms inside French text (commit, token, PR…) | English  |
+The general rules (languages, posture, code, tests, workflow, git, bans) are written once, in the user's global
+configuration: `dotfiles/ai/AGENTS.md` of `laucoin/Ponos`. This file only adds what is specific to this repository.
 
 ## Structure
 
@@ -57,85 +51,22 @@ Only `tokens/`, `.releaserc.json`, `build.mjs`, `characters.mjs`, `logo.mjs`, `r
   UI parts).
 - Names: lowercase English, dot path, what it is for, never how it looks at the semantic level (`color.feedback.error`,
   not `color.red`).
-- A token is added for a real need, never "just in case".
+- No colour, size or duration written outside `tokens/`.
+- Standard Style Dictionary transforms and formats first; a custom one only when no standard one fits.
+- Sources and generated output in separate commits. The `ui-designer` agent challenges a change before it is written.
 
 ## Versions
 
-- Semver tags `X.Y.Z`, without a `v` prefix, set by semantic-release when the user runs the `Release` workflow on `main`
-  (`workflow_dispatch` only), never by hand. Consumers pin a tag: a git ref, or the exact npm version.
-- The PR title's type sets the bump, as it becomes the squashed commit: `!` major (a token removed or renamed), `feat`
-  minor (a token added), `fix` patch (a value changed without breaking a contrast pair); other types release nothing.
-- `Release` sets the tag, `CHANGELOG.md` and the GitHub Release, then calls `Publish` with the tag, only when
-  semantic-release advanced `HEAD`.
-- `Publish` builds the tag and publishes `@laucoin/aucoin-design-tokens@X.Y.Z` (`css/`, `fonts/`, `json/`, `png/`,
-  `svg/`) on GitHub Packages, which keeps the last 5 versions, then updates Pages; the version comes from the tag,
-  `package.json` stays at `0.0.0`.
-- A failed publication is rerun by the user without deleting anything, before any newer version is published: tag set,
-  package not online, run `Publish` from the tag (`workflow_dispatch`); `publish` job green but cleanup or Pages failed,
-  "Re-run failed jobs" on the failed run. A rerun uses the workflows of the tag, not those of `main`.
-- GitHub Pages (branch `gh-pages`), rebuilt on every push to `main` and after every release, publishes the
-  documentation page at the root, `css/` and `json/` of `main` under `/latest/`, and of the last 5 tags under `/X.Y.Z/`.
-  Each open PR gets a preview under `/pr-preview/pr-<number>/`.
+- The PR title becomes the commit on `main`; its type sets the version. Breaking: a token removed or renamed. `feat`: a
+  token added. `fix`: a value changed without breaking a contrast pair.
+- Consumers pin a tag: a git ref, or the exact npm version.
+- `Release` calls `Publish` with the tag, only when semantic-release advanced `HEAD`. `Publish` sends
+  `@laucoin/aucoin-design-tokens@X.Y.Z` (`css/`, `fonts/`, `json/`, `png/`, `svg/`) to GitHub Packages, which keeps the
+  last 5 versions, then updates Pages; the version comes from the tag, `package.json` stays at `0.0.0`.
+- A failed publication is rerun by the user without deleting anything: `README.md`, section « Publier une version ».
+- GitHub Pages (branch `gh-pages`) publishes the documentation page at the root, `css/` and `json/` of `main` under
+  `/latest/`, of the last 5 tags under `/X.Y.Z/`, and each open PR under `/pr-preview/pr-<number>/`.
 
-## Way of working
+## Checks
 
-- One change = one issue = one branch `<owner>/<type>/<issue number>` (`feat`, `fix`, `refactor`, `docs`, `chore`…),
-  no slug, based on `main`: owner `claude` for the AI (`claude/feat/4`), the user's git login for the user
-  (`laucoin/feat/4`). One PR into `main` titled like a commit, `<type>(#<issue>): <summary in French>`, whose summary
-  starts with `Closes #<issue>`.
-- Conventional Commits with the issue number: `feat(#4): …`. At most 5 commits per PR, each one builds. Review feedback
-  fixes the faulty commit (`git commit --fixup`, then `rebase --autosquash`).
-- Token sources and generated output in separate commits.
-- `.github/` templates for PRs and issues; never an improvised format.
-- Design: the AI proposes and takes initiative; the `ui-designer` agent challenges every token change before it is
-  written, then restates it for the user to validate. Implementation: what the issue requires, nothing more.
-- The AI refuses "everything at once" and brings the user back to one issue at a time.
-
-## Expected code
-
-The build script stays dumb: the simplest thing that works, readable by someone who did not write it. KISS, YAGNI.
-
-- Standard Style Dictionary transforms and formats first; a custom one only when no standard one fits.
-- No magic values, no dead code, no commented-out code, zero comments outside the allowed French ones.
-- No hard-coded colour, size or duration outside `tokens/`.
-
-## Review before PR
-
-1. Automated checks, blocking: `pnpm format:check`, `pnpm check:generated`, `pnpm test`.
-2. Then one AI review of the diff: the `review-code` skill of the user's global configuration (`dotfiles/ai/` of
-   `laucoin/Ponos`), with the checklist `.claude/skills/review-code/checklist.md`. Each blocker cites its rule.
-
-## Setup
-
-- Node through NVM (`.nvmrc`), pnpm through corepack.
-- Line length: 120 everywhere, set once in `.editorconfig` and mirrored by Prettier. Tabs, except YAML whose
-  specification forbids them.
-- Markdown, YAML and JSON formatted by Prettier: `pnpm format`; the `pre-commit` hook checks the staged content of each
-  file.
-- `git config core.hooksPath .githooks`: enables the hooks. `commit-msg` enforces Conventional Commits, fills
-  `<type>(#<issue>)` from the branch name and keeps the body; `pre-push` asks for confirmation before pushing to `main`,
-  force pushing (except on `claude/` branches) or deleting a remote branch or tag, and aborts without a terminal.
-
-## AI permissions
-
-Allowed without asking: create, edit, move and close issues; create `claude/` branches, write tokens and code, commit and
-push on them, force push with `--force-with-lease` on them only (never `main`, a user's branch or a tag); open and update pull requests; answer and resolve review threads; read
-`laucoin/aucoin-habitat` for reference.
-
-Forbidden, unless the user asks explicitly in the conversation:
-
-- Reading or writing outside this repository on the local machine.
-- Merging a pull request.
-- Changing repository settings (branches, rules, merge options, secrets, webhooks): say what to change, the user does it.
-- Writing to any other repository.
-- Touching the user's account settings (GitHub, IdP, any service).
-- Creating, editing, moving or deleting a release, a tag or a published package version.
-
-`.claude/settings.json` enforces what a tool can block; this section is the rule for the rest.
-
-## Forbidden
-
-- Pushing to `main` outside a PR, for Claude and the user alike. Only CI pushes to `main` directly, for a release.
-- Editing generated files by hand.
-- Adding a dependency, token or abstraction for an assumed need.
-- Committing a secret.
+`pnpm format:check`, `pnpm check:generated`, `pnpm test`.

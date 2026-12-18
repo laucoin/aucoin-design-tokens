@@ -1,10 +1,11 @@
 #!/bin/sh
 PROTECTED='refs/heads/main'
-AI_BRANCHES='refs/heads/claude/'
 ZERO=0000000000000000000000000000000000000000
 
+has_terminal() { ( : < /dev/tty ) 2>/dev/null; }
+
 confirm() {
-	( : < /dev/tty ) 2>/dev/null || { echo "$1 (no terminal, aborting)" >&2; exit 1; }
+	has_terminal || { echo "$1 (no terminal, aborting)" >&2; exit 1; }
 	printf '%s (y/N): ' "$1" > /dev/tty
 	read -r ANSWER < /dev/tty
 	case "$ANSWER" in y|Y|yes|YES) ;; *) echo "Aborting the push." >&2; exit 1 ;; esac
@@ -25,8 +26,13 @@ while read -r _ LOCAL_SHA REMOTE_REF REMOTE_SHA; do
 	for BRANCH in $PROTECTED; do
 		[ "$REMOTE_REF" = "$BRANCH" ] && confirm "Pushing on \"${BRANCH#refs/heads/}\". Are you sure?"
 	done
-	case "$REMOTE_REF" in "$AI_BRANCHES"*) continue ;; esac
-	if [ "$REMOTE_SHA" != "$ZERO" ] && ! git merge-base --is-ancestor "$REMOTE_SHA" "$LOCAL_SHA" 2>/dev/null; then
+	case "$REMOTE_REF" in
+		refs/tags/*)
+			[ "$REMOTE_SHA" = "$ZERO" ] || confirm "Moving the remote $(describe "$REMOTE_REF"). Are you sure?"
+			continue
+			;;
+	esac
+	if has_terminal && [ "$REMOTE_SHA" != "$ZERO" ] && ! git merge-base --is-ancestor "$REMOTE_SHA" "$LOCAL_SHA" 2>/dev/null; then
 		confirm "Force push detected on the $(describe "$REMOTE_REF"). Are you sure?"
 	fi
 done
