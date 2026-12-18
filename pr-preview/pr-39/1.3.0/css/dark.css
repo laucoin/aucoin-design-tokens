@@ -1,0 +1,58 @@
+/**
+ * Do not edit directly, this file was auto-generated.
+ */
+
+[data-theme="dark"] {
+  --color-background-default: #0d1620;
+  --color-background-panel: #14202b;
+  --color-text-primary: #e8eef4;
+  --color-text-secondary: #a9b6c3;
+  --color-border-default: #2a3a4a;
+  --color-border-step: #9aa7b4;
+  --color-disabled-fill: #2a3a4a;
+  --color-disabled-border: #2a3a4a;
+  --color-disabled-content: #4a5866;
+  --color-accent: #ff9cc0;
+  --color-on-accent: #0d1620;
+  --color-feedback-success: #6fcf97;
+  --color-feedback-on-success: #0d1620;
+  --color-feedback-success-surface: #10291b;
+  --color-feedback-success-border: #3f9465;
+  --color-feedback-on-success-surface: #6fcf97;
+  --color-feedback-warning: #f2c14e;
+  --color-feedback-on-warning: #0d1620;
+  --color-feedback-warning-surface: #2a2110;
+  --color-feedback-warning-border: #a07c28;
+  --color-feedback-on-warning-surface: #f2c14e;
+  --color-feedback-error: #f28b82;
+  --color-feedback-on-error: #0d1620;
+  --color-feedback-error-surface: #2b1414;
+  --color-feedback-error-border: #b8524c;
+  --color-feedback-on-error-surface: #f28b82;
+  --color-inverse-surface: #e8eef4;
+  --color-inverse-text: #14202b;
+  --color-inverse-action: #c2255c;
+  --color-role-teal-fill: #6fc2c0;
+  --color-role-teal-surface: #1f353d;
+  --color-role-teal-border: #437578;
+  --color-role-teal-on-surface: #6fc2c0;
+  --color-role-blue-fill: #8db8ec;
+  --color-role-blue-surface: #243345;
+  --color-role-blue-border: #536f90;
+  --color-role-blue-on-surface: #8db8ec;
+  --color-role-indigo-fill: #ada3e8;
+  --color-role-indigo-surface: #2a2f44;
+  --color-role-indigo-border: #65648e;
+  --color-role-indigo-on-surface: #ada3e8;
+  --color-role-terracotta-fill: #e0a27e;
+  --color-role-terracotta-surface: #332f31;
+  --color-role-terracotta-border: #816354;
+  --color-role-terracotta-on-surface: #e0a27e;
+  --color-role-on-fill: #0d1620;
+  --color-character-accent: #c2255c; /** Ailes, joues, étincelles des personnages, point du logo ; identique en clair et en sombre */
+  --color-character-steam: #7b8794; /** Vapeur de Némésis */
+  --focus-ring-color: #ff9cc0;
+  --shadow-small: 0px 1px 3px rgba(0, 0, 0, 0.4); /** Menus, cartes levées */
+  --shadow-medium: 0px 6px 18px rgba(0, 0, 0, 0.5); /** Barre flottante */
+  --shadow-large: 0px 12px 32px rgba(0, 0, 0, 0.6); /** Dialogues */
+}
