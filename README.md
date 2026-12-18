@@ -75,7 +75,7 @@ Le thème sombre s'active avec `data-theme="dark"` sur un élément parent.
 ### Depuis un projet npm
 
 Chaque version `X.Y.Z` est publiée sur GitHub Packages sous `@laucoin/aucoin-design-tokens@X.Y.Z`, avec `css/`,
-`fonts/`, `json/` et `svg/`. Seules les 5 dernières versions y restent ; leurs notes sont dans
+`fonts/`, `json/`, `png/` et `svg/`. Seules les 5 dernières versions y restent ; leurs notes sont dans
 [CHANGELOG.md](CHANGELOG.md).
 Le registre demande un jeton GitHub avec le droit `read:packages`, passé par `NODE_AUTH_TOKEN`, dans le `.npmrc` du
 projet :
@@ -93,7 +93,8 @@ pnpm add -E @laucoin/aucoin-design-tokens
 
 Chaque fichier s'importe par son chemin : `@laucoin/aucoin-design-tokens/css/tokens.css`,
 `@laucoin/aucoin-design-tokens/css/characters.css`, `@laucoin/aucoin-design-tokens/json/dark.json`,
-`@laucoin/aucoin-design-tokens/svg/light/athena.svg`.
+`@laucoin/aucoin-design-tokens/svg/light/athena.svg` et, pour un email seulement,
+`@laucoin/aucoin-design-tokens/png/light/aucoin.png`.
 
 Les polices Figtree et Atkinson Hyperlegible sont livrées en `woff2`, sans CDN, avec leur licence SIL Open Font
 License : `@laucoin/aucoin-design-tokens/fonts/fonts.css` déclare les `@font-face` en chemins relatifs.
@@ -109,6 +110,10 @@ bouts carrés sont communs ; le nombre d'angles, leur ouverture et leur orientat
 | `aucoin-on-fill.svg`                      | Sur une couleur `color.role.*.fill`, où le point framboise se perdrait      |
 
 Taille minimale : 20 px.
+
+Le SVG est le format à utiliser partout, sauf dans un email : beaucoup de messageries ne l'affichent pas. Pour ce seul
+usage, les mêmes fichiers existent en PNG dans `png/light/` et `png/dark/` : fond transparent, 160 px de côté, à afficher
+à 80 px au plus. Ils ne suivent pas le mode de la messagerie : écrire aussi la couleur du fond dans l'email.
 
 #### Créer une variante
 
