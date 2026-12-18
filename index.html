@@ -87,6 +87,14 @@
 				height: calc(var(--space-12) * 3);
 				overflow: visible;
 			}
+			.logo {
+				width: calc(var(--space-12) * 2);
+				padding: var(--space-4);
+				border-radius: var(--radius-medium);
+			}
+			.aucoin-on-fill {
+				background: var(--color-role-teal-fill);
+			}
 			.track {
 				width: calc(var(--space-12) * 3);
 				padding: var(--space-1);
@@ -146,6 +154,33 @@
 		<div class="grid"><figure><div class="bar" style="height:var(--size-touch-minimum)"></div><figcaption>touch.minimum · 48</figcaption></figure><figure><div class="bar" style="height:var(--size-touch-primary)"></div><figcaption>touch.primary · 56</figcaption></figure></div>
 		<h2>Mouvement</h2>
 		<div class="grid"><figure><div class="track"><div class="dot" style="animation-duration:var(--motion-duration-quick)"></div></div><figcaption>duration.quick · 300 ms</figcaption></figure><figure><div class="track"><div class="dot" style="animation-duration:var(--motion-duration-moderate)"></div></div><figcaption>duration.moderate · 450 ms</figcaption></figure><figure><div class="track"><div class="dot" style="animation-duration:var(--motion-duration-slow)"></div></div><figcaption>duration.slow · 600 ms</figcaption></figure><figure><div class="track"><div class="dot" style="animation-duration:var(--motion-duration-character-hermes)"></div></div><figcaption>duration.character.hermes · 3200 ms</figcaption></figure><figure><div class="track"><div class="dot" style="animation-duration:var(--motion-duration-character-athena)"></div></div><figcaption>duration.character.athena · 1400 ms</figcaption></figure><figure><div class="track"><div class="dot" style="animation-duration:var(--motion-duration-character-nemesis)"></div></div><figcaption>duration.character.nemesis · 3000 ms</figcaption></figure><figure><div class="track"><div class="dot" style="animation-duration:var(--motion-duration-character-hephaestus)"></div></div><figcaption>duration.character.hephaestus · 2600 ms</figcaption></figure><figure><div class="track"><div class="dot" style="animation-timing-function:var(--motion-easing-standard)"></div></div><figcaption>easing.standard · cubic-bezier(0.4, 0, 0.2, 1)</figcaption></figure><figure><div class="track"><div class="dot" style="animation-timing-function:var(--motion-easing-gesture)"></div></div><figcaption>easing.gesture · cubic-bezier(0.42, 0, 0.58, 1)</figcaption></figure></div>
+		<h2>Logo</h2>
+		<p>
+			Les marques d'Aucoin forment une famille : des angles autour d'un point framboise. Même point, même trait, mêmes
+			bouts carrés ; le nombre d'angles, leur ouverture et leur orientation changent. Sur un fond de couleur, le logo
+			est d'une seule couleur. Taille minimale : 20 px.
+		</p>
+		<div class="grid"><figure><div class="logo aucoin-on-fill"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" aria-hidden="true" aria-label="Aucoin">
+	<path
+		d="M14 14V86H86M38 64L60 20L82 64"
+		fill="none"
+		stroke="var(--color-role-on-fill)"
+		stroke-width="11"
+		stroke-linecap="square"
+	/>
+	<circle cx="60" cy="62" r="7.5" fill="var(--color-role-on-fill)" />
+</svg>
+</div><figcaption>aucoin-on-fill</figcaption></figure><figure><div class="logo aucoin"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" aria-hidden="true" aria-label="Aucoin">
+	<path
+		d="M14 14V86H86M38 64L60 20L82 64"
+		fill="none"
+		stroke="var(--color-text-primary)"
+		stroke-width="11"
+		stroke-linecap="square"
+	/>
+	<circle cx="60" cy="62" r="7.5" fill="var(--color-character-accent)" />
+</svg>
+</div><figcaption>aucoin</figcaption></figure></div>
 		<h2>Personnages</h2>
 		<p>
 			Un seul à l'écran à la fois, jamais pour pousser à signer un devis. Taille minimale : 48 px. Animations coupées si
