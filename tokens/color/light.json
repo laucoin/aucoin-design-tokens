@@ -164,7 +164,7 @@
 		"character": {
 			"accent": {
 				"$value": "{color.raspberry.600}",
-				"$description": "Ailes, joues, étincelles des personnages ; identique en clair et en sombre"
+				"$description": "Ailes, joues, étincelles des personnages, point du logo ; identique en clair et en sombre"
 			},
 			"steam": {
 				"$value": "{color.slate.600}",

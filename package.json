@@ -22,7 +22,7 @@
 	},
 	"packageManager": "pnpm@12.18.0",
 	"scripts": {
-		"build": "node build.mjs && node characters.mjs",
+		"build": "node build.mjs && node characters.mjs && node logo.mjs",
 		"test": "node --test test/*.test.mjs",
 		"check:generated": "pnpm build && git diff --exit-code -- css dart json svg",
 		"format": "prettier --write .",

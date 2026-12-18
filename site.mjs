@@ -5,6 +5,7 @@ const SITE_PATH = "site/";
 const TOKENS = JSON.parse(readFileSync("json/tokens.json", "utf8"));
 const DARK = JSON.parse(readFileSync("json/dark.json", "utf8"));
 const TEMPLATE = readFileSync("site-src/index.html", "utf8");
+const LOGO_PATH = "tokens/logo/";
 const CHARACTERS_PATH = "tokens/characters/";
 const CHARACTERS = JSON.parse(readFileSync("site-src/characters.json", "utf8"));
 
@@ -49,17 +50,24 @@ const shadow = (name) =>
 const fontSize = ([path, value]) =>
 	`<p style="font-family:${variable(["font", "family", "text"])};font-size:${variable(path)}">${path.slice(2).join(".")} · ${value.value} px · Devis signé le 29/12</p>`;
 
+const inlineDrawing = (path) =>
+	replaceAliases(readFileSync(path, "utf8"), variable).replace('role="img"', 'aria-hidden="true"');
+
 const character = (file) => {
-	const svg = replaceAliases(readFileSync(`${CHARACTERS_PATH}${file}`, "utf8"), variable).replace(
-		'role="img"',
-		'aria-hidden="true"',
-	);
+	const svg = inlineDrawing(`${CHARACTERS_PATH}${file}`);
 	const [, name] = svg.match(/aria-label="([^"]+)"/);
 	const { role, movement, example } = CHARACTERS[file.replace(".svg", "")];
 	return `<figure class="character">${svg}<figcaption><b>${name}</b> · ${role} ${movement} Exemple : « ${example} »</figcaption></figure>`;
 };
 
+const logo = (file) => {
+	const name = file.replace(".svg", "");
+	const svg = inlineDrawing(`${LOGO_PATH}${file}`);
+	return `<figure><div class="logo ${name}">${svg}</div><figcaption>${name}</figcaption></figure>`;
+};
+
 const sections = {
+	"{{logo}}": readdirSync(LOGO_PATH).map(logo).join(""),
 	"{{characters}}": readdirSync(CHARACTERS_PATH).map(character).join(""),
 	"{{colors}}": leaves(DARK.color, ["color"]).map(swatch).join(""),
 	"{{text}}": leaves(TOKENS.text, ["text"]).map(textStyle).join(""),

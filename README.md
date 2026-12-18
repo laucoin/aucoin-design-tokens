@@ -9,7 +9,7 @@
 Jetons de design personnels : couleurs, typographie, espacements, rayons, ombres, animations, style des composants et
 personnages. Une seule source, plusieurs sorties : un package Dart (thème Flutter) et des variables CSS.
 
-Aucune marque ici : un logo utilise ces jetons, il n'en fait pas partie.
+Le logo Aucoin est ici ; celui d'un produit utilise ces jetons et reste dans le dépôt du produit.
 
 | Dossier   | Contenu                                                           |
 | --------- | ----------------------------------------------------------------- |
@@ -97,6 +97,18 @@ Chaque fichier s'importe par son chemin : `@laucoin/aucoin-design-tokens/css/tok
 
 Les polices Figtree et Atkinson Hyperlegible sont livrées en `woff2`, sans CDN, avec leur licence SIL Open Font
 License : `@laucoin/aucoin-design-tokens/fonts/fonts.css` déclare les `@font-face` en chemins relatifs.
+
+### Logo
+
+Les marques d'Aucoin forment une famille : des angles autour d'un point framboise. Le point, l'épaisseur du trait et les
+bouts carrés sont communs ; le nombre d'angles, leur ouverture et leur orientation sont propres à chaque marque.
+
+| Fichier, dans `svg/light/` et `svg/dark/` | Usage                                                                  |
+| ----------------------------------------- | ---------------------------------------------------------------------- |
+| `aucoin.svg`                              | Sur `color.background.default`                                         |
+| `aucoin-on-fill.svg`                      | Sur une couleur `color.role.*.fill`, où le point framboise se perdrait |
+
+Taille minimale : 20 px.
 
 ### Règles d'usage
 

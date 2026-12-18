@@ -116,7 +116,7 @@
   --color-role-terracotta-border: #b38a75;
   --color-role-terracotta-on-surface: #8a4b2a;
   --color-role-on-fill: #ffffff;
-  --color-character-accent: #c2255c; /** Ailes, joues, étincelles des personnages ; identique en clair et en sombre */
+  --color-character-accent: #c2255c; /** Ailes, joues, étincelles des personnages, point du logo ; identique en clair et en sombre */
   --color-character-steam: #7b8794; /** Vapeur de Némésis */
   --focus-ring-width: 3px;
   --focus-ring-offset: 2px;
