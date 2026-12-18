@@ -28,7 +28,8 @@ The logo of a product uses these tokens and stays in the repository of that prod
 | `test/`     | Contrast pairs; 4 px grid; aliases of drawings; characters' ids and gestures; logo; no literal duration  |
 
 `tokens/characters/` holds the four characters as SVG; their colours are token aliases (`fill="{color.text.primary}"`).
-`tokens/logo/` holds the Aucoin logo the same way: `aucoin.svg` on the page, `aucoin-on-fill.svg` on a colour.
+`tokens/logo/` holds the Aucoin logo the same way: `aucoin.svg` on a neutral background, `aucoin-on-fill.svg` on a
+colour.
 
 Only `tokens/`, `.releaserc.json`, `build.mjs`, `characters.mjs`, `logo.mjs`, `themes.mjs`, `aliases.mjs`, `site.mjs`,
 `publish-site.sh`, `site-src/`, `test/`, `fonts/`, `css/characters.css` and the Dart package shell (`pubspec.yaml`,
@@ -47,7 +48,8 @@ Only `tokens/`, `.releaserc.json`, `build.mjs`, `characters.mjs`, `logo.mjs`, `t
   inside `@media (prefers-reduced-motion: no-preference)` (Flutter: `MediaQuery.disableAnimationsOf`).
 - The brands of Aucoin are one family: square-capped angles around a raspberry dot. Same dot, same stroke; the number,
   opening and direction of the angles belong to each brand. On a colour, the whole logo takes `color.role.on-fill`. The
-  logo holds only aliases of semantic tokens, never a hex value.
+  logo holds only aliases of semantic tokens, never a hex value. Measures and colours of a variant: `README.md`, section
+  « Créer une variante ».
 - Two levels: primitives (`color.raspberry.500`) and semantic tokens (`color.action.primary`) that alias primitives.
   Consumers use semantic tokens only.
 - Light and dark: every semantic colour has both; a text/background pair meets WCAG AA (4.5:1, 3:1 for large text and

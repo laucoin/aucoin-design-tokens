@@ -103,12 +103,41 @@ License : `@laucoin/aucoin-design-tokens/fonts/fonts.css` déclare les `@font-fa
 Les marques d'Aucoin forment une famille : des angles autour d'un point framboise. Le point, l'épaisseur du trait et les
 bouts carrés sont communs ; le nombre d'angles, leur ouverture et leur orientation sont propres à chaque marque.
 
-| Fichier, dans `svg/light/` et `svg/dark/` | Usage                                                                  |
-| ----------------------------------------- | ---------------------------------------------------------------------- |
-| `aucoin.svg`                              | Sur `color.background.default`                                         |
-| `aucoin-on-fill.svg`                      | Sur une couleur `color.role.*.fill`, où le point framboise se perdrait |
+| Fichier, dans `svg/light/` et `svg/dark/` | Usage                                                                       |
+| ----------------------------------------- | --------------------------------------------------------------------------- |
+| `aucoin.svg`                              | Sur un fond neutre : `color.background.default` ou `color.background.panel` |
+| `aucoin-on-fill.svg`                      | Sur une couleur `color.role.*.fill`, où le point framboise se perdrait      |
 
 Taille minimale : 20 px.
+
+#### Créer une variante
+
+Le logo d'un produit suit ces règles et reste dans le dépôt du produit.
+
+- **Fixe** :
+  - un cadre de 100 × 100, sans fond dessiné ;
+  - des angles seulement, sans courbe, au trait de 11 et aux bouts carrés ;
+  - un seul point rond, de rayon 7,5, entouré par les angles.
+- **Libre** : le nombre d'angles, leur ouverture, leur orientation et la position du point.
+- **Petite version**, facultative, pour 24 px et moins : le même dessin au trait de 14. Taille minimale : 16 px.
+
+| Version                                   | Angles                                                                                         | Point                    |
+| ----------------------------------------- | ---------------------------------------------------------------------------------------------- | ------------------------ |
+| Sur un fond neutre                        | `color.text.primary`                                                                           | `color.character.accent` |
+| Sur un fond de couleur                    | `color.role.on-fill`                                                                           | `color.role.on-fill`     |
+| Logiciel d'un produit, sur un fond neutre | Un angle en `color.role.*.fill`, les autres en retrait, en `color.border.default`              | `color.character.accent` |
+| Logiciel d'un produit, sur sa couleur     | Un angle en `color.role.on-fill`, les autres en retrait, dans la même couleur à 35 % d'opacité | `color.role.on-fill`     |
+
+- Chaque version existe en clair et en sombre, et ses couleurs sont toujours celles d'un jeton.
+- Les angles qui font reconnaître le logo ont un contraste d'au moins 3:1 avec le fond. Les angles en retrait peuvent
+  être en dessous : le nom du logiciel est écrit à côté ou donné au lecteur d'écran. Le point aussi : il est à 2,92:1
+  sur `color.background.panel` en sombre, et les angles suffisent à reconnaître le logo.
+
+Avant d'adopter une variante, vérifier qu'elle :
+
+- se distingue des autres logos de la famille à 20 px ;
+- se lit en clair, en sombre et sur un fond de couleur ;
+- porte le nom du produit pour un lecteur d'écran.
 
 ### Règles d'usage
 
