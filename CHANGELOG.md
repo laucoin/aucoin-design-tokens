@@ -1,3 +1,9 @@
+## [1.4.0](https://github.com/laucoin/aucoin-design-tokens/compare/1.3.0...1.4.0) (2026-12-18)
+
+### Features
+
+* **#36:** exporte le logo Aucoin en PNG pour les emails ([#37](https://github.com/laucoin/aucoin-design-tokens/issues/37)) ([b619534](https://github.com/laucoin/aucoin-design-tokens/commit/b619534e8e2344bba1b3ad0533dd3ad636878bf7)), closes [#36](https://github.com/laucoin/aucoin-design-tokens/issues/36), references [#36](https://github.com/laucoin/aucoin-design-tokens/issues/36)
+
 ## [1.3.0](https://github.com/laucoin/aucoin-design-tokens/compare/1.2.0...1.3.0) (2026-12-18)
 
 ### Features
