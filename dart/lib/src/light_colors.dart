@@ -17,7 +17,7 @@ class LightColors {
     static const colorBackgroundPanel = Color(0xFFF2F5F8);
     static const colorBorderDefault = Color(0xFFD5DDE5);
     static const colorBorderStep = Color(0xFF7B8794);
-    static const colorCharacterAccent = Color(0xFFC2255C); /** Ailes, joues, étincelles des personnages ; identique en clair et en sombre */
+    static const colorCharacterAccent = Color(0xFFC2255C); /** Ailes, joues, étincelles des personnages, point du logo ; identique en clair et en sombre */
     static const colorCharacterSteam = Color(0xFF7B8794); /** Vapeur de Némésis */
     static const colorDisabledBorder = Color(0xFFD5DDE5);
     static const colorDisabledContent = Color(0xFF9AA7B4);
