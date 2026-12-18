@@ -57,7 +57,8 @@ Only `tokens/`, `.releaserc.json`, `build.mjs`, `characters.mjs`, `logo.mjs`, `r
 
 ## Versions
 
-- Breaking: a token removed or renamed. `feat`: a token added. `fix`: a value changed without breaking a contrast pair.
+- The PR title becomes the commit on `main`; its type sets the version. Breaking: a token removed or renamed. `feat`: a
+  token added. `fix`: a value changed without breaking a contrast pair.
 - Consumers pin a tag: a git ref, or the exact npm version.
 - `Release` calls `Publish` with the tag, only when semantic-release advanced `HEAD`. `Publish` sends
   `@laucoin/aucoin-design-tokens@X.Y.Z` (`css/`, `fonts/`, `json/`, `png/`, `svg/`) to GitHub Packages, which keeps the
