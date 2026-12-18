@@ -194,7 +194,7 @@ La branche `main` contient la dernière version des jetons. Chaque version publi
 
 | Élément | Nommage                                                                   | Exemple                                 |
 | ------- | ------------------------------------------------------------------------- | --------------------------------------- |
-| Branche | `<pseudo>/<type>/<n° issue>`, `claude/…` pour l'IA                        | `laucoin/feat/4`                        |
+| Branche | `<pseudo>/<type>/<n° issue>`, `ai/…` pour l'IA                            | `laucoin/feat/4`                        |
 | Commit  | [Conventional Commits](https://www.conventionalcommits.org/) + n° d'issue | `feat(#4): ajoute la couleur framboise` |
 | PR      | Vers `main`, titrée comme un commit, avec le niveau de version attendu    | `feat(#4): ajoute la couleur framboise` |
 | Version | Tag [semver](https://semver.org/lang/fr/) `X.Y.Z` posé à la release       | `0.1.0`                                 |

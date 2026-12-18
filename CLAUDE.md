@@ -4,15 +4,8 @@ Personal design tokens of Luc Aucoin: colours, typography, spacing, radii, shado
 characters and the Aucoin logo. One source, several outputs: a Dart package (Flutter theme) and CSS custom properties.
 The logo of a product uses these tokens and stays in the repository of that product.
 
-## Languages
-
-| What                                                    | Language |
-| ------------------------------------------------------- | -------- |
-| Token names, files, generated code                      | English  |
-| Anything read by an AI: CLAUDE.md, skills, prompts      | English  |
-| Talking with the user                                   | French   |
-| README, token `$description`, the few comments          | French   |
-| Technical terms inside French text (commit, token, PR…) | English  |
+The general rules (languages, posture, code, tests, workflow, git, bans) are written once, in the user's global
+configuration: `dotfiles/ai/AGENTS.md` of `laucoin/Ponos`. This file only adds what is specific to this repository.
 
 ## Structure
 
@@ -79,63 +72,20 @@ Only `tokens/`, `.releaserc.json`, `build.mjs`, `characters.mjs`, `logo.mjs`, `r
 
 ## Way of working
 
-- One change = one issue = one branch `<owner>/<type>/<issue number>` (`feat`, `fix`, `refactor`, `docs`, `chore`…),
-  no slug, based on `main`: owner `claude` for the AI (`claude/feat/4`), the user's git login for the user
-  (`laucoin/feat/4`). One PR into `main` titled like a commit, `<type>(#<issue>): <summary in French>`, whose summary
-  starts with `Closes #<issue>`.
-- Conventional Commits with the issue number: `feat(#4): …`. At most 5 commits per PR, each one builds. Review feedback
-  fixes the faulty commit (`git commit --fixup`, then `rebase --autosquash`).
-- Token sources and generated output in separate commits.
-- `.github/` templates for PRs and issues; never an improvised format.
-- Design: the AI proposes and takes initiative; the `ui-designer` agent challenges every token change before it is
-  written, then restates it for the user to validate. Implementation: what the issue requires, nothing more.
-- The AI refuses "everything at once" and brings the user back to one issue at a time.
+- No epic here: one change = one issue, from `change.yml`.
+- The `ui-designer` agent challenges every token change before it is written, then restates it for the user to validate.
 
 ## Expected code
 
-The build script stays dumb: the simplest thing that works, readable by someone who did not write it. KISS, YAGNI.
-
 - Standard Style Dictionary transforms and formats first; a custom one only when no standard one fits.
-- No magic values, no dead code, no commented-out code, zero comments outside the allowed French ones.
 - No hard-coded colour, size or duration outside `tokens/`.
+- Token names and generated code are in English, `$description` in French.
 
 ## Review before PR
 
-1. Automated checks, blocking: `pnpm format:check`, `pnpm check:generated`, `pnpm test`.
-2. Then one AI review of the diff: the `review-code` skill of the user's global configuration (`dotfiles/ai/` of
-   `laucoin/Ponos`), with the checklist `.claude/skills/review-code/checklist.md`. Each blocker cites its rule.
-
-## Setup
-
-- Node through NVM (`.nvmrc`), pnpm through corepack.
-- Line length: 120 everywhere, set once in `.editorconfig` and mirrored by Prettier. Tabs, except YAML whose
-  specification forbids them.
-- Markdown, YAML and JSON formatted by Prettier: `pnpm format`; the `pre-commit` hook checks the staged content of each
-  file.
-- `git config core.hooksPath .githooks`: enables the hooks. `commit-msg` enforces Conventional Commits, fills
-  `<type>(#<issue>)` from the branch name and keeps the body; `pre-push` asks for confirmation before pushing to `main`,
-  force pushing (except on `claude/` branches) or deleting a remote branch or tag, and aborts without a terminal.
+Automated checks, blocking: `pnpm format:check`, `pnpm check:generated`, `pnpm test`. Then `review-code`, with the
+checklist `.claude/skills/review-code/checklist.md`.
 
 ## AI permissions
 
-Allowed without asking: create, edit, move and close issues; create `claude/` branches, write tokens and code, commit and
-push on them, force push with `--force-with-lease` on them only (never `main`, a user's branch or a tag); open and update pull requests; answer and resolve review threads; read
-`laucoin/aucoin-habitat` for reference.
-
-Forbidden, unless the user asks explicitly in the conversation:
-
-- Reading or writing outside this repository on the local machine.
-- Merging a pull request.
-- Changing repository settings (branches, rules, merge options, secrets, webhooks): say what to change, the user does it.
-- Writing to any other repository.
-- Touching the user's account settings (GitHub, IdP, any service).
-- Creating, editing, moving or deleting a release, a tag or a published package version.
-
-`.claude/settings.json` enforces what a tool can block; this section is the rule for the rest.
-
-## Forbidden
-
-- Pushing to `main` outside a PR, for Claude and the user alike. Only CI pushes to `main` directly, for a release.
-- Editing generated files by hand.
-- Adding a dependency, token or abstraction for an assumed need.
-- Committing a secret.
+Also allowed: read `laucoin/aucoin-habitat` for reference.
