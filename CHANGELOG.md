@@ -1,3 +1,9 @@
+## [1.3.0](https://github.com/laucoin/aucoin-design-tokens/compare/1.2.0...1.3.0) (2026-12-18)
+
+### Features
+
+* **#32:** ajoute le logo Aucoin ([#33](https://github.com/laucoin/aucoin-design-tokens/issues/33)) ([8a96e75](https://github.com/laucoin/aucoin-design-tokens/commit/8a96e7513741ab21a1242a677e86fde869f10e4e)), closes [#32](https://github.com/laucoin/aucoin-design-tokens/issues/32), references [#32](https://github.com/laucoin/aucoin-design-tokens/issues/32)
+
 ## [1.2.0](https://github.com/laucoin/aucoin-design-tokens/compare/1.1.0...1.2.0) (2026-12-15)
 
 ### Features
