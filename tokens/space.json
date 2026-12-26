@@ -25,6 +25,12 @@
 				"unit": "px"
 			}
 		},
+		"5": {
+			"$value": {
+				"value": 20,
+				"unit": "px"
+			}
+		},
 		"6": {
 			"$value": {
 				"value": 24,
@@ -44,8 +50,8 @@
 			}
 		},
 		"screen": {
-			"$value": "{space.4}",
-			"$description": "Marge lat\u00e9rale d'\u00e9cran"
+			"$value": "{space.5}",
+			"$description": "Marge latérale d'écran"
 		}
 	}
 }

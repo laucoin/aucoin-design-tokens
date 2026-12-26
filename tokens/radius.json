@@ -3,31 +3,31 @@
 		"$type": "dimension",
 		"small": {
 			"$value": {
-				"value": 4,
+				"value": 10,
 				"unit": "px"
 			},
-			"$description": "Puces, champs"
+			"$description": "Boutons, champs"
 		},
 		"medium": {
 			"$value": {
-				"value": 6,
+				"value": 12,
 				"unit": "px"
 			},
-			"$description": "Boutons, cartes"
+			"$description": "Cartes"
 		},
 		"large": {
 			"$value": {
-				"value": 8,
+				"value": 16,
 				"unit": "px"
 			},
-			"$description": "Grandes surfaces, feuilles"
+			"$description": "Feuilles"
 		},
 		"full": {
 			"$value": {
 				"value": 9999,
 				"unit": "px"
 			},
-			"$description": "Avatars, bouton flottant"
+			"$description": "Puces, avatars, bouton flottant"
 		}
 	}
 }

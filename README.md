@@ -96,8 +96,8 @@ Chaque fichier s'importe par son chemin : `@laucoin/aucoin-design-tokens/css/tok
 `@laucoin/aucoin-design-tokens/svg/light/athena.svg` et, pour un email seulement,
 `@laucoin/aucoin-design-tokens/png/light/aucoin.png`.
 
-Les polices Figtree et Atkinson Hyperlegible sont livrées en `woff2`, sans CDN, avec leur licence SIL Open Font
-License : `@laucoin/aucoin-design-tokens/fonts/fonts.css` déclare les `@font-face` en chemins relatifs.
+La police Inter est livrée en `woff2`, sans CDN, avec sa licence SIL Open Font License :
+`@laucoin/aucoin-design-tokens/fonts/fonts.css` déclare les `@font-face` en chemins relatifs.
 
 ### Logo
 

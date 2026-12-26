@@ -2,13 +2,13 @@
 	"font": {
 		"family": {
 			"$type": "fontFamily",
-			"display": {
-				"$value": "Figtree",
-				"$description": "Titres, chiffres, boutons"
-			},
 			"text": {
-				"$value": "Atkinson Hyperlegible",
+				"$value": "Inter",
 				"$description": "Texte courant"
+			},
+			"display": {
+				"$value": "{font.family.text}",
+				"$description": "Titres, chiffres, boutons"
 			}
 		},
 		"weight": {
@@ -16,11 +16,14 @@
 			"regular": {
 				"$value": 400
 			},
+			"medium": {
+				"$value": 500
+			},
+			"semibold": {
+				"$value": 600
+			},
 			"bold": {
 				"$value": 700
-			},
-			"extrabold": {
-				"$value": 800
 			}
 		},
 		"size": {
@@ -46,13 +49,13 @@
 			},
 			"large": {
 				"$value": {
-					"value": 20,
+					"value": 22,
 					"unit": "px"
 				}
 			},
 			"x-large": {
 				"$value": {
-					"value": 28,
+					"value": 30,
 					"unit": "px"
 				}
 			},

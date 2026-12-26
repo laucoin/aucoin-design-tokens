@@ -9,10 +9,7 @@
 				}
 			},
 			"primary": {
-				"$value": {
-					"value": 56,
-					"unit": "px"
-				},
+				"$value": "{size.touch.minimum}",
 				"$description": "Bouton principal"
 			}
 		}
