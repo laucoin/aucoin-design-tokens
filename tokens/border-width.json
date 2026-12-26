@@ -3,17 +3,17 @@
 		"$type": "dimension",
 		"default": {
 			"$value": {
-				"value": 1.5,
+				"value": 1,
 				"unit": "px"
 			},
-			"$description": "Cartes, champs"
+			"$description": "Cartes, champs, boutons"
 		},
 		"strong": {
 			"$value": {
 				"value": 2,
 				"unit": "px"
 			},
-			"$description": "Boutons à contour"
+			"$description": "Contour accentué"
 		}
 	}
 }

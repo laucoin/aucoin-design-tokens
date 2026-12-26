@@ -4,7 +4,7 @@
 		"large-title": {
 			"$value": {
 				"fontFamily": "{font.family.display}",
-				"fontWeight": "{font.weight.extrabold}",
+				"fontWeight": "{font.weight.bold}",
 				"fontSize": "{font.size.xx-large}",
 				"lineHeight": "{font.line-height.tight}"
 			}
@@ -17,19 +17,28 @@
 				"lineHeight": "{font.line-height.tight}"
 			}
 		},
+		"sheet-title": {
+			"$value": {
+				"fontFamily": "{font.family.display}",
+				"fontWeight": "{font.weight.semibold}",
+				"fontSize": "{font.size.large}",
+				"lineHeight": "{font.line-height.tight}"
+			},
+			"$description": "Titre de feuille"
+		},
 		"section": {
 			"$value": {
 				"fontFamily": "{font.family.display}",
-				"fontWeight": "{font.weight.bold}",
-				"fontSize": "{font.size.large}",
+				"fontWeight": "{font.weight.semibold}",
+				"fontSize": "{font.size.medium}",
 				"lineHeight": "{font.line-height.tight}"
 			}
 		},
 		"button": {
 			"$value": {
 				"fontFamily": "{font.family.display}",
-				"fontWeight": "{font.weight.bold}",
-				"fontSize": "{font.size.medium}",
+				"fontWeight": "{font.weight.medium}",
+				"fontSize": "{font.size.small}",
 				"lineHeight": "{font.line-height.tight}"
 			}
 		},
@@ -37,15 +46,15 @@
 			"$value": {
 				"fontFamily": "{font.family.text}",
 				"fontWeight": "{font.weight.regular}",
-				"fontSize": "{font.size.medium}",
+				"fontSize": "{font.size.small}",
 				"lineHeight": "{font.line-height.normal}"
 			}
 		},
 		"body-strong": {
 			"$value": {
 				"fontFamily": "{font.family.text}",
-				"fontWeight": "{font.weight.bold}",
-				"fontSize": "{font.size.medium}",
+				"fontWeight": "{font.weight.semibold}",
+				"fontSize": "{font.size.small}",
 				"lineHeight": "{font.line-height.normal}"
 			}
 		},
@@ -53,7 +62,7 @@
 			"$value": {
 				"fontFamily": "{font.family.text}",
 				"fontWeight": "{font.weight.regular}",
-				"fontSize": "{font.size.small}",
+				"fontSize": "{font.size.x-small}",
 				"lineHeight": "{font.line-height.normal}"
 			}
 		}
