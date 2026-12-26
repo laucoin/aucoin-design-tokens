@@ -1,3 +1,13 @@
+## [2.0.0](https://github.com/laucoin/aucoin-design-tokens/compare/1.4.0...2.0.0) (2026-12-26)
+
+### ⚠ BREAKING CHANGES
+
+* **#40:** aligne la charte sur les maquettes d'Au coin des travaux ([#41](https://github.com/laucoin/aucoin-design-tokens/issues/41))
+
+### Features
+
+* **#40:** aligne la charte sur les maquettes d'Au coin des travaux ([#41](https://github.com/laucoin/aucoin-design-tokens/issues/41)) ([99b1997](https://github.com/laucoin/aucoin-design-tokens/commit/99b1997f488c3b6a70fc780bb3490ff576ee0214)), closes [#40](https://github.com/laucoin/aucoin-design-tokens/issues/40), references [#40](https://github.com/laucoin/aucoin-design-tokens/issues/40)
+
 ## [1.4.0](https://github.com/laucoin/aucoin-design-tokens/compare/1.3.0...1.4.0) (2026-12-18)
 
 ### Features
