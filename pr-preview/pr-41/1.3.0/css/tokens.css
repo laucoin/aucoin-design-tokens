@@ -1,0 +1,170 @@
+/**
+ * Do not edit directly, this file was auto-generated.
+ */
+
+:root {
+  --border-width-default: 1.5px; /** Cartes, champs */
+  --border-width-strong: 2px; /** Boutons à contour */
+  --color-white: #ffffff;
+  --color-slate-50: #f2f5f8;
+  --color-slate-100: #e8eef4;
+  --color-slate-200: #e4e8ec;
+  --color-slate-300: #d5dde5;
+  --color-slate-400: #a9b6c3;
+  --color-slate-500: #9aa7b4;
+  --color-slate-600: #7b8794;
+  --color-slate-700: #4a5866;
+  --color-slate-800: #2a3a4a;
+  --color-slate-900: #14202b;
+  --color-slate-950: #0d1620;
+  --color-raspberry-200: #ff9cc0;
+  --color-raspberry-600: #c2255c;
+  --color-green-50: #e6f2eb;
+  --color-green-300: #6fcf97;
+  --color-green-500: #3a9563;
+  --color-green-600: #3f9465;
+  --color-green-700: #1a7f4b;
+  --color-green-900: #14532d;
+  --color-green-950: #10291b;
+  --color-amber-50: #fdf3dc;
+  --color-amber-300: #f2c14e;
+  --color-amber-500: #a07c28;
+  --color-amber-600: #a87310;
+  --color-amber-700: #8a5a00;
+  --color-amber-900: #6b4500;
+  --color-amber-950: #2a2110;
+  --color-red-50: #fbeaea;
+  --color-red-300: #f28b82;
+  --color-red-500: #c94a4a;
+  --color-red-600: #b8524c;
+  --color-red-800: #9b1c1c;
+  --color-red-900: #7f1717;
+  --color-red-950: #2b1414;
+  --color-teal-50: #e7f0f0;
+  --color-teal-300: #6fc2c0;
+  --color-teal-500: #639a9c;
+  --color-teal-600: #437578;
+  --color-teal-700: #0f6466;
+  --color-teal-950: #1f353d;
+  --color-blue-50: #e8edf3;
+  --color-blue-300: #8db8ec;
+  --color-blue-500: #6c8cb2;
+  --color-blue-600: #536f90;
+  --color-blue-700: #1d4e89;
+  --color-blue-950: #243345;
+  --color-indigo-50: #edecf4;
+  --color-indigo-300: #ada3e8;
+  --color-indigo-500: #8a82b6;
+  --color-indigo-600: #65648e;
+  --color-indigo-700: #4b3f8f;
+  --color-indigo-950: #2a2f44;
+  --color-terracotta-50: #f3edea;
+  --color-terracotta-300: #e0a27e;
+  --color-terracotta-500: #b38a75;
+  --color-terracotta-600: #816354;
+  --color-terracotta-700: #8a4b2a;
+  --color-terracotta-950: #332f31;
+  --color-translucent-slate-900-12: rgba(20, 32, 43, 0.12);
+  --color-translucent-slate-900-18: rgba(20, 32, 43, 0.18);
+  --color-translucent-slate-900-24: rgba(20, 32, 43, 0.24);
+  --color-translucent-black-40: rgba(0, 0, 0, 0.4);
+  --color-translucent-black-50: rgba(0, 0, 0, 0.5);
+  --color-translucent-black-60: rgba(0, 0, 0, 0.6);
+  --color-background-default: #ffffff;
+  --color-background-panel: #f2f5f8;
+  --color-text-primary: #14202b;
+  --color-text-secondary: #4a5866;
+  --color-border-default: #d5dde5;
+  --color-border-step: #7b8794;
+  --color-disabled-fill: #e4e8ec;
+  --color-disabled-border: #d5dde5;
+  --color-disabled-content: #9aa7b4;
+  --color-accent: #c2255c;
+  --color-on-accent: #ffffff;
+  --color-feedback-success: #1a7f4b;
+  --color-feedback-on-success: #ffffff;
+  --color-feedback-success-surface: #e6f2eb;
+  --color-feedback-success-border: #3a9563;
+  --color-feedback-on-success-surface: #14532d;
+  --color-feedback-warning: #8a5a00;
+  --color-feedback-on-warning: #ffffff;
+  --color-feedback-warning-surface: #fdf3dc;
+  --color-feedback-warning-border: #a87310;
+  --color-feedback-on-warning-surface: #6b4500;
+  --color-feedback-error: #9b1c1c;
+  --color-feedback-on-error: #ffffff;
+  --color-feedback-error-surface: #fbeaea;
+  --color-feedback-error-border: #c94a4a;
+  --color-feedback-on-error-surface: #7f1717;
+  --color-inverse-surface: #14202b;
+  --color-inverse-text: #ffffff;
+  --color-inverse-action: #ff9cc0;
+  --color-role-teal-fill: #0f6466;
+  --color-role-teal-surface: #e7f0f0;
+  --color-role-teal-border: #639a9c;
+  --color-role-teal-on-surface: #0f6466;
+  --color-role-blue-fill: #1d4e89;
+  --color-role-blue-surface: #e8edf3;
+  --color-role-blue-border: #6c8cb2;
+  --color-role-blue-on-surface: #1d4e89;
+  --color-role-indigo-fill: #4b3f8f;
+  --color-role-indigo-surface: #edecf4;
+  --color-role-indigo-border: #8a82b6;
+  --color-role-indigo-on-surface: #4b3f8f;
+  --color-role-terracotta-fill: #8a4b2a;
+  --color-role-terracotta-surface: #f3edea;
+  --color-role-terracotta-border: #b38a75;
+  --color-role-terracotta-on-surface: #8a4b2a;
+  --color-role-on-fill: #ffffff;
+  --color-character-accent: #c2255c; /** Ailes, joues, étincelles des personnages, point du logo ; identique en clair et en sombre */
+  --color-character-steam: #7b8794; /** Vapeur de Némésis */
+  --focus-ring-width: 3px;
+  --focus-ring-offset: 2px;
+  --focus-ring-color: #c2255c;
+  --motion-duration-quick: 0.3s; /** Survol, focus, petits changements d'état */
+  --motion-duration-moderate: 0.45s; /** Déplacement, apparition d'un élément */
+  --motion-duration-slow: 0.6s; /** Grandes surfaces, feuilles, transitions d'écran */
+  --motion-duration-character-hermes: 3.2s; /** Cycle d'Hermès ; chaque geste dure une fraction entière du cycle */
+  --motion-duration-character-athena: 1.4s; /** Cycle d'Athéna ; chaque geste dure une fraction entière du cycle */
+  --motion-duration-character-nemesis: 3s; /** Cycle de Némésis ; chaque geste dure une fraction entière du cycle */
+  --motion-duration-character-hephaestus: 2.6s; /** Cycle d'Héphaïstos ; chaque geste dure une fraction entière du cycle */
+  --motion-easing-standard: cubic-bezier(0.4, 0, 0.2, 1); /** Transitions d'interface, entrées, vapeur */
+  --motion-easing-gesture: cubic-bezier(0.42, 0, 0.58, 1); /** Gestes en boucle des personnages */
+  --radius-small: 4px; /** Puces, champs */
+  --radius-medium: 6px; /** Boutons, cartes */
+  --radius-large: 8px; /** Grandes surfaces, feuilles */
+  --radius-full: 9999px; /** Avatars, bouton flottant */
+  --size-touch-minimum: 48px;
+  --size-touch-primary: 56px; /** Bouton principal */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-12: 48px;
+  --space-screen: 16px; /** Marge latérale d'écran */
+  --text-large-title: 800 34px/1.1 Figtree;
+  --text-title: 700 28px/1.1 Figtree;
+  --text-section: 700 20px/1.1 Figtree;
+  --text-button: 700 17px/1.1 Figtree;
+  --text-body: 400 17px/1.5 'Atkinson Hyperlegible';
+  --text-body-strong: 700 17px/1.5 'Atkinson Hyperlegible';
+  --text-secondary: 400 15px/1.5 'Atkinson Hyperlegible';
+  --font-family-display: Figtree; /** Titres, chiffres, boutons */
+  --font-family-text: 'Atkinson Hyperlegible'; /** Texte courant */
+  --font-weight-regular: 400;
+  --font-weight-bold: 700;
+  --font-weight-extrabold: 800;
+  --font-size-x-small: 14px; /** Minimum absolu : badges, aides sous un champ, compteurs */
+  --font-size-small: 15px;
+  --font-size-medium: 17px;
+  --font-size-large: 20px;
+  --font-size-x-large: 28px;
+  --font-size-xx-large: 34px;
+  --font-line-height-tight: 1.1;
+  --font-line-height-normal: 1.5;
+  --shadow-small: 0px 1px 3px rgba(20, 32, 43, 0.12); /** Menus, cartes levées */
+  --shadow-medium: 0px 6px 18px rgba(20, 32, 43, 0.18); /** Barre flottante */
+  --shadow-large: 0px 12px 32px rgba(20, 32, 43, 0.24); /** Dialogues */
+}
