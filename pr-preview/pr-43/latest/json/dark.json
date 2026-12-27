@@ -11,7 +11,7 @@
     "border": {
       "default": "#2A3A4A",
       "step": "#9AA7B4",
-      "subtle": "#2A3A4A"
+      "separator": "#2A3A4A"
     },
     "disabled": {
       "fill": "#2A3A4A",

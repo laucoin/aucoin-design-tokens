@@ -9,7 +9,7 @@
   --color-text-secondary: #a9b6c3;
   --color-border-default: #2a3a4a;
   --color-border-step: #9aa7b4;
-  --color-border-subtle: #2a3a4a; /** Séparateur entre les lignes d'une liste */
+  --color-border-separator: #2a3a4a; /** Séparateur entre les lignes d'une liste */
   --color-disabled-fill: #2a3a4a;
   --color-disabled-border: #2a3a4a;
   --color-disabled-content: #4a5866;

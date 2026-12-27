@@ -76,7 +76,7 @@
   --color-text-secondary: #4a5866;
   --color-border-default: #d5dde5;
   --color-border-step: #7b8794;
-  --color-border-subtle: #e4e8ec; /** Séparateur entre les lignes d'une liste */
+  --color-border-separator: #e4e8ec; /** Séparateur entre les lignes d'une liste */
   --color-disabled-fill: #e4e8ec;
   --color-disabled-border: #d5dde5;
   --color-disabled-content: #9aa7b4;
@@ -163,6 +163,7 @@
   --size-touch-minimum: 48px;
   --size-touch-primary: 48px; /** Bouton principal */
   --size-checkbox: 24px; /** Case à cocher */
+  --size-radio: 20px; /** Bouton radio */
   --size-avatar-small: 28px; /** Avatar dans une liste dense */
   --size-avatar-default: 36px; /** Avatar d'un membre ou d'un intervenant */
   --size-avatar-large: 56px; /** Avatar de la fiche d'un compte */
