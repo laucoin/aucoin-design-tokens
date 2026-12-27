@@ -12,7 +12,9 @@
   --color-slate-300: #d5dde5;
   --color-slate-400: #a9b6c3;
   --color-slate-500: #9aa7b4;
+  --color-slate-550: #848f9c;
   --color-slate-600: #7b8794;
+  --color-slate-650: #5c6b79;
   --color-slate-700: #4a5866;
   --color-slate-800: #2a3a4a;
   --color-slate-900: #14202b;
@@ -75,6 +77,7 @@
   --color-text-primary: #14202b;
   --color-text-secondary: #4a5866;
   --color-border-default: #d5dde5;
+  --color-border-interactive: #848f9c; /** Bordure d'une carte cliquable */
   --color-border-step: #7b8794;
   --color-border-separator: #e4e8ec; /** Séparateur entre les lignes d'une liste */
   --color-disabled-fill: #e4e8ec;

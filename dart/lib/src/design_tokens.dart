@@ -57,7 +57,9 @@ class DesignTokens {
     static const colorSlate400 = Color(0xFFA9B6C3);
     static const colorSlate50 = Color(0xFFF2F5F8);
     static const colorSlate500 = Color(0xFF9AA7B4);
+    static const colorSlate550 = Color(0xFF848F9C);
     static const colorSlate600 = Color(0xFF7B8794);
+    static const colorSlate650 = Color(0xFF5C6B79);
     static const colorSlate700 = Color(0xFF4A5866);
     static const colorSlate800 = Color(0xFF2A3A4A);
     static const colorSlate900 = Color(0xFF14202B);

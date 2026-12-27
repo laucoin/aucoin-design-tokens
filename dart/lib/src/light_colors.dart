@@ -16,6 +16,7 @@ class LightColors {
     static const colorBackgroundDefault = Color(0xFFFFFFFF);
     static const colorBackgroundPanel = Color(0xFFF2F5F8);
     static const colorBorderDefault = Color(0xFFD5DDE5);
+    static const colorBorderInteractive = Color(0xFF848F9C); /** Bordure d'une carte cliquable */
     static const colorBorderSeparator = Color(0xFFE4E8EC); /** Séparateur entre les lignes d'une liste */
     static const colorBorderStep = Color(0xFF7B8794);
     static const colorCharacterAccent = Color(0xFFC2255C); /** Ailes, joues, étincelles des personnages, point du logo ; identique en clair et en sombre */

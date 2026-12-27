@@ -16,6 +16,7 @@ class DarkColors {
     static const colorBackgroundDefault = Color(0xFF0D1620);
     static const colorBackgroundPanel = Color(0xFF14202B);
     static const colorBorderDefault = Color(0xFF2A3A4A);
+    static const colorBorderInteractive = Color(0xFF5C6B79); /** Bordure d'une carte cliquable */
     static const colorBorderSeparator = Color(0xFF2A3A4A); /** Séparateur entre les lignes d'une liste */
     static const colorBorderStep = Color(0xFF9AA7B4);
     static const colorCharacterAccent = Color(0xFFC2255C); /** Ailes, joues, étincelles des personnages, point du logo ; identique en clair et en sombre */
