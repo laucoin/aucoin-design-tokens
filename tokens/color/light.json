@@ -52,15 +52,15 @@
 		},
 		"switch": {
 			"on": {
-				"$value": "{color.role.teal.fill}",
+				"$value": "{color.teal.700}",
 				"$description": "Interrupteur activé"
 			},
 			"off": {
-				"$value": "{color.border.step}",
+				"$value": "{color.slate.600}",
 				"$description": "Interrupteur désactivé"
 			},
 			"thumb": {
-				"$value": "{color.background.default}",
+				"$value": "{color.white}",
 				"$description": "Pastille d'un interrupteur"
 			}
 		},
