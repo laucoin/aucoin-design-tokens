@@ -1,0 +1,19 @@
+{
+	"link": {
+		"$type": "dimension",
+		"underline-offset": {
+			"$value": {
+				"value": 4,
+				"unit": "px"
+			},
+			"$description": "Écart entre le texte d'un lien et son soulignement"
+		},
+		"min-height": {
+			"$value": {
+				"value": 24,
+				"unit": "px"
+			},
+			"$description": "Hauteur dessinée d'un lien de fil d'Ariane ou de pied de page sur PC ; la zone touchable reste size.touch.minimum"
+		}
+	}
+}

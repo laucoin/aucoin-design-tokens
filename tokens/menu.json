@@ -1,0 +1,21 @@
+{
+	"menu": {
+		"$type": "dimension",
+		"min-width": {
+			"$value": {
+				"value": 220,
+				"unit": "px"
+			},
+			"$description": "Largeur minimale d'un menu déroulant"
+		},
+		"item": {
+			"radius": {
+				"$value": {
+					"value": 8,
+					"unit": "px"
+				},
+				"$description": "Coins d'une entrée de menu"
+			}
+		}
+	}
+}

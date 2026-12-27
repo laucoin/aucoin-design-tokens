@@ -50,6 +50,15 @@
 				},
 				"$description": "Barre du haut sur PC, bordure comprise"
 			}
+		},
+		"breakpoint": {
+			"wide": {
+				"$value": {
+					"value": 840,
+					"unit": "px"
+				},
+				"$description": "Largeur de fenêtre à partir de laquelle l'app passe en mise en page PC"
+			}
 		}
 	}
 }

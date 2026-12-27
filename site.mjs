@@ -89,6 +89,12 @@ const logo = (file) => {
 	return `<figure><div class="logo ${name}">${svg}</div><figcaption>${name}</figcaption></figure>`;
 };
 
+const link = () =>
+	`<figure><a class="link" href="#">Mes chantiers</a><figcaption>${dimensions(TOKENS.link)}</figcaption></figure>`;
+
+const menu = () =>
+	`<figure><div class="menu"><span>Mon compte</span><span>Se déconnecter</span></div><figcaption>${dimensions(TOKENS.menu)}</figcaption></figure>`;
+
 const sections = {
 	"{{logo}}": readdirSync(LOGO_PATH).map(logo).join(""),
 	"{{characters}}": readdirSync(CHARACTERS_PATH).map(character).join(""),
@@ -110,6 +116,8 @@ const sections = {
 	].join(""),
 	"{{progress}}": leaves(TOKENS.progress, ["progress"]).map(progress).join(""),
 	"{{switch}}": [switchSample("on"), switchSample("off")].join("") + switchSizes(),
+	"{{link}}": link(),
+	"{{menu}}": menu(),
 	"{{layout}}": `<p>${dimensions(TOKENS.layout)}</p>`,
 };
 
