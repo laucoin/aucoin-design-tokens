@@ -14,6 +14,15 @@
 				"unit": "px"
 			},
 			"$description": "Hauteur dessinée d'un lien de fil d'Ariane ou de pied de page sur PC ; la zone touchable reste size.touch.minimum"
+		},
+		"small": {
+			"underline-offset": {
+				"$value": {
+					"value": 2,
+					"unit": "px"
+				},
+				"$description": "Écart entre le texte d'un lien en texte secondaire et son soulignement, celui que le navigateur trace sous un lien de 14 px"
+			}
 		}
 	}
 }

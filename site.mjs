@@ -90,7 +90,7 @@ const logo = (file) => {
 };
 
 const link = () =>
-	`<figure><a class="link" href="#">Mes chantiers</a><figcaption>${dimensions(TOKENS.link)}</figcaption></figure>`;
+	`<figure><a class="link" href="#">Mes chantiers</a> <a class="link link-small" href="#">Confidentialité</a><figcaption>${dimensions(TOKENS.link)}</figcaption></figure>`;
 
 const menu = () =>
 	`<figure><div class="menu"><span>Mon compte</span><span>Se déconnecter</span></div><figcaption>${dimensions(TOKENS.menu)}</figcaption></figure>`;
