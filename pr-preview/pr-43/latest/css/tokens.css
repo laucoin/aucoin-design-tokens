@@ -82,6 +82,9 @@
   --color-disabled-content: #9aa7b4;
   --color-progress-track: #e4e8ec; /** Fond d'une barre de progression */
   --color-scrim: rgba(0, 0, 0, 0.5); /** Voile derrière une feuille ouverte */
+  --color-switch-on: #0f6466; /** Interrupteur activé */
+  --color-switch-off: #7b8794; /** Interrupteur désactivé */
+  --color-switch-thumb: #ffffff; /** Pastille d'un interrupteur */
   --color-accent: #c2255c;
   --color-on-accent: #ffffff;
   --color-feedback-success: #1a7f4b;
@@ -178,6 +181,11 @@
   --space-8: 32px;
   --space-12: 48px;
   --space-screen: 20px; /** Marge latérale d'écran */
+  --switch-track-width: 48px; /** Rail d'un interrupteur */
+  --switch-track-height: 28px; /** Rail d'un interrupteur */
+  --switch-thumb-size: 20px; /** Pastille d'un interrupteur */
+  --switch-thumb-inset: 4px; /** Marge entre la pastille et le bord du rail */
+  --switch-radius: 9999px; /** Rail et pastille d'un interrupteur */
   --text-large-title: 700 34px/1.1 Inter;
   --text-title: 700 30px/1.1 Inter;
   --text-sheet-title: 600 22px/1.1 Inter; /** Titre de feuille */

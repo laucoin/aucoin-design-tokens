@@ -22,6 +22,11 @@
       "track": "#2A3A4A"
     },
     "scrim": "#00000080",
+    "switch": {
+      "on": "#6FC2C0",
+      "off": "#9AA7B4",
+      "thumb": "#0D1620"
+    },
     "accent": "#FF9CC0",
     "on-accent": "#0D1620",
     "feedback": {

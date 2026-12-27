@@ -15,6 +15,9 @@
   --color-disabled-content: #4a5866;
   --color-progress-track: #2a3a4a; /** Fond d'une barre de progression */
   --color-scrim: rgba(0, 0, 0, 0.5); /** Voile derrière une feuille ouverte */
+  --color-switch-on: #6fc2c0; /** Interrupteur activé */
+  --color-switch-off: #9aa7b4; /** Interrupteur désactivé */
+  --color-switch-thumb: #0d1620; /** Pastille d'un interrupteur */
   --color-accent: #ff9cc0;
   --color-on-accent: #0d1620;
   --color-feedback-success: #6fcf97;
