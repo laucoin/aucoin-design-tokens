@@ -1,3 +1,9 @@
+## [2.1.0](https://github.com/laucoin/aucoin-design-tokens/compare/2.0.0...2.1.0) (2026-12-27)
+
+### Features
+
+* **#42:** ajoute à la charte les valeurs des maquettes qui lui manquent ([#43](https://github.com/laucoin/aucoin-design-tokens/issues/43)) ([c97353b](https://github.com/laucoin/aucoin-design-tokens/commit/c97353b018d9237fe83259ea2d874db11985393a)), closes [#42](https://github.com/laucoin/aucoin-design-tokens/issues/42), references [#42](https://github.com/laucoin/aucoin-design-tokens/issues/42)
+
 ## [2.0.0](https://github.com/laucoin/aucoin-design-tokens/compare/1.4.0...2.0.0) (2026-12-26)
 
 ### ⚠ BREAKING CHANGES
