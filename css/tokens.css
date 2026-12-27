@@ -149,6 +149,7 @@
   --layout-breakpoint-wide: 840px; /** Largeur de fenêtre à partir de laquelle l'app passe en mise en page PC */
   --link-underline-offset: 4px; /** Écart entre le texte d'un lien et son soulignement */
   --link-min-height: 24px; /** Hauteur dessinée d'un lien de fil d'Ariane ou de pied de page sur PC ; la zone touchable reste size.touch.minimum */
+  --link-small-underline-offset: 2px; /** Écart entre le texte d'un lien en texte secondaire et son soulignement, celui que le navigateur trace sous un lien de 14 px */
   --menu-min-width: 220px; /** Largeur minimale d'un menu déroulant */
   --menu-item-radius: 8px; /** Coins d'une entrée de menu */
   --motion-duration-quick: 0.3s; /** Survol, focus, petits changements d'état */

@@ -117,6 +117,7 @@ class DesignTokens {
     static const layoutDialogWidth = 520.0; /** Fenêtre de dialogue sur PC */
     static const layoutTopBarMinHeight = 65.0; /** Barre du haut sur PC, bordure comprise */
     static const linkMinHeight = 24.0; /** Hauteur dessinée d'un lien de fil d'Ariane ou de pied de page sur PC ; la zone touchable reste size.touch.minimum */
+    static const linkSmallUnderlineOffset = 2.0; /** Écart entre le texte d'un lien en texte secondaire et son soulignement, celui que le navigateur trace sous un lien de 14 px */
     static const linkUnderlineOffset = 4.0; /** Écart entre le texte d'un lien et son soulignement */
     static const menuItemRadius = 8.0; /** Coins d'une entrée de menu */
     static const menuMinWidth = 220.0; /** Largeur minimale d'un menu déroulant */
