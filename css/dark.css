@@ -59,7 +59,8 @@
   --color-character-accent: #c2255c; /** Ailes, joues, étincelles des personnages, point du logo ; identique en clair et en sombre */
   --color-character-steam: #7b8794; /** Vapeur de Némésis */
   --focus-ring-color: #ff9cc0;
-  --shadow-small: 0px 1px 3px rgba(0, 0, 0, 0.4); /** Menus, cartes levées */
+  --shadow-small: 0px 1px 3px rgba(0, 0, 0, 0.4); /** Cartes levées */
   --shadow-medium: 0px 6px 18px rgba(0, 0, 0, 0.5); /** Barre flottante */
   --shadow-large: 0px 12px 32px rgba(0, 0, 0, 0.6); /** Dialogues */
+  --shadow-menu: 0px 8px 24px rgba(0, 0, 0, 0.5); /** Menu déroulant ; hors échelle, fixé par les maquettes */
 }

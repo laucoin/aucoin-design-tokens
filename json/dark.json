@@ -132,6 +132,21 @@
         "value": 32,
         "unit": "px"
       }
+    },
+    "menu": {
+      "color": "#00000080",
+      "offsetX": {
+        "value": 0,
+        "unit": "px"
+      },
+      "offsetY": {
+        "value": 8,
+        "unit": "px"
+      },
+      "blur": {
+        "value": 24,
+        "unit": "px"
+      }
     }
   }
 }

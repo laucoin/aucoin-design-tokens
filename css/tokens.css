@@ -146,6 +146,11 @@
   --layout-column-gap: 40px; /** Écart entre deux colonnes sur PC */
   --layout-dialog-width: 520px; /** Fenêtre de dialogue sur PC */
   --layout-top-bar-min-height: 65px; /** Barre du haut sur PC, bordure comprise */
+  --layout-breakpoint-wide: 840px; /** Largeur de fenêtre à partir de laquelle l'app passe en mise en page PC */
+  --link-underline-offset: 4px; /** Écart entre le texte d'un lien et son soulignement */
+  --link-min-height: 24px; /** Hauteur dessinée d'un lien de fil d'Ariane ou de pied de page sur PC ; la zone touchable reste size.touch.minimum */
+  --menu-min-width: 220px; /** Largeur minimale d'un menu déroulant */
+  --menu-item-radius: 8px; /** Coins d'une entrée de menu */
   --motion-duration-quick: 0.3s; /** Survol, focus, petits changements d'état */
   --motion-duration-moderate: 0.45s; /** Déplacement, apparition d'un élément */
   --motion-duration-slow: 0.6s; /** Grandes surfaces, feuilles, transitions d'écran */
@@ -171,10 +176,12 @@
   --size-checkbox: 24px; /** Case à cocher */
   --size-radio: 20px; /** Bouton radio */
   --size-avatar-small: 28px; /** Avatar dans une liste dense */
-  --size-avatar-default: 36px; /** Avatar d'un membre ou d'un intervenant */
+  --size-avatar-default: 36px; /** Avatar d'un membre dans une liste */
+  --size-avatar-medium: 40px; /** Avatar de la barre du haut sur PC, d'un artisan dans une liste, pile de membres */
   --size-avatar-large: 56px; /** Avatar de la fiche d'un compte */
   --size-step-mark: 24px; /** Pastille d'une étape */
   --size-list-row-minimum: 56px; /** Hauteur minimale d'une ligne de liste */
+  --size-logo: 32px; /** Logo de la barre du haut et du pied de page sur PC */
   --space-1: 4px;
   --space-2: 8px;
   --space-3: 12px;
@@ -213,7 +220,8 @@
   --font-size-xx-large: 34px;
   --font-line-height-tight: 1.1;
   --font-line-height-normal: 1.5;
-  --shadow-small: 0px 1px 3px rgba(20, 32, 43, 0.12); /** Menus, cartes levées */
+  --shadow-small: 0px 1px 3px rgba(20, 32, 43, 0.12); /** Cartes levées */
   --shadow-medium: 0px 6px 18px rgba(20, 32, 43, 0.18); /** Barre flottante */
   --shadow-large: 0px 12px 32px rgba(20, 32, 43, 0.24); /** Dialogues */
+  --shadow-menu: 0px 8px 24px rgba(20, 32, 43, 0.18); /** Menu déroulant ; hors échelle, fixé par les maquettes */
 }
