@@ -35,6 +35,8 @@ const PAIRS = [
 	["role-blue-on-surface", "role-blue-surface", TEXT],
 	["role-indigo-on-surface", "role-indigo-surface", TEXT],
 	["role-terracotta-on-surface", "role-terracotta-surface", TEXT],
+	["border-interactive", "background-default", UI_PART],
+	["border-interactive", "background-panel", UI_PART],
 	["border-step", "background-default", UI_PART],
 	["border-step", "background-panel", UI_PART],
 	["feedback-success-border", "background-default", UI_PART],

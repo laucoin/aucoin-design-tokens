@@ -10,6 +10,7 @@
     },
     "border": {
       "default": "#2A3A4A",
+      "interactive": "#5C6B79",
       "step": "#9AA7B4",
       "separator": "#2A3A4A"
     },
@@ -129,6 +130,21 @@
       },
       "blur": {
         "value": 32,
+        "unit": "px"
+      }
+    },
+    "menu": {
+      "color": "#00000080",
+      "offsetX": {
+        "value": 0,
+        "unit": "px"
+      },
+      "offsetY": {
+        "value": 8,
+        "unit": "px"
+      },
+      "blur": {
+        "value": 24,
         "unit": "px"
       }
     }

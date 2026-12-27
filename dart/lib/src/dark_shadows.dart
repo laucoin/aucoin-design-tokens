@@ -16,5 +16,6 @@ class DarkShadows {
 
     static const shadowLarge = BoxShadow(color: Color(0x99000000), offset: Offset(0, 12), blurRadius: 32); /** Dialogues */
     static const shadowMedium = BoxShadow(color: Color(0x80000000), offset: Offset(0, 6), blurRadius: 18); /** Barre flottante */
-    static const shadowSmall = BoxShadow(color: Color(0x66000000), offset: Offset(0, 1), blurRadius: 3); /** Menus, cartes levées */
+    static const shadowMenu = BoxShadow(color: Color(0x80000000), offset: Offset(0, 8), blurRadius: 24); /** Menu déroulant ; hors échelle, fixé par les maquettes */
+    static const shadowSmall = BoxShadow(color: Color(0x66000000), offset: Offset(0, 1), blurRadius: 3); /** Cartes levées */
 }

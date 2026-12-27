@@ -21,6 +21,10 @@
 			"default": {
 				"$value": "{color.slate.800}"
 			},
+			"interactive": {
+				"$value": "{color.slate.650}",
+				"$description": "Bordure d'une carte cliquable"
+			},
 			"step": {
 				"$value": "{color.slate.500}"
 			},
