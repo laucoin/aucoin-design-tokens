@@ -1,3 +1,9 @@
+## [2.1.1](https://github.com/laucoin/aucoin-design-tokens/compare/2.1.0...2.1.1) (2026-12-27)
+
+### Bug Fixes
+
+* **#44:** les couleurs d'interrupteur pointent sur des primitives ([#45](https://github.com/laucoin/aucoin-design-tokens/issues/45)) ([1451bc6](https://github.com/laucoin/aucoin-design-tokens/commit/1451bc6bffa20ae7bade2e40bbb80f1b5241e8ef)), closes [#44](https://github.com/laucoin/aucoin-design-tokens/issues/44), references [#44](https://github.com/laucoin/aucoin-design-tokens/issues/44) [#43](https://github.com/laucoin/aucoin-design-tokens/issues/43)
+
 ## [2.1.0](https://github.com/laucoin/aucoin-design-tokens/compare/2.0.0...2.1.0) (2026-12-27)
 
 ### Features
