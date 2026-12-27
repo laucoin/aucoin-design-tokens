@@ -129,6 +129,30 @@
 				background: var(--color-background-default);
 				border-radius: var(--radius-medium);
 			}
+			.link {
+				display: inline-flex;
+				align-items: center;
+				min-height: var(--link-min-height);
+				color: var(--color-text-primary);
+				text-underline-offset: var(--link-underline-offset);
+			}
+			.menu {
+				display: inline-block;
+				min-width: var(--menu-min-width);
+				padding: var(--space-2);
+				background: var(--color-background-default);
+				border: var(--border-width-default) solid var(--color-border-default);
+				border-radius: var(--radius-medium);
+				box-shadow: var(--shadow-menu);
+			}
+			.menu span {
+				display: flex;
+				align-items: center;
+				min-height: var(--size-touch-minimum);
+				padding: var(--space-2) var(--space-3);
+				box-sizing: border-box;
+				border-radius: var(--menu-item-radius);
+			}
 			.character {
 				max-width: calc(var(--space-12) * 5);
 			}
@@ -195,13 +219,13 @@
 		<h2>Anneau de focus</h2>
 		<div class="grid"><figure><span class="focus-ring">Bouton au focus</span><figcaption>width 3 · offset 2</figcaption></figure></div>
 		<h2>Ombres</h2>
-		<div class="grid"><figure><div class="lifted" style="box-shadow:var(--shadow-small)"></div><figcaption>small</figcaption></figure><figure><div class="lifted" style="box-shadow:var(--shadow-medium)"></div><figcaption>medium</figcaption></figure><figure><div class="lifted" style="box-shadow:var(--shadow-large)"></div><figcaption>large</figcaption></figure></div>
+		<div class="grid"><figure><div class="lifted" style="box-shadow:var(--shadow-small)"></div><figcaption>small</figcaption></figure><figure><div class="lifted" style="box-shadow:var(--shadow-medium)"></div><figcaption>medium</figcaption></figure><figure><div class="lifted" style="box-shadow:var(--shadow-large)"></div><figcaption>large</figcaption></figure><figure><div class="lifted" style="box-shadow:var(--shadow-menu)"></div><figcaption>menu</figcaption></figure></div>
 		<h2>Espacements</h2>
 		<div class="grid"><figure><div class="bar" style="width:var(--space-1)"></div><figcaption>1 · 4</figcaption></figure><figure><div class="bar" style="width:var(--space-2)"></div><figcaption>2 · 8</figcaption></figure><figure><div class="bar" style="width:var(--space-3)"></div><figcaption>3 · 12</figcaption></figure><figure><div class="bar" style="width:var(--space-4)"></div><figcaption>4 · 16</figcaption></figure><figure><div class="bar" style="width:var(--space-5)"></div><figcaption>5 · 20</figcaption></figure><figure><div class="bar" style="width:var(--space-6)"></div><figcaption>6 · 24</figcaption></figure><figure><div class="bar" style="width:var(--space-8)"></div><figcaption>8 · 32</figcaption></figure><figure><div class="bar" style="width:var(--space-12)"></div><figcaption>12 · 48</figcaption></figure><figure><div class="bar" style="width:var(--space-screen)"></div><figcaption>screen · 20</figcaption></figure></div>
 		<h2>Arrondis</h2>
 		<div class="grid"><figure><div class="corner" style="border-radius:var(--radius-checkbox)"></div><figcaption>checkbox · 6</figcaption></figure><figure><div class="corner" style="border-radius:var(--radius-thumbnail)"></div><figcaption>thumbnail · 8</figcaption></figure><figure><div class="corner" style="border-radius:var(--radius-small)"></div><figcaption>small · 10</figcaption></figure><figure><div class="corner" style="border-radius:var(--radius-medium)"></div><figcaption>medium · 12</figcaption></figure><figure><div class="corner" style="border-radius:var(--radius-large)"></div><figcaption>large · 16</figcaption></figure><figure><div class="corner" style="border-radius:var(--radius-full)"></div><figcaption>full · 9999</figcaption></figure></div>
 		<h2>Tailles</h2>
-		<div class="grid"><figure><div class="bar" style="height:var(--size-touch-minimum)"></div><figcaption>touch.minimum · 48</figcaption></figure><figure><div class="bar" style="height:var(--size-touch-primary)"></div><figcaption>touch.primary · 48</figcaption></figure><figure><div class="bar" style="height:var(--size-checkbox)"></div><figcaption>checkbox · 24</figcaption></figure><figure><div class="bar" style="height:var(--size-radio)"></div><figcaption>radio · 20</figcaption></figure><figure><div class="bar" style="height:var(--size-avatar-small)"></div><figcaption>avatar.small · 28</figcaption></figure><figure><div class="bar" style="height:var(--size-avatar-default)"></div><figcaption>avatar.default · 36</figcaption></figure><figure><div class="bar" style="height:var(--size-avatar-large)"></div><figcaption>avatar.large · 56</figcaption></figure><figure><div class="bar" style="height:var(--size-step-mark)"></div><figcaption>step-mark · 24</figcaption></figure><figure><div class="bar" style="height:var(--size-list-row-minimum)"></div><figcaption>list-row.minimum · 56</figcaption></figure></div>
+		<div class="grid"><figure><div class="bar" style="height:var(--size-touch-minimum)"></div><figcaption>touch.minimum · 48</figcaption></figure><figure><div class="bar" style="height:var(--size-touch-primary)"></div><figcaption>touch.primary · 48</figcaption></figure><figure><div class="bar" style="height:var(--size-checkbox)"></div><figcaption>checkbox · 24</figcaption></figure><figure><div class="bar" style="height:var(--size-radio)"></div><figcaption>radio · 20</figcaption></figure><figure><div class="bar" style="height:var(--size-avatar-small)"></div><figcaption>avatar.small · 28</figcaption></figure><figure><div class="bar" style="height:var(--size-avatar-default)"></div><figcaption>avatar.default · 36</figcaption></figure><figure><div class="bar" style="height:var(--size-avatar-medium)"></div><figcaption>avatar.medium · 40</figcaption></figure><figure><div class="bar" style="height:var(--size-avatar-large)"></div><figcaption>avatar.large · 56</figcaption></figure><figure><div class="bar" style="height:var(--size-step-mark)"></div><figcaption>step-mark · 24</figcaption></figure><figure><div class="bar" style="height:var(--size-list-row-minimum)"></div><figcaption>list-row.minimum · 56</figcaption></figure><figure><div class="bar" style="height:var(--size-logo)"></div><figcaption>logo · 32</figcaption></figure></div>
 		<h2>Poignée de feuille</h2>
 		<div class="grid"><figure><div class="sheet-handle"></div><figcaption>handle.width 40 · handle.height 5 · handle.radius 9999</figcaption></figure></div>
 		<h2>Icônes</h2>
@@ -210,8 +234,12 @@
 		<div class="grid"><figure><div class="progress" style="height:var(--progress-height-card)"><div></div></div><figcaption>height.card · 6</figcaption></figure><figure><div class="progress" style="height:var(--progress-height-summary)"><div></div></div><figcaption>height.summary · 8</figcaption></figure></div>
 		<h2>Interrupteur</h2>
 		<div class="grid"><figure><span class="switch" style="background:var(--color-switch-on)" data-state="on"><span></span></span><figcaption>on</figcaption></figure><figure><span class="switch" style="background:var(--color-switch-off)" data-state="off"><span></span></span><figcaption>off</figcaption></figure><p>track.width 48 · track.height 28 · thumb.size 20 · thumb.inset 4 · radius 9999</p></div>
+		<h2>Liens</h2>
+		<div class="grid"><figure><a class="link" href="#">Mes chantiers</a><figcaption>underline-offset 4 · min-height 24</figcaption></figure></div>
+		<h2>Menu</h2>
+		<div class="grid"><figure><div class="menu"><span>Mon compte</span><span>Se déconnecter</span></div><figcaption>min-width 220 · item.radius 8</figcaption></figure></div>
 		<h2>Mise en page sur PC</h2>
-		<div><p>content.width 1040 · column.narrow 480 · column.side 380 · column.gap 40 · dialog.width 520 · top-bar.min-height 65</p></div>
+		<div><p>content.width 1040 · column.narrow 480 · column.side 380 · column.gap 40 · dialog.width 520 · top-bar.min-height 65 · breakpoint.wide 840</p></div>
 		<h2>Mouvement</h2>
 		<div class="grid"><figure><div class="track"><div class="dot" style="animation-duration:var(--motion-duration-quick)"></div></div><figcaption>duration.quick · 300 ms</figcaption></figure><figure><div class="track"><div class="dot" style="animation-duration:var(--motion-duration-moderate)"></div></div><figcaption>duration.moderate · 450 ms</figcaption></figure><figure><div class="track"><div class="dot" style="animation-duration:var(--motion-duration-slow)"></div></div><figcaption>duration.slow · 600 ms</figcaption></figure><figure><div class="track"><div class="dot" style="animation-duration:var(--motion-duration-character-hermes)"></div></div><figcaption>duration.character.hermes · 3200 ms</figcaption></figure><figure><div class="track"><div class="dot" style="animation-duration:var(--motion-duration-character-athena)"></div></div><figcaption>duration.character.athena · 1400 ms</figcaption></figure><figure><div class="track"><div class="dot" style="animation-duration:var(--motion-duration-character-nemesis)"></div></div><figcaption>duration.character.nemesis · 3000 ms</figcaption></figure><figure><div class="track"><div class="dot" style="animation-duration:var(--motion-duration-character-hephaestus)"></div></div><figcaption>duration.character.hephaestus · 2600 ms</figcaption></figure><figure><div class="track"><div class="dot" style="animation-timing-function:var(--motion-easing-standard)"></div></div><figcaption>easing.standard · cubic-bezier(0.4, 0, 0.2, 1)</figcaption></figure><figure><div class="track"><div class="dot" style="animation-timing-function:var(--motion-easing-gesture)"></div></div><figcaption>easing.gesture · cubic-bezier(0.42, 0, 0.58, 1)</figcaption></figure></div>
 		<h2>Logo</h2>
