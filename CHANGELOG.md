@@ -1,3 +1,9 @@
+## [2.2.0](https://github.com/laucoin/aucoin-design-tokens/compare/2.1.1...2.2.0) (2026-12-27)
+
+### Features
+
+* **#46:** ajoute à la charte les valeurs des maquettes que l'app garde hors d'elle ([#47](https://github.com/laucoin/aucoin-design-tokens/issues/47)) ([df7d83b](https://github.com/laucoin/aucoin-design-tokens/commit/df7d83b3659c71d5bede38713ca5194e71eaf703)), closes [#46](https://github.com/laucoin/aucoin-design-tokens/issues/46), references [#46](https://github.com/laucoin/aucoin-design-tokens/issues/46)
+
 ## [2.1.1](https://github.com/laucoin/aucoin-design-tokens/compare/2.1.0...2.1.1) (2026-12-27)
 
 ### Bug Fixes
