@@ -1,0 +1,55 @@
+{
+	"layout": {
+		"$type": "dimension",
+		"content": {
+			"width": {
+				"$value": {
+					"value": 1040,
+					"unit": "px"
+				},
+				"$description": "Largeur du contenu sur PC"
+			}
+		},
+		"column": {
+			"narrow": {
+				"$value": {
+					"value": 480,
+					"unit": "px"
+				},
+				"$description": "Colonne étroite sur PC : formulaires, listes"
+			},
+			"side": {
+				"$value": {
+					"value": 380,
+					"unit": "px"
+				},
+				"$description": "Colonne latérale sur PC"
+			},
+			"gap": {
+				"$value": {
+					"value": 40,
+					"unit": "px"
+				},
+				"$description": "Écart entre deux colonnes sur PC"
+			}
+		},
+		"dialog": {
+			"width": {
+				"$value": {
+					"value": 520,
+					"unit": "px"
+				},
+				"$description": "Fenêtre de dialogue sur PC"
+			}
+		},
+		"top-bar": {
+			"min-height": {
+				"$value": {
+					"value": 65,
+					"unit": "px"
+				},
+				"$description": "Barre du haut sur PC, bordure comprise"
+			}
+		}
+	}
+}

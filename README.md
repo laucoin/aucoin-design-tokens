@@ -41,6 +41,9 @@ Les couleurs existent en deux classes, `LightColors` et `DarkColors`, les ombres
 `DarkCharacters`, à afficher avec `flutter_svg` :
 `SvgPicture.string(LightCharacters.athena, semanticsLabel: 'Athéna')`.
 
+Le paquet déclare la police Inter en `ttf`, graisses 400, 500, 600 et 700 : l'app ne copie aucun fichier et la nomme
+avec son paquet : `TextStyle(fontFamily: DesignTokens.textBodyFontFamily, package: 'aucoin_design_tokens')`.
+
 ### Depuis une page web
 
 La [page de documentation](https://laucoin.github.io/aucoin-design-tokens/) montre chaque jeton et n'utilise que les
@@ -96,7 +99,8 @@ Chaque fichier s'importe par son chemin : `@laucoin/aucoin-design-tokens/css/tok
 `@laucoin/aucoin-design-tokens/svg/light/athena.svg` et, pour un email seulement,
 `@laucoin/aucoin-design-tokens/png/light/aucoin.png`.
 
-La police Inter est livrée en `woff2`, sans CDN, avec sa licence SIL Open Font License :
+La police Inter est livrée en `woff2` pour le web, sans CDN, avec sa licence SIL Open Font License (les mêmes glyphes
+en `ttf` sont dans le paquet Dart) :
 `@laucoin/aucoin-design-tokens/fonts/fonts.css` déclare les `@font-face` en chemins relatifs.
 
 ### Logo

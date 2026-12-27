@@ -1,0 +1,25 @@
+{
+	"sheet": {
+		"$type": "dimension",
+		"handle": {
+			"width": {
+				"$value": {
+					"value": 40,
+					"unit": "px"
+				},
+				"$description": "Poignée d'une feuille"
+			},
+			"height": {
+				"$value": {
+					"value": 5,
+					"unit": "px"
+				},
+				"$description": "Poignée d'une feuille"
+			},
+			"radius": {
+				"$value": "{radius.full}",
+				"$description": "Poignée d'une feuille"
+			}
+		}
+	}
+}

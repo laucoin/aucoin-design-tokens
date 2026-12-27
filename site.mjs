@@ -38,11 +38,34 @@ const motion = ([path, value]) => {
 const borderWidth = ([path, value]) =>
 	`<figure><div class="line" style="border-top-width:${variable(path)}"></div><figcaption>${path.slice(1).join(".")} · ${value.value}</figcaption></figure>`;
 
-const focusRing = () =>
-	`<figure><span class="focus-ring">Bouton au focus</span><figcaption>${leaves(TOKENS["focus-ring"])
+const dimensions = (node, path) =>
+	leaves(node, path)
 		.filter(([, value]) => value.value)
-		.map(([path, value]) => `${path.join(".")} ${value.value}`)
-		.join(" · ")}</figcaption></figure>`;
+		.map(([key, value]) => `${key.join(".")} ${value.value}`)
+		.join(" · ");
+
+const focusRing = () =>
+	`<figure><span class="focus-ring">Bouton au focus</span><figcaption>${dimensions(TOKENS["focus-ring"])}</figcaption></figure>`;
+
+const sheetHandle = () =>
+	`<figure><div class="sheet-handle"></div><figcaption>${dimensions(TOKENS.sheet.handle, ["handle"])}</figcaption></figure>`;
+
+const iconSize = ([path, value]) =>
+	`<figure><div class="icon-size" style="width:${variable(path)};height:${variable(path)}"></div><figcaption>${path.slice(2).join(".")} · ${value.value}</figcaption></figure>`;
+
+const iconStroke = ([path, value]) =>
+	`<figure><svg class="icon-stroke" viewBox="0 0 24 24" aria-hidden="true" style="stroke-width:${variable(path)}"><path d="M15 6l-6 6 6 6" /></svg><figcaption>${path.slice(2).join(".")} · ${value.value}</figcaption></figure>`;
+
+const iconTile = () =>
+	`<figure><div class="icon-tile"></div><figcaption>${dimensions(TOKENS.icon.tile, ["tile"])}</figcaption></figure>`;
+
+const switchSample = (state) =>
+	`<figure><span class="switch" style="background:${variable(["color", "switch", state])}" data-state="${state}"><span></span></span><figcaption>${state}</figcaption></figure>`;
+
+const switchSizes = () => `<p>${dimensions(TOKENS.switch)}</p>`;
+
+const progress = ([path, value]) =>
+	`<figure><div class="progress" style="height:${variable(path)}"><div></div></div><figcaption>${path.slice(1).join(".")} · ${value.value}</figcaption></figure>`;
 
 const shadow = (name) =>
 	`<figure><div class="lifted" style="box-shadow:${variable(["shadow", name])}"></div><figcaption>${name}</figcaption></figure>`;
@@ -78,7 +101,16 @@ const sections = {
 	"{{space}}": leaves(TOKENS.space, ["space"]).map(bar("width")).join(""),
 	"{{radius}}": leaves(TOKENS.radius, ["radius"]).map(radius).join(""),
 	"{{motion}}": leaves(TOKENS.motion, ["motion"]).map(motion).join(""),
-	"{{touch}}": leaves(TOKENS.size, ["size"]).map(bar("height")).join(""),
+	"{{size}}": leaves(TOKENS.size, ["size"]).map(bar("height")).join(""),
+	"{{sheet}}": sheetHandle(),
+	"{{icon}}": [
+		...leaves(TOKENS.icon.size, ["icon", "size"]).map(iconSize),
+		...leaves(TOKENS.icon.stroke, ["icon", "stroke"]).map(iconStroke),
+		iconTile(),
+	].join(""),
+	"{{progress}}": leaves(TOKENS.progress, ["progress"]).map(progress).join(""),
+	"{{switch}}": [switchSample("on"), switchSample("off")].join("") + switchSizes(),
+	"{{layout}}": `<p>${dimensions(TOKENS.layout)}</p>`,
 };
 
 mkdirSync(SITE_PATH, { recursive: true });

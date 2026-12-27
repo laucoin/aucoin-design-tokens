@@ -12,6 +12,59 @@
 				"$value": "{size.touch.minimum}",
 				"$description": "Bouton principal"
 			}
+		},
+		"checkbox": {
+			"$value": {
+				"value": 24,
+				"unit": "px"
+			},
+			"$description": "Case à cocher"
+		},
+		"radio": {
+			"$value": {
+				"value": 20,
+				"unit": "px"
+			},
+			"$description": "Bouton radio"
+		},
+		"avatar": {
+			"small": {
+				"$value": {
+					"value": 28,
+					"unit": "px"
+				},
+				"$description": "Avatar dans une liste dense"
+			},
+			"default": {
+				"$value": {
+					"value": 36,
+					"unit": "px"
+				},
+				"$description": "Avatar d'un membre ou d'un intervenant"
+			},
+			"large": {
+				"$value": {
+					"value": 56,
+					"unit": "px"
+				},
+				"$description": "Avatar de la fiche d'un compte"
+			}
+		},
+		"step-mark": {
+			"$value": {
+				"value": 24,
+				"unit": "px"
+			},
+			"$description": "Pastille d'une étape"
+		},
+		"list-row": {
+			"minimum": {
+				"$value": {
+					"value": 56,
+					"unit": "px"
+				},
+				"$description": "Hauteur minimale d'une ligne de liste"
+			}
 		}
 	}
 }

@@ -1,0 +1,21 @@
+{
+	"progress": {
+		"$type": "dimension",
+		"height": {
+			"card": {
+				"$value": {
+					"value": 6,
+					"unit": "px"
+				},
+				"$description": "Barre de progression dans une carte"
+			},
+			"summary": {
+				"$value": {
+					"value": 8,
+					"unit": "px"
+				},
+				"$description": "Barre de progression d'un résumé, accueil"
+			}
+		}
+	}
+}

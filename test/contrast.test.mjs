@@ -46,6 +46,14 @@ const PAIRS = [
 	["role-terracotta-border", "background-default", UI_PART],
 	["character-accent", "background-default", UI_PART],
 	["character-steam", "background-default", UI_PART],
+	["role-teal-fill", "progress-track", UI_PART],
+	["feedback-success", "progress-track", UI_PART],
+	["switch-on", "background-default", UI_PART],
+	["switch-on", "background-panel", UI_PART],
+	["switch-off", "background-default", UI_PART],
+	["switch-off", "background-panel", UI_PART],
+	["switch-thumb", "switch-on", UI_PART],
+	["switch-thumb", "switch-off", UI_PART],
 ];
 
 const readColors = (path) =>

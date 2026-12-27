@@ -65,6 +65,24 @@
 				"fontSize": "{font.size.x-small}",
 				"lineHeight": "{font.line-height.normal}"
 			}
+		},
+		"label": {
+			"$value": {
+				"fontFamily": "{font.family.text}",
+				"fontWeight": "{font.weight.medium}",
+				"fontSize": "{font.size.x-small}",
+				"lineHeight": "{font.line-height.normal}"
+			},
+			"$description": "Libellé d'un champ, puces"
+		},
+		"mark": {
+			"$value": {
+				"fontFamily": "{font.family.text}",
+				"fontWeight": "{font.weight.semibold}",
+				"fontSize": "{font.size.x-small}",
+				"lineHeight": "{font.line-height.normal}"
+			},
+			"$description": "Initiales d'un avatar, index de lettres"
 		}
 	}
 }

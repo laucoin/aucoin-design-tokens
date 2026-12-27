@@ -9,9 +9,15 @@
   --color-text-secondary: #a9b6c3;
   --color-border-default: #2a3a4a;
   --color-border-step: #9aa7b4;
+  --color-border-separator: #2a3a4a; /** Séparateur entre les lignes d'une liste */
   --color-disabled-fill: #2a3a4a;
   --color-disabled-border: #2a3a4a;
   --color-disabled-content: #4a5866;
+  --color-progress-track: #2a3a4a; /** Fond d'une barre de progression */
+  --color-scrim: rgba(0, 0, 0, 0.5); /** Voile derrière une feuille ouverte */
+  --color-switch-on: #6fc2c0; /** Interrupteur activé */
+  --color-switch-off: #9aa7b4; /** Interrupteur désactivé */
+  --color-switch-thumb: #0d1620; /** Pastille d'un interrupteur */
   --color-accent: #ff9cc0;
   --color-on-accent: #0d1620;
   --color-feedback-success: #6fcf97;
