@@ -23,6 +23,10 @@
 			},
 			"step": {
 				"$value": "{color.slate.500}"
+			},
+			"separator": {
+				"$value": "{color.slate.800}",
+				"$description": "Séparateur entre les lignes d'une liste"
 			}
 		},
 		"disabled": {
@@ -34,6 +38,30 @@
 			},
 			"content": {
 				"$value": "{color.slate.700}"
+			}
+		},
+		"progress": {
+			"track": {
+				"$value": "{color.slate.800}",
+				"$description": "Fond d'une barre de progression"
+			}
+		},
+		"scrim": {
+			"$value": "{color.translucent.black.50}",
+			"$description": "Voile derrière une feuille ouverte"
+		},
+		"switch": {
+			"on": {
+				"$value": "{color.role.teal.fill}",
+				"$description": "Interrupteur activé"
+			},
+			"off": {
+				"$value": "{color.border.step}",
+				"$description": "Interrupteur désactivé"
+			},
+			"thumb": {
+				"$value": "{color.background.default}",
+				"$description": "Pastille d'un interrupteur"
 			}
 		},
 		"accent": {

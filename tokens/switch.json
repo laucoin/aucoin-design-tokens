@@ -1,0 +1,41 @@
+{
+	"switch": {
+		"$type": "dimension",
+		"track": {
+			"width": {
+				"$value": {
+					"value": 48,
+					"unit": "px"
+				},
+				"$description": "Rail d'un interrupteur"
+			},
+			"height": {
+				"$value": {
+					"value": 28,
+					"unit": "px"
+				},
+				"$description": "Rail d'un interrupteur"
+			}
+		},
+		"thumb": {
+			"size": {
+				"$value": {
+					"value": 20,
+					"unit": "px"
+				},
+				"$description": "Pastille d'un interrupteur"
+			},
+			"inset": {
+				"$value": {
+					"value": 4,
+					"unit": "px"
+				},
+				"$description": "Marge entre la pastille et le bord du rail"
+			}
+		},
+		"radius": {
+			"$value": "{radius.full}",
+			"$description": "Rail et pastille d'un interrupteur"
+		}
+	}
+}
