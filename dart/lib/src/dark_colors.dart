@@ -16,6 +16,7 @@ class DarkColors {
     static const colorBackgroundDefault = Color(0xFF0D1620);
     static const colorBackgroundPanel = Color(0xFF14202B);
     static const colorBorderDefault = Color(0xFF2A3A4A);
+    static const colorBorderSeparator = Color(0xFF2A3A4A); /** Séparateur entre les lignes d'une liste */
     static const colorBorderStep = Color(0xFF9AA7B4);
     static const colorCharacterAccent = Color(0xFFC2255C); /** Ailes, joues, étincelles des personnages, point du logo ; identique en clair et en sombre */
     static const colorCharacterSteam = Color(0xFF7B8794); /** Vapeur de Némésis */
@@ -41,6 +42,7 @@ class DarkColors {
     static const colorInverseSurface = Color(0xFFE8EEF4);
     static const colorInverseText = Color(0xFF14202B);
     static const colorOnAccent = Color(0xFF0D1620);
+    static const colorProgressTrack = Color(0xFF2A3A4A); /** Fond d'une barre de progression */
     static const colorRoleBlueBorder = Color(0xFF536F90);
     static const colorRoleBlueFill = Color(0xFF8DB8EC);
     static const colorRoleBlueOnSurface = Color(0xFF8DB8EC);
@@ -58,6 +60,10 @@ class DarkColors {
     static const colorRoleTerracottaFill = Color(0xFFE0A27E);
     static const colorRoleTerracottaOnSurface = Color(0xFFE0A27E);
     static const colorRoleTerracottaSurface = Color(0xFF332F31);
+    static const colorScrim = Color(0x80000000); /** Voile derrière une feuille ouverte */
+    static const colorSwitchOff = Color(0xFF9AA7B4); /** Interrupteur désactivé */
+    static const colorSwitchOn = Color(0xFF6FC2C0); /** Interrupteur activé */
+    static const colorSwitchThumb = Color(0xFF0D1620); /** Pastille d'un interrupteur */
     static const colorTextPrimary = Color(0xFFE8EEF4);
     static const colorTextSecondary = Color(0xFFA9B6C3);
     static const focusRingColor = Color(0xFFFF9CC0);
