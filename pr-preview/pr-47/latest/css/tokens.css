@@ -1,0 +1,219 @@
+/**
+ * Do not edit directly, this file was auto-generated.
+ */
+
+:root {
+  --border-width-default: 1px; /** Cartes, champs, boutons */
+  --border-width-strong: 2px; /** Contour accentué */
+  --color-white: #ffffff;
+  --color-slate-50: #f2f5f8;
+  --color-slate-100: #e8eef4;
+  --color-slate-200: #e4e8ec;
+  --color-slate-300: #d5dde5;
+  --color-slate-400: #a9b6c3;
+  --color-slate-500: #9aa7b4;
+  --color-slate-550: #848f9c;
+  --color-slate-600: #7b8794;
+  --color-slate-650: #5c6b79;
+  --color-slate-700: #4a5866;
+  --color-slate-800: #2a3a4a;
+  --color-slate-900: #14202b;
+  --color-slate-950: #0d1620;
+  --color-raspberry-200: #ff9cc0;
+  --color-raspberry-600: #c2255c;
+  --color-green-50: #e6f2eb;
+  --color-green-300: #6fcf97;
+  --color-green-500: #3a9563;
+  --color-green-600: #3f9465;
+  --color-green-700: #1a7f4b;
+  --color-green-900: #14532d;
+  --color-green-950: #10291b;
+  --color-amber-50: #fdf3dc;
+  --color-amber-300: #f2c14e;
+  --color-amber-500: #a07c28;
+  --color-amber-600: #a87310;
+  --color-amber-700: #8a5a00;
+  --color-amber-900: #6b4500;
+  --color-amber-950: #2a2110;
+  --color-red-50: #fbeaea;
+  --color-red-300: #f28b82;
+  --color-red-500: #c94a4a;
+  --color-red-600: #b8524c;
+  --color-red-800: #9b1c1c;
+  --color-red-900: #7f1717;
+  --color-red-950: #2b1414;
+  --color-teal-50: #e7f0f0;
+  --color-teal-300: #6fc2c0;
+  --color-teal-500: #639a9c;
+  --color-teal-600: #437578;
+  --color-teal-700: #0f6466;
+  --color-teal-950: #1f353d;
+  --color-blue-50: #e8edf3;
+  --color-blue-300: #8db8ec;
+  --color-blue-500: #6c8cb2;
+  --color-blue-600: #536f90;
+  --color-blue-700: #1d4e89;
+  --color-blue-950: #243345;
+  --color-indigo-50: #edecf4;
+  --color-indigo-300: #ada3e8;
+  --color-indigo-500: #8a82b6;
+  --color-indigo-600: #65648e;
+  --color-indigo-700: #4b3f8f;
+  --color-indigo-950: #2a2f44;
+  --color-terracotta-50: #f3edea;
+  --color-terracotta-300: #e0a27e;
+  --color-terracotta-500: #b38a75;
+  --color-terracotta-600: #816354;
+  --color-terracotta-700: #8a4b2a;
+  --color-terracotta-950: #332f31;
+  --color-translucent-slate-900-12: rgba(20, 32, 43, 0.12);
+  --color-translucent-slate-900-18: rgba(20, 32, 43, 0.18);
+  --color-translucent-slate-900-24: rgba(20, 32, 43, 0.24);
+  --color-translucent-black-40: rgba(0, 0, 0, 0.4);
+  --color-translucent-black-50: rgba(0, 0, 0, 0.5);
+  --color-translucent-black-60: rgba(0, 0, 0, 0.6);
+  --color-background-default: #ffffff;
+  --color-background-panel: #f2f5f8;
+  --color-text-primary: #14202b;
+  --color-text-secondary: #4a5866;
+  --color-border-default: #d5dde5;
+  --color-border-interactive: #848f9c; /** Bordure d'une carte cliquable */
+  --color-border-step: #7b8794;
+  --color-border-separator: #e4e8ec; /** Séparateur entre les lignes d'une liste */
+  --color-disabled-fill: #e4e8ec;
+  --color-disabled-border: #d5dde5;
+  --color-disabled-content: #9aa7b4;
+  --color-progress-track: #e4e8ec; /** Fond d'une barre de progression */
+  --color-scrim: rgba(0, 0, 0, 0.5); /** Voile derrière une feuille ouverte */
+  --color-switch-on: #0f6466; /** Interrupteur activé */
+  --color-switch-off: #7b8794; /** Interrupteur désactivé */
+  --color-switch-thumb: #ffffff; /** Pastille d'un interrupteur */
+  --color-accent: #c2255c;
+  --color-on-accent: #ffffff;
+  --color-feedback-success: #1a7f4b;
+  --color-feedback-on-success: #ffffff;
+  --color-feedback-success-surface: #e6f2eb;
+  --color-feedback-success-border: #3a9563;
+  --color-feedback-on-success-surface: #14532d;
+  --color-feedback-warning: #8a5a00;
+  --color-feedback-on-warning: #ffffff;
+  --color-feedback-warning-surface: #fdf3dc;
+  --color-feedback-warning-border: #a87310;
+  --color-feedback-on-warning-surface: #6b4500;
+  --color-feedback-error: #9b1c1c;
+  --color-feedback-on-error: #ffffff;
+  --color-feedback-error-surface: #fbeaea;
+  --color-feedback-error-border: #c94a4a;
+  --color-feedback-on-error-surface: #7f1717;
+  --color-inverse-surface: #14202b;
+  --color-inverse-text: #ffffff;
+  --color-inverse-action: #ff9cc0;
+  --color-role-teal-fill: #0f6466;
+  --color-role-teal-surface: #e7f0f0;
+  --color-role-teal-border: #639a9c;
+  --color-role-teal-on-surface: #0f6466;
+  --color-role-blue-fill: #1d4e89;
+  --color-role-blue-surface: #e8edf3;
+  --color-role-blue-border: #6c8cb2;
+  --color-role-blue-on-surface: #1d4e89;
+  --color-role-indigo-fill: #4b3f8f;
+  --color-role-indigo-surface: #edecf4;
+  --color-role-indigo-border: #8a82b6;
+  --color-role-indigo-on-surface: #4b3f8f;
+  --color-role-terracotta-fill: #8a4b2a;
+  --color-role-terracotta-surface: #f3edea;
+  --color-role-terracotta-border: #b38a75;
+  --color-role-terracotta-on-surface: #8a4b2a;
+  --color-role-on-fill: #ffffff;
+  --color-character-accent: #c2255c; /** Ailes, joues, étincelles des personnages, point du logo ; identique en clair et en sombre */
+  --color-character-steam: #7b8794; /** Vapeur de Némésis */
+  --focus-ring-width: 3px;
+  --focus-ring-offset: 2px;
+  --focus-ring-color: #c2255c;
+  --icon-size-x-small: 16px;
+  --icon-size-small: 18px;
+  --icon-size-medium: 20px;
+  --icon-size-large: 22px;
+  --icon-size-x-large: 24px;
+  --icon-size-xx-large: 28px; /** Chevron retour */
+  --icon-stroke-default: 2px; /** Trait des icônes */
+  --icon-stroke-strong: 3px; /** Chevron retour de 28 px */
+  --icon-tile-size: 40px; /** Tuile carrée qui porte une icône */
+  --icon-tile-radius: 10px; /** Tuile carrée qui porte une icône */
+  --layout-content-width: 1040px; /** Largeur du contenu sur PC */
+  --layout-column-narrow: 480px; /** Colonne étroite sur PC : formulaires, listes */
+  --layout-column-side: 380px; /** Colonne latérale sur PC */
+  --layout-column-gap: 40px; /** Écart entre deux colonnes sur PC */
+  --layout-dialog-width: 520px; /** Fenêtre de dialogue sur PC */
+  --layout-top-bar-min-height: 65px; /** Barre du haut sur PC, bordure comprise */
+  --motion-duration-quick: 0.3s; /** Survol, focus, petits changements d'état */
+  --motion-duration-moderate: 0.45s; /** Déplacement, apparition d'un élément */
+  --motion-duration-slow: 0.6s; /** Grandes surfaces, feuilles, transitions d'écran */
+  --motion-duration-character-hermes: 3.2s; /** Cycle d'Hermès ; chaque geste dure une fraction entière du cycle */
+  --motion-duration-character-athena: 1.4s; /** Cycle d'Athéna ; chaque geste dure une fraction entière du cycle */
+  --motion-duration-character-nemesis: 3s; /** Cycle de Némésis ; chaque geste dure une fraction entière du cycle */
+  --motion-duration-character-hephaestus: 2.6s; /** Cycle d'Héphaïstos ; chaque geste dure une fraction entière du cycle */
+  --motion-easing-standard: cubic-bezier(0.4, 0, 0.2, 1); /** Transitions d'interface, entrées, vapeur */
+  --motion-easing-gesture: cubic-bezier(0.42, 0, 0.58, 1); /** Gestes en boucle des personnages */
+  --progress-height-card: 6px; /** Barre de progression dans une carte */
+  --progress-height-summary: 8px; /** Barre de progression d'un résumé, accueil */
+  --radius-checkbox: 6px; /** Cases à cocher */
+  --radius-thumbnail: 8px; /** Vignettes : photos, illustrations */
+  --radius-small: 10px; /** Boutons, champs */
+  --radius-medium: 12px; /** Cartes */
+  --radius-large: 16px; /** Feuilles */
+  --radius-full: 9999px; /** Puces, avatars, bouton flottant */
+  --sheet-handle-width: 40px; /** Poignée d'une feuille */
+  --sheet-handle-height: 5px; /** Poignée d'une feuille */
+  --sheet-handle-radius: 9999px; /** Poignée d'une feuille */
+  --size-touch-minimum: 48px;
+  --size-touch-primary: 48px; /** Bouton principal */
+  --size-checkbox: 24px; /** Case à cocher */
+  --size-radio: 20px; /** Bouton radio */
+  --size-avatar-small: 28px; /** Avatar dans une liste dense */
+  --size-avatar-default: 36px; /** Avatar d'un membre ou d'un intervenant */
+  --size-avatar-large: 56px; /** Avatar de la fiche d'un compte */
+  --size-step-mark: 24px; /** Pastille d'une étape */
+  --size-list-row-minimum: 56px; /** Hauteur minimale d'une ligne de liste */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-12: 48px;
+  --space-screen: 20px; /** Marge latérale d'écran */
+  --switch-track-width: 48px; /** Rail d'un interrupteur */
+  --switch-track-height: 28px; /** Rail d'un interrupteur */
+  --switch-thumb-size: 20px; /** Pastille d'un interrupteur */
+  --switch-thumb-inset: 4px; /** Marge entre la pastille et le bord du rail */
+  --switch-radius: 9999px; /** Rail et pastille d'un interrupteur */
+  --text-large-title: 700 34px/1.1 Inter;
+  --text-title: 700 30px/1.1 Inter;
+  --text-sheet-title: 600 22px/1.1 Inter; /** Titre de feuille */
+  --text-section: 600 17px/1.1 Inter;
+  --text-button: 500 15px/1.1 Inter;
+  --text-body: 400 15px/1.5 Inter;
+  --text-body-strong: 600 15px/1.5 Inter;
+  --text-secondary: 400 14px/1.5 Inter;
+  --text-label: 500 14px/1.5 Inter; /** Libellé d'un champ, puces */
+  --text-mark: 600 14px/1.5 Inter; /** Initiales d'un avatar, index de lettres */
+  --font-family-text: Inter; /** Texte courant */
+  --font-family-display: Inter; /** Titres, chiffres, boutons */
+  --font-weight-regular: 400;
+  --font-weight-medium: 500;
+  --font-weight-semibold: 600;
+  --font-weight-bold: 700;
+  --font-size-x-small: 14px; /** Minimum absolu : badges, aides sous un champ, compteurs */
+  --font-size-small: 15px;
+  --font-size-medium: 17px;
+  --font-size-large: 22px;
+  --font-size-x-large: 30px;
+  --font-size-xx-large: 34px;
+  --font-line-height-tight: 1.1;
+  --font-line-height-normal: 1.5;
+  --shadow-small: 0px 1px 3px rgba(20, 32, 43, 0.12); /** Menus, cartes levées */
+  --shadow-medium: 0px 6px 18px rgba(20, 32, 43, 0.18); /** Barre flottante */
+  --shadow-large: 0px 12px 32px rgba(20, 32, 43, 0.24); /** Dialogues */
+}
